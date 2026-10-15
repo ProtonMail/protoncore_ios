@@ -5,7 +5,7 @@ ENV["FASTLANE_XCODE_LIST_TIMEOUT"] = "180"
 # --- Functions definition ---
 
 def test_device
-  'iPhone 16 (18.3)'
+  'iPhone 16 (18.4)'
 end
 
 def derived_data_path(prefix)
