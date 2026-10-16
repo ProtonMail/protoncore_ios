@@ -49,6 +49,8 @@ include:
   - diskutil info / | grep -E "Container Total Space|Container Free Space|Disk Size" || true
   - env | grep -i proxy | cut -d= -f1 || true
   - curl -sSL -o /dev/null --max-time 300 -w 'sentry asset http=%{http_code} size=%{size_download} time=%{time_total}s speed=%{speed_download}B/s ip=%{remote_ip}\n' https://github.com/getsentry/sentry-cocoa/releases/download/9.19.0/Sentry.xcframework.zip || true
+  - scutil --proxy || true
+  - curl -sSL -o /dev/null --noproxy '*' --max-time 120 -w 'sentry asset direct http=%{http_code} size=%{size_download} time=%{time_total}s speed=%{speed_download}B/s ip=%{remote_ip}\n' https://github.com/getsentry/sentry-cocoa/releases/download/9.19.0/Sentry.xcframework.zip || true
 
 .debug_disk_after: &debug_disk_after
   - df -h / || true
