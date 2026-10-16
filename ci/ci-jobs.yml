@@ -122,7 +122,7 @@ linting:code-quality:
 linting:commits:
   stage: linting
   before_script:
-    - brew list libgit2 pkgconf &>/dev/null || brew install libgit2 pkgconf
+    - brew list libgit2 pkl &>/dev/null || brew install libgit2 pkl
     - *setup_permissions
   script:
     - |
