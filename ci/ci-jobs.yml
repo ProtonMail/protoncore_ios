@@ -41,6 +41,19 @@ include:
   tags:
     - shared-macos
 
+.debug_runner: &debug_runner
+  - sw_vers || true
+  - xcodebuild -version || true
+  - sysctl -n hw.ncpu hw.memsize || true
+  - df -h / /private/var/tmp "$TMPDIR" || true
+  - diskutil info / | grep -E "Container Total Space|Container Free Space|Disk Size" || true
+  - env | grep -i proxy | cut -d= -f1 || true
+  - curl -sSL -o /dev/null --max-time 300 -w 'sentry asset http=%{http_code} size=%{size_download} time=%{time_total}s speed=%{speed_download}B/s ip=%{remote_ip}\n' https://github.com/getsentry/sentry-cocoa/releases/download/9.19.0/Sentry.xcframework.zip || true
+
+.debug_disk_after: &debug_disk_after
+  - df -h / || true
+  - du -sh ~/Library/Caches/org.swift.swiftpm ProtonCore fastlane/ProtonCore 2>/dev/null || true
+
 .clone_pmconstants: &clone_pmconstants
   - rm -rf ../pmconstants
   - git clone https://gitlab-ci-token:${CI_JOB_TOKEN}@${PROTON_GIT_URL}/apple/shared/pmconstants ../pmconstants
@@ -150,10 +163,12 @@ test:ios:unit:
   allow_failure: false
   interruptible: true
   before_script:
+    - *debug_runner
     - *clone_pmconstants
   script:
     - fastlane run_unit_tests
   after_script:
+    - *debug_disk_after
     - fastlane cleanup_unit_tests
   artifacts:
     name: "ios-unit-tests-$CI_COMMIT_SHA"
@@ -174,10 +189,12 @@ test:macos:unit:
   allow_failure: false
   interruptible: true
   before_script:
+    - *debug_runner
     - *clone_pmconstants
   script:
     - fastlane run_unit_tests_macos
   after_script:
+    - *debug_disk_after
     - fastlane cleanup_unit_tests_macos
   artifacts:
     paths:
@@ -191,9 +208,12 @@ test:ios:localization:
   needs: []
   allow_failure: false
   interruptible: true
+  before_script:
+    - *debug_runner
   script:
     - fastlane run_localization_tests
   after_script:
+    - *debug_disk_after
     - fastlane cleanup_localization_tests
   extends: .tart_runner
 
@@ -208,10 +228,12 @@ test:ios:integration:
   allow_failure: false
   interruptible: true
   before_script:
+    - *debug_runner
     - *clone_pmconstants
   script:
     - fastlane run_integration_tests xcargs:DYNAMIC_DOMAIN="${DYNAMIC_DOMAIN}"
   after_script:
+    - *debug_disk_after
     - fastlane cleanup_integration_tests
   artifacts:
     name: "ios-integration-tests-$CI_COMMIT_SHA"
