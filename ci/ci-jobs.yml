@@ -166,6 +166,8 @@ test:ios:unit:
   interruptible: true
   before_script:
     - *debug_runner
+    - bash scripts/debug_runner_network.sh
+    - bash scripts/set_macos_system_proxy.sh
     - *clone_pmconstants
   script:
     - fastlane run_unit_tests
