@@ -240,6 +240,7 @@ report:ios:integration:coverage:
       artifacts: true
   before_script:
     - bash scripts/generate_obfuscated_constants.sh
+    - fastlane run bundle_install gemfile:fastlane/Gemfile
     - ls -l fastlane/test_output
   script:
     - fastlane ios_integration_test_reports
@@ -274,6 +275,7 @@ report:macos:code:coverage:
       artifacts: true
   before_script:
     - bash scripts/generate_obfuscated_constants.sh
+    - fastlane run bundle_install gemfile:fastlane/Gemfile
     - ls -l fastlane/test_output
   script:
     - fastlane macos_unit_test_reports
@@ -308,6 +310,7 @@ report:ios:unit:coverage:
       artifacts: true
   before_script:
     - bash scripts/generate_obfuscated_constants.sh
+    - fastlane run bundle_install gemfile:fastlane/Gemfile
     - ls -l fastlane/test_output
   script:
     - fastlane ios_unit_test_reports
