@@ -36,8 +36,10 @@ include:
     rules:
       - if: $CI_PIPELINE_SOURCE == "schedule"
 
-.add_private_ssh_key: &add_private_ssh_key
-  - echo "$CI_SSH_PRIVATE_KEY" | tr -d '\r' | ssh-add - > /dev/null
+.tart_runner:
+  image: base:26.4.0
+  tags:
+    - shared-macos
 
 .clone_pmconstants: &clone_pmconstants
   - rm -rf ../pmconstants
@@ -74,13 +76,14 @@ github:mirror:
       when: never
   allow_failure: false
   interruptible: false
-  variables:
-    GIT_CLONE_PATH: $CI_BUILDS_DIR/$CI_PIPELINE_ID/github-mirror
   needs: []
+  before_script:
+    - eval "$(ssh-agent -s)"
+    - mkdir -p ~/.ssh
+    - ssh-keyscan github.com >> ~/.ssh/known_hosts
   script:
     - zsh scripts/mirror_to_github.sh develop
-  tags:
-    - account-lane-3
+  extends: .tart_runner
 
 #
 # --- Linting ---
@@ -114,12 +117,12 @@ linting:code-quality:
       junit:
         - swiftlint.xml
     expire_in: 90 days
-  tags:
-    - macstadium-m1-protoncore
+  extends: .tart_runner
 
 linting:commits:
   stage: linting
   before_script:
+    - brew list libgit2 pkl &>/dev/null || brew install libgit2 pkl
     - *setup_permissions
   script:
     - |
@@ -133,8 +136,7 @@ linting:commits:
   needs: []
   allow_failure: false
   interruptible: true
-  tags:
-    - macstadium-m1-protoncore
+  extends: .tart_runner
 
 #
 # --- Unit testing ---
@@ -148,13 +150,11 @@ test:ios:unit:
   allow_failure: false
   interruptible: true
   before_script:
-    - *add_private_ssh_key
     - *clone_pmconstants
   script:
     - fastlane run_unit_tests
   after_script:
     - fastlane cleanup_unit_tests
-    - ssh-add -D
   artifacts:
     name: "ios-unit-tests-$CI_COMMIT_SHA"
     when: always
@@ -164,10 +164,7 @@ test:ios:unit:
     reports:
       junit:
         - fastlane/test_output/report.junit
-  variables:
-    GIT_CLONE_PATH: $CI_BUILDS_DIR/$CI_PIPELINE_ID/account-lane-1
-  tags:
-    - account-lane-1
+  extends: .tart_runner
 
 test:macos:unit:
   stage: offline_tests
@@ -177,7 +174,6 @@ test:macos:unit:
   allow_failure: false
   interruptible: true
   before_script:
-    - *add_private_ssh_key
     - *clone_pmconstants
   script:
     - fastlane run_unit_tests_macos
@@ -186,10 +182,7 @@ test:macos:unit:
   artifacts:
     paths:
       - fastlane/test_output/*xcresult/**
-  variables:
-    GIT_CLONE_PATH: $CI_BUILDS_DIR/$CI_PIPELINE_ID/account-lane-2
-  tags:
-    - account-lane-2
+  extends: .tart_runner
 
 test:ios:localization:
   stage: offline_tests
@@ -198,16 +191,11 @@ test:ios:localization:
   needs: []
   allow_failure: false
   interruptible: true
-  before_script:
-    - *add_private_ssh_key
   script:
     - fastlane run_localization_tests
   after_script:
     - fastlane cleanup_localization_tests
-  variables:
-    GIT_CLONE_PATH: $CI_BUILDS_DIR/$CI_PIPELINE_ID/account-lane-3
-  tags:
-    - account-lane-3
+  extends: .tart_runner
 
 test:ios:integration:
   stage: online_tests
@@ -220,13 +208,11 @@ test:ios:integration:
   allow_failure: false
   interruptible: true
   before_script:
-    - *add_private_ssh_key
     - *clone_pmconstants
   script:
     - fastlane run_integration_tests xcargs:DYNAMIC_DOMAIN="${DYNAMIC_DOMAIN}"
   after_script:
     - fastlane cleanup_integration_tests
-    - ssh-add -D
   artifacts:
     name: "ios-integration-tests-$CI_COMMIT_SHA"
     when: always
@@ -236,10 +222,7 @@ test:ios:integration:
     reports:
       junit:
         - fastlane/test_output/report.junit
-  variables:
-    GIT_CLONE_PATH: $CI_BUILDS_DIR/$CI_PIPELINE_ID/account-lane-4
-  tags:
-    - account-lane-4
+  extends: .tart_runner
 
 #
 # --- Coverage reports ---
@@ -256,8 +239,8 @@ report:ios:integration:coverage:
     - job: test:ios:integration
       artifacts: true
   before_script:
-    - *add_private_ssh_key
     - bash scripts/generate_obfuscated_constants.sh
+    - fastlane run bundle_install gemfile:fastlane/Gemfile
     - ls -l fastlane/test_output
   script:
     - fastlane ios_integration_test_reports
@@ -278,10 +261,7 @@ report:ios:integration:coverage:
       coverage_report:
         coverage_format: cobertura
         path: fastlane/test_output/cobertura-*.xml
-  variables:
-    GIT_CLONE_PATH: $CI_BUILDS_DIR/$CI_PIPELINE_ID/account-lane-4
-  tags:
-    - account-lane-4
+  extends: .tart_runner
 
 report:macos:code:coverage:
   stage: report
@@ -294,8 +274,8 @@ report:macos:code:coverage:
     - job: test:macos:unit
       artifacts: true
   before_script:
-    - *add_private_ssh_key
     - bash scripts/generate_obfuscated_constants.sh
+    - fastlane run bundle_install gemfile:fastlane/Gemfile
     - ls -l fastlane/test_output
   script:
     - fastlane macos_unit_test_reports
@@ -316,10 +296,7 @@ report:macos:code:coverage:
       coverage_report:
         coverage_format: cobertura
         path: fastlane/test_output/cobertura-*.xml
-  variables:
-    GIT_CLONE_PATH: $CI_BUILDS_DIR/$CI_PIPELINE_ID/account-lane-2
-  tags:
-    - account-lane-2
+  extends: .tart_runner
 
 report:ios:unit:coverage:
   stage: report
@@ -332,8 +309,8 @@ report:ios:unit:coverage:
     - job: test:ios:unit
       artifacts: true
   before_script:
-    - *add_private_ssh_key
     - bash scripts/generate_obfuscated_constants.sh
+    - fastlane run bundle_install gemfile:fastlane/Gemfile
     - ls -l fastlane/test_output
   script:
     - fastlane ios_unit_test_reports
@@ -354,10 +331,7 @@ report:ios:unit:coverage:
       coverage_report:
         coverage_format: cobertura
         path: fastlane/test_output/cobertura-*.xml
-  variables:
-    GIT_CLONE_PATH: $CI_BUILDS_DIR/$CI_PIPELINE_ID/account-lane-1
-  tags:
-    - account-lane-1
+  extends: .tart_runner
 
 trigger:payments-app:tests:
   stage: trigger
