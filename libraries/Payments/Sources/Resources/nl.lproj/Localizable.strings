@@ -22,7 +22,7 @@
 
 "Wrong payment token status. Please relaunch the app. If error persists, contact support." = "Verkeerde betalingstoken status. Herstart de app. Als de fout zich blijft voordoen, neem contact op met support.";
 
-"Do you want to activate the purchase for %@ address?" = "Wilt u de aankoop activeren voor het adres %@?";
+"Do you want to activate the purchase for %@ address?" = "Do you want to activate the purchase for %@ address?";
 
 "Yes, activate it for " = "Ja, activeer het voor ";
 

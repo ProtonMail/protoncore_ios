@@ -1,0 +1,33 @@
+"APIs_malformed_url_request" = "Hitilafu imetokea na hatukuweza kutimiza ombi lako. Tatizo likiendelea, tafadhali wasiliana na huduma kwa wateja.";
+
+"Plans_Manager_impossible_to_get_user_uuid" = "Haikuwezekana kupata UUID ya mtumiaji kwa muamala.";
+
+"Plans_Manager_impossible_to_match_plan" = "Haikuwezekana kuoanisha mpango wa Proton na mpango wa Apple Store.";
+
+"Plans_Manager_impossible_to_restore_transactions" = "Haikuwezekana kurudisha miamala. Tafadhali wasiliana na huduma kwa wateja.";
+
+"Plans_Manager_Transaction_cancelled_by_user" = "Muamala umeghairiwa na mtumiaji.";
+
+"Plans_Manager_Transaction_unknown_error" = "Hitilafu isiyotarajiwa imetokea. Ikiwa hii inaendelea, tafadhali wasiliana na huduma kwa wateja.";
+
+"Plans_Manager_peding_transaction_received" = "Muamala unaosubiri usiotarajiwa umepokelewa.";
+
+"PlansComposer_unable_to_fetch_currentSub" = "Haikuwezekana kuleta usajili wa sasa.";
+
+"Remote_manager_error" = "Hitilafu imetokea na hatukuweza kutimiza ombi lako. Tatizo likiendelea, tafadhali wasiliana na huduma kwa wateja.";
+
+"SK_Receipt_impossible_to_get_receipt" = "Haikuwezekana kupata data ya upokeaji wa muamala kutoka Apple.";
+
+"SK_Receipt_task_not_found" = "Muamala haukuweza kuchakatwa kwa sababu ya hitilafu isiyotarajiwa. Tafadhali jaribu tena.";
+
+"Transaction_Handler_plan_not_found" = "Haikuwezekana kupata jina la mpango ambao unajaribu kununua. Tatizo likiendelea, tafadhali wasiliana na huduma kwa wateja.";
+
+"Transaction_Handler_repeated_purchase" = "Haiwezekani kuhuisha mpango ulioteuliwa mara nyingi. Ikiwa unadhani hii ni hitilafu au ikiwa tatizo linaendelea, tafadhali wasiliana na huduma yetu kwa wateja.";
+
+"Transaction_Handler_receipt_update_failed" = "Hitilafu imetokea wakati wa kuomba upokeaji wa muamala kutoka Apple. Tatizo likiendelea, tafadhali wasiliana na huduma kwa wateja.";
+
+"PayUpFront_offer_description" = "Inaruhusu wateja wapya kulipa bei ya utangulizi ya mara moja kwa muda maalum, baada ya hapo wanalipa bei ya kawaida ya usajili.";
+
+"PayAsYouGo_offer_description" = "Inaruhusu wateja wapya kulipa bei ya utangulizi kwa idadi maalum ya vipindi vya malipo kabla ya kuhamia kwenye bei ya kawaida ya usajili.";
+
+"FreeTrial_offer_description" = "Inaruhusu wateja wapya kufikia usajili kwa idadi fulani ya mizunguko ya malipo. Mzunguko huo ukiisha muda, mtumiaji hulipa bei kamili.";

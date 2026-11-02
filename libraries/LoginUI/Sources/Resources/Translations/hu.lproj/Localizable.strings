@@ -18,13 +18,13 @@
 
 "Search country" = "Ország keresése";
 
-"Code sent to %@" = "Kód elküldve ide: %@";
+"Code sent to %@" = "Code sent to %@";
 
 "Request new code?" = "Új kód kérése?";
 
 "Resend" = "Újraküldés";
 
-"Get a replacement code sent to %@." = "Cserekód küldése a %@ címre.";
+"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
 
 "Request new code" = "Új kód kérése";
 
@@ -70,7 +70,7 @@
 
 "Proton address required" = "Proton e-mail cím szükséges";
 
-"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "A Proton Mail és a Proton Calendar használatához egy Proton e-mail cím szükséges.\nTovábbra is használhatja a(z) %@ címet bekeletkezéshez, vagy a fiók helyreállításához.";
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
 
 "Username" = "Felhasználói név";
 
@@ -174,7 +174,7 @@
 
 "Account verification" = "Fiók ellenőrzése";
 
-"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "Biztonságtechnikai okokból szükségünk van egy megerősítésre, hogy a beírt cím öné. Elküldtünk egy megerősítő kódot %@ címre. Írja be ide a kódot:";
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:";
 
 "Verification code" = "Ellenőrző kód";
 
@@ -212,7 +212,7 @@
 
 "Proton Free" = "Proton Free";
 
-"Your payment was confirmed and your %@ account successfully created." = "A fizetése megerősítésre került és a %@ fiókja elkészült.";
+"Your payment was confirmed and your %@ account successfully created." = "Your payment was confirmed and your %@ account successfully created.";
 
 "Your Proton account was successfully created." = "A Proton fiókja sikeresen elkészült.";
 
@@ -246,23 +246,23 @@
 
 "You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "Még nincsen a fiókjához kapcsolva egy hitelesítési kulcs. A weboldalunkon a fiók beállításoknál tudd hozzáadni új hitelesítési kulcsokat.";
 
-"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "Egy hiba történt a hitelesítési kulcsok adatainak lekérésekor. Ellenőrizze a hitelesítési kulcsokat a Proton %@ weboldalon.";
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
 
 "These are the security keys registered to your account" = "Ezek a biztonsági kulcsok, amik a fiókjához vannak regisztrálva.";
 
-"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "Még nincs a fiókjához kapcsolva hitelesítési kulcs. A Proton %@ weboldalon adhat hozzá új hitelesítési kulcsokat.";
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
 
 "Security Keys" = "Hitelesítési kulcsok";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "A Proton %@ weboldalunkon a fiók beállításoknál tudja kezelni, hozzáadni vagy törölni hitelesítési kulcsokat.";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
 
 "Unexpected FIDO2 signature." = "Váratlan FIDO2 aláírás.";
 
 "We could not initiate the Secure Password update connection. Please try again." = "Nem tudtunk egy biztonságos kapcsolatot létrehozni a jelszó változtatáshoz. Próbálja újra később.";
 
-"Join %@" = "Csatlakozás: %@";
+"Join %@" = "Join %@";
 
-"%@ added you to their Proton organization." = "%@ felvett téged a Proton szervezetükbe.";
+"%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
 
 "Continue" = "Folytatás";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "Bejelentkezési kérelmet küldtek egy másik eszközön. Ön volt az?";
 
-"Enter the confirmation code we sent on your other device for %@." = "Írja be a másik készülékére küldött megerősítő kódot a %@ számára.";
+"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
 
 "Confirmation code" = "Ellenőrző kód";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "Egy másik eszközről történt bejelentkezés elfogadása";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Hogy meg győződjünk hogy ön próbál bejelentkezni, ossza meg az ellenőrző kódot az adminisztrátorral %@, hogy elfogadhassa a %@ kérelmet.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "Annak ellenőrzésére, hogy valóban ön próbál bejelentkezni, nézze meg az ellenőrző kódot és fogadja el a kérelmet a másik eszközről.";
 
@@ -326,7 +326,7 @@
 
 "Grant access to user?" = "Hozzáférést biztosít a felhasználónak?";
 
-"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ az Ön segítségét kéri, hogy bejelentkezhessen a Proton-fiókjába egyszeri bejelentkezéssel.\n\nÍrd be a felhasználónak küldött megerősítő kódot.";
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
 
 "Grant access" = "Hozzáférés megadása";
 
@@ -380,7 +380,7 @@
 
 "Verifying..." = "Ellenőrzés...";
 
-"You’re signed in to %@ on the other device." = "Ön a(z) %@-be van bejelentkezve a másik eszközön.";
+"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
 
 "You're signed in" = "Ön a(z) [%s]-be van bejelentkezve a másik eszközön.";
 
@@ -396,7 +396,7 @@
 
 "Go to Settings" = "Menjen a beállításokhoz";
 
-"to Proton %@" = "A Protonhoz %@";
+"to Proton %@" = "to Proton %@";
 
 "Something went wrong" = "Valamilyen hiba történt";
 
@@ -408,7 +408,7 @@
 
 "Allow access to camera" = "Hozzáférés engedélyezése a kamerához";
 
-"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "QR-kód beolvasásához és egy másik eszközre való bejelentkezéshez engedélyezze a Proton %@ számára a kamerához való hozzáférést.";
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
 
 "You're always in control: You can change this anytime in your device settings." = "Mindig Ön irányít: Ezt bármikor megváltoztathatja az eszköz beállításaiban.";
 
@@ -426,7 +426,7 @@
 
 "Continue as guest" = "Folytatás vendégként";
 
-"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "Az alkalmazás használatával elfogadja a [felhasználási feltételeinket](%1$@), és tudomásul veszi az [Adatvédelmi irányelveinket](%2$@).";
+"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@).";
 
 "Tap **Scan QR code**" = "Koppintson a **QR-kód beolvasása** gombra";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "Kamera-hozzáférés engedélyezése";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "QR-kóddal történő bejelentkezéshez engedélyeznie kell a Proton %@ alkalmazásnak a hozzáférést a kamerájához. Ezt az eszköz beállításaiban teheti meg.";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
 
 "Position QR code inside the square" = "A QR-kód legyen a négyzeten belül";
 

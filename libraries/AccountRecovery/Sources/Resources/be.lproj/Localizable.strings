@@ -6,9 +6,9 @@
 
 "Grace_View_Title" = "Скінуць пароль";
 
-"We received a password reset request for **%@**." = "Атрыманы запыт на скіданне пароля для **%@**";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
 
-"We received a password reset request for %@." = "Атрыманы запыт на скіданне пароля для %@";
+"We received a password reset request for %@." = "We received a password reset request for %@";
 
 "If you didn't ask to reset your password, **cancel this request now**." = "**Скасуйце запыт на скіданне пароля**, калі вы яго не рабілі.";
 
@@ -18,7 +18,7 @@
 
 "Insecure_View_line1" = "Цяпер вы можаце змяніць свой пароль для ўліковага запісу ";
 
-"You can change your password in %@." = "Вы можаце змяніць свой пароль у %@.";
+"You can change your password in %@." = "You can change your password in %@.";
 
 "To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "Каб пераканацца што менавіта вы спрабуеце скінуць свой пароль, мы пачакаем 72 гадзіны перад тым, як ухваліць запыт.";
 
@@ -44,9 +44,9 @@
 
 "If you didn't ask to reset your password, cancel this request now." = "Скасуйце запыт на скіданне пароля, калі вы яго не рабілі.";
 
-"We received a password reset request for **%@**." = "Атрыманы запыт на скіданне пароля для **%@**.";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
 
-"We received a password reset request for %@." = "Атрыманы запыт на скіданне пароля для %@.";
+"We received a password reset request for %@." = "We received a password reset request for %@.";
 
 "Password reset cancelled" = "Скіданне пароля скасавана";
 
@@ -70,7 +70,7 @@
 
 "You can now reset your password" = "Цяпер вы можаце скінуць свой пароль";
 
-"Reset available until %@." = "Скіданне даступна да %@.";
+"Reset available until %@." = "Reset available until %@.";
 
 "Change device to continue" = "Змяніце прыладу, каб працягнуць";
 
@@ -78,4 +78,4 @@
 
 "To reset your password, go back to your active session on the originating device." = "Вярніцеся да актыўнага сеанса на зыходнай прыладзе, каб скінуць свой пароль.";
 
-"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "У вас ёсць %@, каб скінуць свой пароль.\nВам неабходна будзе зрабіць гэта на прыладзе і ў браўзеры, з якіх вы рабілі запыт на яго скіданне.\nСкасуйце запыт, калі вы не рабілі яго.";
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";

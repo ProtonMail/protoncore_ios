@@ -1,0 +1,15 @@
+"Delete account" = "اکاؤنٹ حذف کریں";
+
+"This will permanently delete your account and all of its data. You will not be able to reactivate this account." = "اس سے آپ کا اکاؤنٹ اور اس کا تمام ڈیٹا مستقل طور پر حذف ہو جائے گا۔ آپ اس اکاؤنٹ کو دوبارہ فعال نہیں کر سکیں گے۔";
+
+"Account deleted.\nLogging out..." = "اکاؤنٹ حذف ہو گیا۔\nسائن آؤٹ کیا جا رہا ہے...";
+
+"Close" = "بند کریں";
+
+"OK" = "ٹھیک ہے";
+
+"A networking error has occured" = "نیٹ ورکنگ میں نقص پیدا ہوا ہے۔";
+
+"The Proton servers are unreachable. It might be caused by wrong network configuration, Proton servers not working or Proton servers being blocked" = "Proton سرورز تک رسائی نہیں ہو سکتی۔ اس کی وجہ غلط نیٹ ورک کنفیگریشن، Proton سرورز کا کام نہ کرنا یا Proton سرورز کا بلاک ہونا ہو سکتی ہے۔";
+
+"Troubleshoot" = "مسائل حل کریں";

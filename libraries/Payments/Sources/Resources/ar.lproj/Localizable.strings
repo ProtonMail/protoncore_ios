@@ -22,7 +22,7 @@
 
 "Wrong payment token status. Please relaunch the app. If error persists, contact support." = "رمز الشراء غير صحيح. يُرجى إعادة تشغيل التطبيق أو الاتصال بفريق الدعم إذا استمر الخطأ.";
 
-"Do you want to activate the purchase for %@ address?" = "هل ترغب في تفعيل الشراء لهذا البريد الإلكتروني %@؟";
+"Do you want to activate the purchase for %@ address?" = "Do you want to activate the purchase for %@ address?";
 
 "Yes, activate it for " = "تفعيل الشراء لـ ";
 

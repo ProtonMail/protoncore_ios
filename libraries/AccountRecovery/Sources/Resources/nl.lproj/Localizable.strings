@@ -6,9 +6,9 @@
 
 "Grace_View_Title" = "Wachtwoord resetten";
 
-"We received a password reset request for **%@**." = "We hebben een wachtwoord reset aanvraag ontvangen voor **%@**";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
 
-"We received a password reset request for %@." = "We hebben een wachtwoord reset aanvraag ontvangen voor %@";
+"We received a password reset request for %@." = "We received a password reset request for %@";
 
 "If you didn't ask to reset your password, **cancel this request now**." = "Als u niet hebt gevraagd om uw wachtwoord te resetten, **annuleer dit verzoek nu**.";
 
@@ -18,7 +18,7 @@
 
 "Insecure_View_line1" = "U kan nu uw wachtwoord veranderen voor account ";
 
-"You can change your password in %@." = "U kunt uw wachtwoord wijzigen in %@.";
+"You can change your password in %@." = "You can change your password in %@.";
 
 "To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "Om er zeker van te zijn dat u daadwerkelijk uw wachtwoord probeert te resetten, wachten we 72 uur voordat we verzoeken goedkeuren.";
 
@@ -44,9 +44,9 @@
 
 "If you didn't ask to reset your password, cancel this request now." = "Als u niet hebt gevraagd om uw wachtwoord te resetten, annuleer dit verzoek nu.";
 
-"We received a password reset request for **%@**." = "We hebben een wachtwoord reset aanvraag ontvangen voor **%@**.";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
 
-"We received a password reset request for %@." = "We hebben een wachtwoord reset aanvraag ontvangen voor %@.";
+"We received a password reset request for %@." = "We received a password reset request for %@.";
 
 "Password reset cancelled" = "Wachtwoord resetten geannuleerd";
 
@@ -70,7 +70,7 @@
 
 "You can now reset your password" = "U kunt nu uw wachtwoord resetten";
 
-"Reset available until %@." = "Reset beschikbaar tot %@.";
+"Reset available until %@." = "Reset available until %@.";
 
 "Change device to continue" = "Verander apparaat om door te gaan";
 
@@ -78,4 +78,4 @@
 
 "To reset your password, go back to your active session on the originating device." = "Om uw wachtwoord te resetten, gaat u terug naar uw actieve sessie op het oorspronkelijke apparaat.";
 
-"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "U heeft %@ om uw wachtwoord te resetten.\nU moet dit doen op het apparaat en de browser waarmee u het wachtwoordherstel heeft aangevraagd.\nAls u niet heeft gevraagd om uw wachtwoord te resetten, annuleer de aanvraag dan nu.";
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";

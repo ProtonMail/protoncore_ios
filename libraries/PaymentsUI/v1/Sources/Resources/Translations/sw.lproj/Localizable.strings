@@ -1,0 +1,135 @@
+"OK" = "Sawa";
+
+"Cancel" = "Ghairi";
+
+"Warning" = "Onyo";
+
+"Select a plan" = "Teua mpango";
+
+"Current plan" = "Mpango wa sasa";
+
+"Subscription" = "Usajili";
+
+"Upgrade your plan" = "Pandisha daraja la mpango wako";
+
+"Only annual subscriptions without auto-renewal are available inside the mobile app." = "Usajili wa kila mwaka usiojisasisha kiotomatiki pekee ndio unaopatikana ndani ya programu ya simu.";
+
+"You cannot manage subscriptions inside the mobile application." = "Huwezi kudhibiti usajili ndani ya programu ya simu.";
+
+"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
+
+"Current plan will expire on %@" = "Current plan will expire on %@";
+
+"Contact an administrator to make changes to your Proton subscription." = "Wasiliana na msimamizi ili kufanya mabadiliko kwenye usajili wako wa Proton.";
+
+"%1$@ of %2$@" = "%1$@ of %2$@";
+
+"%@ storage" = "%@ storage";
+
+"%@ storage / user" = "%@ storage / user";
+
+"for %@" = "for %@";
+
+"Custom email addresses" = "Anwani maalum za barua pepe";
+
+"Priority customer support" = "Huduma kwa wateja ya kipaumbele";
+
+"Adblocker (NetShield)" = "Kizuia matangazo (NetShield)";
+
+"Streaming service support" = "Uwezo wa huduma za utiririshaji";
+
+"High speed" = "Kasi ya juu";
+
+"Highest speed" = "Kasi ya juu zaidi";
+
+"Multi-user support" = "Uwezo wa watumiaji wengi";
+
+"The basic for private and secure communications." = "Msingi wa mawasiliano ya faragha na salama.";
+
+"Full-featured mailbox with advanced protection." = "Kisanduku cha barua chenye vipengele kamili na ulinzi wa kina.";
+
+"Limited time offer" = "Ofa ya muda mfupi";
+
+"Complete payment?" = "Ungependa kukamilisha malipo?";
+
+"A purchase for a Proton Bundle plan has already been initiated. Press continue to complete the payment processing and create your account" = "Ununuzi wa mpango wa Proton Bundle tayari umeanzishwa. Bonyeza endelea ili kukamilisha uchakataji wa malipo na kufungua akaunti yako";
+
+"Complete payment" = "Kamilisha malipo";
+
+"The account setup process could not be finalized due to an unexpected error.\nPlease try again." = "Mchakato wa kusanidi akaunti haukuweza kukamilika kwa sababu ya hitilafu isiyotarajiwa.\nTafadhali jaribu tena.";
+
+"The IAP purchase process has started. Please follow Apple's instructions to either complete or cancel the purchase." = "Mchakato wa ununuzi wa IAP umeanza. Fuata maagizo ya Apple ili kukamilisha au kughairi ununuzi.";
+
+"In app payments are temporarily unavailable." = "Malipo ndani ya programu hayapatikani kwa muda.";
+
+"One plan for all Proton services" = "Mpango mmoja wa huduma zote za Proton";
+
+"The no-cost starter account designed to empower everyone with privacy by default." = "Akaunti ya mwanzo isiyo na gharama iliyoundwa kumwezesha kila mtu kuwa na faragha kwa chaguo-msingi.";
+
+"The privacy-first email and calendar solution for your everyday communication needs." = "Suluhisho la barua pepe na kalenda linalotanguliza faragha kwa mahitaji yako ya mawasiliano ya kila siku.";
+
+"Your privacy and security are our priority." = "Faragha na usalama wako ndio kipaumbele chetu.";
+
+"The storage-focused plan with 200 GB of cloud storage to keep your files private." = "Mpango unaolenga hifadhi wenye GB 200 za hifadhi ya wingu ili kuweka faili zako faraghani.";
+
+"The ultimate privacy pack with access to all premium Proton services." = "Kifurushi kamili cha faragha chenye ufikiaji wa huduma zote za Proton za kiwango cha juu.";
+
+"Only non-renewing annual subscriptions are available via this app" = "Usajili wa kila mwaka usiojisasisha pekee ndio unaopatikana kupitia programu hii";
+
+"Your subscription cannot be managed inside the mobile app." = "Usajili wako hauwezi kudhibitiwa ndani ya programu ya simu.";
+
+"Unlimited folders, labels, and filters" = "Folda, lebo na vichujio bila kikomo";
+
+"Up to %@ storage" = "Up to %@ storage";
+
+"Free VPN on a single device" = "VPN ya bure kwenye kifaa kimoja";
+
+"Highest VPN speed" = "Kasi ya juu zaidi ya VPN";
+
+"Built-in ad-blocker (NetShield)" = "Kizuia matangazo kilichojengewa ndani (NetShield)";
+
+"Access to streaming services globally" = "Ufikiaji wa huduma za utiririshaji duniani kote";
+
+"Secure Core servers" = "Seva za Secure Core";
+
+"TOR over VPN" = "Tor kupitia VPN";
+
+"P2P/BitTorrent" = "P2P/BitTorrent";
+
+"Get %@" = "Get %@";
+
+"Get Proton for free" = "Pata Proton bila malipo";
+
+"Extend subscription" = "Ongeza muda wa usajili";
+
+"%@ of %@" = "%@ of %@";
+
+"Connection issues" = "Matatizo ya muunganisho";
+
+"Check your internet connection" = "Angalia muunganisho wako wa intaneti";
+
+"Strict no-logs policy" = "Sera kali ya kutohifadhi kumbukumbu";
+
+"Plan successfully upgraded" = "Mpango umepandishwa daraja";
+
+"Integrated 2FA authenticator" = "Kithibitishaji cha 2FA kilichojumuishwa";
+
+"Priority support" = "Usaidizi wa kipaumbele";
+
+"Unlimited devices" = "Vifaa bila kikomo";
+
+"Unlimited email aliases" = "Lakabu za barua pepe bila kikomo";
+
+"Unlimited logins and notes" = "Vitambulisho vya kuingia na madokezo bila kikomo";
+
+"Custom fields" = "Sehemu maalum";
+
+"For next-level password management and identity protection." = "Kwa udhibiti wa kiwango cha juu wa manenosiri na ulinzi wa utambulisho.";
+
+"Pay monthly" = "Lipa kila mwezi";
+
+"Pay annually" = "Lipa kila mwaka";
+
+"Pay every two years" = "Lipa kila baada ya miaka miwili";
+
+"Free" = "Bila malipo";

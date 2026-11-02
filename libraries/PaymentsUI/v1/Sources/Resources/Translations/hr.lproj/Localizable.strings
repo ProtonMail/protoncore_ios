@@ -16,19 +16,19 @@
 
 "You cannot manage subscriptions inside the mobile application." = "Ne možete upravljati pretplatama unutar mobilne aplikacije.";
 
-"Your plan will automatically renew on %@" = "Vaša će se pretplata automatski obnoviti %@";
+"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
 
-"Current plan will expire on %@" = "Trenutna pretplata ističe %@";
+"Current plan will expire on %@" = "Current plan will expire on %@";
 
 "Contact an administrator to make changes to your Proton subscription." = "Obratite se administratoru za izmjenu Vaše pretplate za Proton.";
 
-"%1$@ of %2$@" = "%1$@ od %2$@";
+"%1$@ of %2$@" = "%1$@ of %2$@";
 
-"%@ storage" = "%@ pohrane";
+"%@ storage" = "%@ storage";
 
-"%@ storage / user" = "%@ pohrane po korisniku";
+"%@ storage / user" = "%@ storage / user";
 
-"for %@" = "za %@";
+"for %@" = "for %@";
 
 "Custom email addresses" = "Prilagođene adrese e-pošte";
 
@@ -80,7 +80,7 @@
 
 "Unlimited folders, labels, and filters" = "Neograničene mape, oznake i filteri";
 
-"Up to %@ storage" = "Do %@ pohrane";
+"Up to %@ storage" = "Up to %@ storage";
 
 "Free VPN on a single device" = "Besplatni VPN na jednom uređaju";
 
@@ -96,13 +96,13 @@
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "Ugrabi %@";
+"Get %@" = "Get %@";
 
 "Get Proton for free" = "Ugrabi besplatni Proton";
 
 "Extend subscription" = "Produži pretplatu";
 
-"%@ of %@" = "%@ od %@";
+"%@ of %@" = "%@ of %@";
 
 "Connection issues" = "Problemi s vezom";
 

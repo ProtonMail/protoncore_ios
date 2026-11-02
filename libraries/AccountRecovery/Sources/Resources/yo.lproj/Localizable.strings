@@ -1,0 +1,81 @@
+"Settings_Item" = "Àtúntò ọ̀rọ̀ ìgbaniwọlé";
+
+"Insecure_View_Title" = "Ìtúntò ọ̀rọ̀ ìgbaniwọlé";
+
+"Cancelled_View_Title" = "Àtúntò ọ̀rọ̀ ìgbaniwọlé";
+
+"Grace_View_Title" = "Àtúntò ọ̀rọ̀ ìgbaniwọlé";
+
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
+
+"We received a password reset request for %@." = "We received a password reset request for %@";
+
+"If you didn't ask to reset your password, **cancel this request now**." = "Tí ẹ kò bá béèrè fún àtúntò ọ̀rọ̀ ìgbaniwọlé yín, **ẹ fagi lé ìbéèrè yìí**.";
+
+"If you didn't ask to reset your password, cancel this request now." = "Tí ẹ kò bá béèrè fún àtúntò ọ̀rọ̀ ìgbaniwọlé yín, ẹ fagi lé ìbéèrè yìí.";
+
+"Password reset requested" = "A ti béèrè fún àtúntò ọ̀rọ̀ ìgbaniwọlé";
+
+"Insecure_View_line1" = "Ẹ lè yí ọ̀rọ̀ ìgbaniwọlé yín padà báyìí fún àkántì ";
+
+"You can change your password in %@." = "You can change your password in %@.";
+
+"To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "Láti rí i dájú pé ẹ̀yin fúnra yín ni ẹ ń gbìyànjú láti tún ọ̀rọ̀ ìgbaniwọlé yín tò, a máa ń dúró fún wákàtí 72 kí a tó fọwọ́ sí àwọn ìbéèrè.";
+
+"Insecure_View_line2" = " láìsí ìdíwọ́ fún ";
+
+"Insecure_View_line3" = "Ẹ lọ sí irin iṣẹ́ tí ẹ ti wọlé (nínú sáà tí a ti bẹ̀rẹ̀ ìbéèrè náà) láti yí ọ̀rọ̀ ìgbaniwọlé yín padà.";
+
+"Grace_View_Cancel_Button_CTA" = "Fagi lé ìbéèrè";
+
+"Grace_View_Undefined_Time_Left" = "wákàtí díẹ̀";
+
+"Settings_Item_Value_Grace" = "Ó ń dúró";
+
+"Settings_Item_Value_Expired" = "Ó ti wá sí òpin";
+
+"Settings_Item_Value_Cancelled" = "A ti fagi lé e";
+
+"Settings_Item_Value_Insecure" = "Ó wà";
+
+"Insecure_View_Cancel_Button_CTA" = "Fagi lé àtúntò";
+
+"If you didn't ask to reset your password, **cancel this request now**." = "Tí ẹ kò bá béèrè fún àtúntò ọ̀rọ̀ ìgbaniwọlé yín, **ẹ fagi lé ìbéèrè yìí**.";
+
+"If you didn't ask to reset your password, cancel this request now." = "Tí ẹ kò bá béèrè fún àtúntò ọ̀rọ̀ ìgbaniwọlé yín, ẹ fagi lé ìbéèrè yìí.";
+
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
+
+"We received a password reset request for %@." = "We received a password reset request for %@.";
+
+"Password reset cancelled" = "A ti fagi lé àtúntò ọ̀rọ̀ ìgbaniwọlé";
+
+"Cancelled by the user" = "Olùmúlò ti fagi lé e";
+
+"Authenticated in another session" = "A ti jẹ́rìísí nínú sáà mìíràn";
+
+"none" = "kò sí";
+
+"The account recovery process expired due to inaction" = "Ìlànà ìmúbọ̀sípò àkántì ti wá sí òpin nítorí àìṣe nǹkan kankan";
+
+"If you never made a password reset request, someone else could have access to your account. **Change your password now**" = "Tí ẹ kò bá béèrè fún àtúntò ọ̀rọ̀ ìgbaniwọlé rí, ẹlòmíràn lè ti ráyè sí àkántì yín. **Ẹ yí ọ̀rọ̀ ìgbaniwọlé yín padà**";
+
+"If you never made a password reset request, someone else could have access to your account. Change your password now" = "Tí ẹ kò bá béèrè fún àtúntò ọ̀rọ̀ ìgbaniwọlé rí, ẹlòmíràn lè ti ráyè sí àkántì yín. Ẹ yí ọ̀rọ̀ ìgbaniwọlé yín padà";
+
+"The account recovery process expired due to inaction" = "Ìlànà ìmúbọ̀sípò àkántì ti wá sí òpin nítorí àìṣe nǹkan kankan";
+
+"Recovery process not started" = "Ìlànà ìmúbọ̀sípò kò tíì bẹ̀rẹ̀";
+
+"Currently there is no account recovery in process. Please go to a session on the web application to recover your password." = "Kò sí ìmúbọ̀sípò àkántì kankan tí ń lọ lọ́wọ́lọ́wọ́. Ẹ lọ sí sáà kan lórí áàpù wẹ́ẹ̀bù láti gba ọ̀rọ̀ ìgbaniwọlé yín padà.";
+
+"You can now reset your password" = "Ẹ lè tún ọ̀rọ̀ ìgbaniwọlé yín tò báyìí";
+
+"Reset available until %@." = "Reset available until %@.";
+
+"Change device to continue" = "Ẹ yí irin iṣẹ́ padà láti tẹ̀síwájú";
+
+"To reset your password, go back to your active session on **the originating device**." = "Láti tún ọ̀rọ̀ ìgbaniwọlé yín tò, ẹ padà sí sáà yín tó ń ṣiṣẹ́ lórí **irin iṣẹ́ tí ẹ ti bẹ̀rẹ̀ ìbéèrè náà**.";
+
+"To reset your password, go back to your active session on the originating device." = "Láti tún ọ̀rọ̀ ìgbaniwọlé yín tò, ẹ padà sí sáà yín tó ń ṣiṣẹ́ lórí irin iṣẹ́ tí ẹ ti bẹ̀rẹ̀ ìbéèrè náà.";
+
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";

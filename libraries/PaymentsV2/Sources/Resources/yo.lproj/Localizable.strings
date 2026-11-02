@@ -1,0 +1,33 @@
+"APIs_malformed_url_request" = "Ohun kan ṣẹlẹ̀, a kò sì lè mú ìbéèrè yín ṣẹ. Bí ìṣòro náà bá ń bá a lọ, jọ̀wọ́ kàn sí ẹ̀ka àtìlẹ́yìn oníbàárà wa.";
+
+"Plans_Manager_impossible_to_get_user_uuid" = "A kò lè rí UUID olùmúlò fún ìdúnàádúrà náà.";
+
+"Plans_Manager_impossible_to_match_plan" = "Kò ṣeé ṣe láti so ètò Proton pọ̀ mọ́ ètò Apple Store kan.";
+
+"Plans_Manager_impossible_to_restore_transactions" = "Kò ṣeé ṣe láti mú àwọn ìdúnàádúrà padà bọ̀ sípò. Jọ̀wọ́ ẹ kàn sí ẹ̀ka àtìlẹ́yìn oníbàárà.";
+
+"Plans_Manager_Transaction_cancelled_by_user" = "Olùmúlò ti fagi lé ìdúnàádúrà náà.";
+
+"Plans_Manager_Transaction_unknown_error" = "Àṣìṣe àìròtẹ́lẹ̀ kan wáyé. Tí èyí bá ń bá a lọ, jọ̀wọ́ ẹ kàn sí ẹ̀ka àtìlẹ́yìn oníbàárà.";
+
+"Plans_Manager_peding_transaction_received" = "A gba ìdúnàádúrà tí ó ń dúró láìròtẹ́lẹ̀.";
+
+"PlansComposer_unable_to_fetch_currentSub" = "A kò lè gba ìforúkọsílẹ̀ lọ́wọ́lọ́wọ́ wá.";
+
+"Remote_manager_error" = "Nǹkan kan kò lọ dáadáa, a kò sì lè ṣe ohun tí ẹ béèrè. Tí ìṣòro náà bá ń bá a lọ, jọ̀wọ́ ẹ kàn sí ẹ̀ka àtìlẹ́yìn oníbàárà.";
+
+"SK_Receipt_impossible_to_get_receipt" = "Kò ṣeé ṣe láti gba dátà gbígba nǹkan ìdúnàádúrà láti ọ̀dọ̀ Apple.";
+
+"SK_Receipt_task_not_found" = "A kò lè ṣe ìdúnàádúrà náà nítorí àṣìṣe àìròtẹ́lẹ̀ kan. Ẹ tún gbìyànjú.";
+
+"Transaction_Handler_plan_not_found" = "Kò ṣeé ṣe láti rí orúkọ ètò tí ẹ ń gbìyànjú láti rà. Tí ìṣòro náà bá ń bá a lọ, jọ̀wọ́ ẹ kàn sí ẹ̀ka àtìlẹ́yìn oníbàárà.";
+
+"Transaction_Handler_repeated_purchase" = "Kò ṣeé ṣe láti sọ ètò tí ẹ yàn dọ̀tun lọ́pọ̀ ìgbà. Tí ẹ bá rò pé àṣìṣe ni èyí tàbí tí ìṣòro náà bá ń bá a lọ, jọ̀wọ́ ẹ kàn sí ẹ̀ka àtìlẹ́yìn oníbàárà wa.";
+
+"Transaction_Handler_receipt_update_failed" = "Àṣìṣe kan wáyé nígbà tí a ń béèrè fún gbígba nǹkan ìdúnàádúrà lọ́wọ́ Apple. Tí ìṣòro náà bá ń bá a lọ, jọ̀wọ́ ẹ kàn sí ẹ̀ka àtìlẹ́yìn oníbàárà.";
+
+"PayUpFront_offer_description" = "Ó ń jẹ́ kí àwọn olùforúkọsílẹ̀ tuntun san iye owó ìbẹ̀rẹ̀ ẹ̀ẹ̀kan ṣoṣo fún àkókò kan pàtó, lẹ́yìn èyí tí wọ́n á máa san iye owó ìforúkọsílẹ̀ déédé.";
+
+"PayAsYouGo_offer_description" = "Ó ń jẹ́ kí àwọn olùforúkọsílẹ̀ tuntun san iye owó ìbẹ̀rẹ̀ fún iye sáà ìdíyeléni kan pàtó kí wọ́n tó bọ́ sí iye owó ìforúkọsílẹ̀ déédé.";
+
+"FreeTrial_offer_description" = "Ó ń jẹ́ kí àwọn olùforúkọsílẹ̀ tuntun ráyè sí ìforúkọsílẹ̀ náà fún iye sáà ìdíyeléni kan. Nígbà tí ìyẹn bá wá sí òpin, olùmúlò yóò san iye owó kíkún.";

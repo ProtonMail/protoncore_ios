@@ -6,9 +6,9 @@
 
 "Grace_View_Title" = "Reimposta la password";
 
-"We received a password reset request for **%@**." = "Abbiamo ricevuto una richiesta di reimpostazione della password per **%@**.";
+"We received a password reset request for **%@**." = "Abbiamo ricevuto una richiesta di reimpostazione della password per **%@**";
 
-"We received a password reset request for %@." = "Abbiamo ricevuto una richiesta di reimpostazione della password per %@.";
+"We received a password reset request for %@." = "Abbiamo ricevuto una richiesta di reimpostazione della password per %@";
 
 "If you didn't ask to reset your password, **cancel this request now**." = "Se non hai richiesto di reimpostare la tua password, **annulla subito questa richiesta**.";
 

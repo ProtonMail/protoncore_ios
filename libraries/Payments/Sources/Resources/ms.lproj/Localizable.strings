@@ -1,0 +1,47 @@
+"Contact customer support" = "Hubungi sokongan pelanggan";
+
+"Failed to get list of available products from App Store." = "Tidak dapat memperoleh senarai produk yang tersedia daripada App Store.";
+
+"Purchase is not possible." = "Pembelian tidak dapat dilakukan.";
+
+"Apple informed us you've upgraded the service plan, but some technical data was missing. Please fill in the bug report and our customer support team will contact you." = "Apple memberitahu kami bahawa anda telah menaik taraf pelan perkhidmatan, tetapi sebahagian data teknikal tidak lengkap. Sila isi laporan pepijat dan pasukan sokongan pelanggan kami akan menghubungi anda.";
+
+"Apple informed us you've upgraded the service plan, but we detected you have logged out of the account since then." = "Apple memberitahu kami bahawa anda telah menaik taraf pelan perkhidmatan, tetapi kami mengesan bahawa anda telah log keluar daripada akaun itu sejak itu.";
+
+"It wasn't possible to match your purchased App Store product to any products on our server. Please fill in the bug report and our customer support team will contact you." = "Produk App Store yang anda beli tidak dapat dipadankan dengan mana-mana produk di pelayan kami. Sila isi laporan pepijat dan pasukan sokongan pelanggan kami akan menghubungi anda.";
+
+"Please log in to the Proton Mail account you're upgrading the service plan for so we can complete the purchase." = "Sila log masuk ke akaun Proton Mail yang anda naik taraf pelan perkhidmatannya supaya kami dapat melengkapkan pembelian.";
+
+"Apple informed us they could not process the purchase." = "Apple memberitahu kami bahawa mereka tidak dapat memproses pembelian itu.";
+
+"We have successfully activated your subscription. Please relaunch the app to start using your new service plan." = "Kami telah mengaktifkan langganan anda. Sila lancarkan semula apl untuk mula menggunakan pelan perkhidmatan baharu anda.";
+
+"Please unlock the app to proceed with your service plan activation" = "Sila buka kunci apl untuk meneruskan pengaktifan pelan perkhidmatan anda";
+
+"Please log in to the Proton Mail account you're upgrading the service plan for so we can complete the service plan activation." = "Sila log masuk ke akaun Proton Mail yang anda naik taraf pelan perkhidmatannya supaya kami dapat melengkapkan pengaktifan pelan perkhidmatan.";
+
+"Wrong payment token status. Please relaunch the app. If error persists, contact support." = "Status token pembayaran tidak sah. Sila lancarkan semula apl. Jika ralat berterusan, hubungi sokongan.";
+
+"Do you want to activate the purchase for %@ address?" = "Do you want to activate the purchase for %@ address?";
+
+"Yes, activate it for " = "Ya, aktifkan untuk ";
+
+"No, for another Proton Mail account" = "Tidak, untuk akaun Proton Mail lain";
+
+"We were unable to upgrade your account to the plan you selected, so we added your payment as credits to your account. For more information and to complete your upgrade, please contact Support." = "Kami tidak dapat menaik taraf akaun anda ke pelan yang anda pilih, jadi kami telah menambah pembayaran anda sebagai kredit ke dalam akaun anda. Untuk maklumat lanjut dan untuk melengkapkan naik taraf anda, sila hubungi sokongan.";
+
+"Contact Support" = "Hubungi Sokongan";
+
+"Dismiss" = "Ketepikan";
+
+"Payment failed" = "Pembayaran tidak berjaya";
+
+"You have successfully registered but your payment was not processed. To resend your payment information, click Retry. You will only be charged once. If the problem persists, please contact customer support." = "Anda telah didaftarkan, tetapi pembayaran anda tidak diproses. Untuk menghantar semula maklumat pembayaran anda, klik Cuba lagi. Anda hanya akan dicaj sekali. Jika masalah berterusan, sila hubungi sokongan pelanggan.";
+
+"Retry" = "Cuba lagi";
+
+"OK" = "OK";
+
+"The Proton servers are unreachable. It might be caused by wrong network configuration, Proton servers not working or Proton servers being blocked" = "Pelayan Proton tidak dapat dihubungi. Ini mungkin disebabkan oleh konfigurasi rangkaian yang salah, pelayan Proton tidak berfungsi atau pelayan Proton disekat";
+
+"The signed-in Apple account already purchased this item." = "Akaun Apple yang telah log masuk sudah membeli item ini.";

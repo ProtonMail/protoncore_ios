@@ -24,7 +24,7 @@
 
 "%1$@ of %2$@" = "%1$@ di %2$@";
 
-"%@ storage" = "%@ di spazio di archiviazione";
+"%@ storage" = "%@ di archiviazione";
 
 "%@ storage / user" = "%@ spazio di archiviazione / utente";
 
@@ -102,7 +102,7 @@
 
 "Extend subscription" = "Proroga l'abbonamento";
 
-"%@ of %@" = "%@ di %@";
+"%@ of %@" = "%@ / %@";
 
 "Connection issues" = "Problemi di connessione";
 

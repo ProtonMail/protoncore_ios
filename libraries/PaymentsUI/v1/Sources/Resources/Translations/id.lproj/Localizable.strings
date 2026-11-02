@@ -16,19 +16,19 @@
 
 "You cannot manage subscriptions inside the mobile application." = "Anda tidak dapat mengelola langganan dari dalam aplikasi seluler.";
 
-"Your plan will automatically renew on %@" = "Paket Anda akan diperpanjang secara otomatis pada %@";
+"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
 
-"Current plan will expire on %@" = "Paket Anda saat ini akan kedaluwarsa pada %@";
+"Current plan will expire on %@" = "Current plan will expire on %@";
 
 "Contact an administrator to make changes to your Proton subscription." = "Hubungi administrator untuk membuat perubahan pada langganan Proton Anda.";
 
-"%1$@ of %2$@" = "%1$@ dari %2$@";
+"%1$@ of %2$@" = "%1$@ of %2$@";
 
-"%@ storage" = "Penyimpanan %@";
+"%@ storage" = "%@ storage";
 
-"%@ storage / user" = "Penyimpanan %@/pengguna";
+"%@ storage / user" = "%@ storage / user";
 
-"for %@" = "untuk %@";
+"for %@" = "for %@";
 
 "Custom email addresses" = "Alamat email khusus";
 
@@ -80,7 +80,7 @@
 
 "Unlimited folders, labels, and filters" = "Folder, label, dan filter tak terbatas";
 
-"Up to %@ storage" = "Penyimpanan hingga %@";
+"Up to %@ storage" = "Up to %@ storage";
 
 "Free VPN on a single device" = "VPN gratis pada satu perangkat";
 
@@ -96,13 +96,13 @@
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "Dapatkan %@";
+"Get %@" = "Get %@";
 
 "Get Proton for free" = "Dapatkan Proton secara cuma-cuma";
 
 "Extend subscription" = "Perpanjang langganan";
 
-"%@ of %@" = "%@ dari %@";
+"%@ of %@" = "%@ of %@";
 
 "Connection issues" = "Isu koneksi";
 

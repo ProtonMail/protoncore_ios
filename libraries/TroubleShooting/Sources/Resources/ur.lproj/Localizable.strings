@@ -1,0 +1,49 @@
+"support form" = "سپورٹ فارم";
+
+"email" = "ای میل";
+
+"Twitter" = "Twitter";
+
+"Troubleshooting" = "مسائل کا حل";
+
+"Allow alternative routing" = "متبادل روٹنگ کی اجازت دیں";
+
+"No internet connection" = "انٹرنیٹ کنکشن نہیں ہے";
+
+"Internet Service Provider (ISP) problem" = "انٹرنیٹ سروس فراہم کنندہ (ISP) کا مسئلہ";
+
+"Government block" = "حکومتی پابندی";
+
+"Antivirus interference" = "اینٹی وائرس کی مداخلت";
+
+"Proxy/Firewall interference" = "پراکسی/فائر وال کی مداخلت";
+
+"Proton is down" = "Proton کام نہیں کر رہا";
+
+"Still can't find a solution" = "ابھی بھی کوئی حل نہیں ملا";
+
+"In case Proton sites are blocked, this setting allows the app to try alternative network routing to reach Proton, which can be useful for bypassing firewalls or network issues. We recommend keeping this setting on for greater reliability. %1$@" = "In case Proton sites are blocked, this setting allows the app to try alternative network routing to reach Proton, which can be useful for bypassing firewalls or network issues. We recommend keeping this setting on for greater reliability. %1$@";
+
+"Learn more" = "مزید جانیں";
+
+"Please make sure that your internet connection is working." = "یقینی بنائیں کہ آپ کا انٹرنیٹ کنکشن کام کر رہا ہے۔";
+
+"Try connecting to Proton from a different network (or use %1$@ or %2$@)." = "Try connecting to Proton from a different network (or use %1$@ or %2$@).";
+
+"Your country may be blocking access to Proton. Try using %1$@ (or any other VPN) or %2$@ to access Proton." = "Your country may be blocking access to Proton. Try using %1$@ (or any other VPN) or %2$@ to access Proton.";
+
+"Temporarily disable or remove your antivirus software." = "اپنا اینٹی وائرس سافٹ ویئر عارضی طور پر غیر فعال کریں یا ہٹا دیں۔";
+
+"Disable any proxies or firewalls, or contact your network administrator." = "کوئی بھی پراکسی یا فائر وال غیر فعال کریں، یا اپنے نیٹ ورک ایڈمنسٹریٹر سے رابطہ کریں۔";
+
+"Check Proton Status for our system status." = "ہمارے سسٹم کی صورتحال کے لیے Proton Status دیکھیں۔";
+
+"Proton Status" = "Proton Status";
+
+"Contact us directly through our support form, email (support@protonmail.zendesk.com), or Twitter." = "ہماری سپورٹ فارم، ای میل (support@protonmail.zendesk.com) یا Twitter کے ذریعے ہم سے براہ راست رابطہ کریں۔";
+
+"Subject..." = "موضوع...";
+
+"Please share your problem." = "اپنا مسئلہ بتائیں۔";
+
+"Back" = "واپس";

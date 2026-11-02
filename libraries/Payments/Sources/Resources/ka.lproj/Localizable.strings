@@ -22,7 +22,7 @@
 
 "Wrong payment token status. Please relaunch the app. If error persists, contact support." = "გადახდის კოდის არასწორი სტატუსი. სცადეთ თავიდან გაუშვათ აპი. თუ შეცდომა კიდევ გამოჩნდა, დაუკავშირდით მხარდაჭერის გუნდს.";
 
-"Do you want to activate the purchase for %@ address?" = "გნებავთ %@ მისამართის შეძენის აქტივაცია?";
+"Do you want to activate the purchase for %@ address?" = "Do you want to activate the purchase for %@ address?";
 
 "Yes, activate it for " = "დიახ, გაააქტიურეთ ";
 

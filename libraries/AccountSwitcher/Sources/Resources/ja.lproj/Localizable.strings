@@ -16,7 +16,7 @@
 
 "Remove" = "削除";
 
-"Are you sure you want to sign out %@?" = "%@ からサインアウトしますか?";
+"Are you sure you want to sign out %@?" = "Are you sure you want to sign out %@?";
 
 "Dismiss account switcher" = "アカウント変更を隠す";
 

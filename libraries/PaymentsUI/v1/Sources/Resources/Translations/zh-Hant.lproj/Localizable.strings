@@ -16,19 +16,19 @@
 
 "You cannot manage subscriptions inside the mobile application." = "您無法在行動應用程式內管理訂閱。";
 
-"Your plan will automatically renew on %@" = "您的方案將於 %@ 自動續約";
+"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
 
-"Current plan will expire on %@" = "目前方案將於 %@ 到期";
+"Current plan will expire on %@" = "Current plan will expire on %@";
 
 "Contact an administrator to make changes to your Proton subscription." = "請聯絡管理員，以變更您的 Proton 訂閱。";
 
-"%1$@ of %2$@" = "%1$@的%2$@";
+"%1$@ of %2$@" = "%1$@ of %2$@";
 
-"%@ storage" = "%@ 儲存";
+"%@ storage" = "%@ storage";
 
-"%@ storage / user" = "%@ 儲存空間 / 位使用者";
+"%@ storage / user" = "%@ storage / user";
 
-"for %@" = "為 %@";
+"for %@" = "for %@";
 
 "Custom email addresses" = "自訂電子郵件信箱";
 
@@ -80,7 +80,7 @@
 
 "Unlimited folders, labels, and filters" = "無限的資料夾、標籤與篩選器";
 
-"Up to %@ storage" = "高達 %@ 儲存";
+"Up to %@ storage" = "Up to %@ storage";
 
 "Free VPN on a single device" = "單一裝置上的免費 VPN";
 
@@ -96,13 +96,13 @@
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "取得 %@";
+"Get %@" = "Get %@";
 
 "Get Proton for free" = "免費取得 Proton";
 
 "Extend subscription" = "延長訂閱";
 
-"%@ of %@" = "%@的%@";
+"%@ of %@" = "%@ of %@";
 
 "Connection issues" = "連線問題";
 

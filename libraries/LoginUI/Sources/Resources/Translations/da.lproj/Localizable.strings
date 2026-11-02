@@ -70,7 +70,7 @@
 
 "Proton address required" = "Proton-adresse kræves";
 
-"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "Du skal have en Proton-e-mailadresse for at bruge Proton Mail og Proton Calendar.\nDu vil stadig kunne bruge %@ til at logge ind og til at gendanne din konto.";
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "Du skal have en Proton e-mailadresse for at bruge Proton Mail og Proton Calendar.\nDu vil stadig kunne bruge %@ til at logge ind og til at gendanne din konto.";
 
 "Username" = "Brugernavn";
 
@@ -174,7 +174,7 @@
 
 "Account verification" = "Kontobekræftelse";
 
-"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "Af hensyn til din sikkerhed skal vi kontrollere, at den indtastede adresse tilhører dig. Vi har sendt en bekræftelseskode til %@. Indtast koden nedenfor:";
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "Af hensyn til din sikkerhed skal vi bekræfte at adressen tilhører dig. Vi har sendt en bekræftelseskode til %@. Indtast koden nedenfor:";
 
 "Verification code" = "Bekræftelseskode";
 
@@ -212,7 +212,7 @@
 
 "Proton Free" = "Proton Free";
 
-"Your payment was confirmed and your %@ account successfully created." = "Din betaling blev bekræftet, og din %@-konto blev oprettet.";
+"Your payment was confirmed and your %@ account successfully created." = "Din betaling blev bekræftet og din %@-konto oprettet.";
 
 "Your Proton account was successfully created." = "Din Proton-konto blev oprettet.";
 
@@ -246,21 +246,21 @@
 
 "You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "Din konto er endnu ikke påført nogen sikkerhedsnøgler. Se afsnittet om indstillinger på vores hjemmeside for at tilføje sikkerhedsnøgler.";
 
-"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "En fejl opstod ved hentning af dine sikkerhedsnøgler. Du kan også tjekke dem på Proton %@-hjemmesiden.";
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "Der opstod en fejl med at hente dine sikkerhedsnøgler. Du kan også kontrollere dem på Proton %@ webstedet.";
 
 "These are the security keys registered to your account" = "Disse sikkerhedsnøgler er registreret til din konto";
 
-"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "Din konto er endnu ikke påført nogen sikkerhedsnøgler. Brug Proton %@-webprogrammet til at tilføje sikkerhedsnøgler.";
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "Du har endnu ikke tilmeldt nogen sikkerhedsnøgler på din konto. Brug Proton %@ webapplikationen til at tilføje sikkerhedsnøgler.";
 
 "Security Keys" = "Sikkerhedsnøgler";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "Benyt Proton %@-webprogrammet til at håndtere, tilføje eller fjerne sikkerhedsnøgler.";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "Brug Proton %@-webapplikationen til at håndtere, tilføje eller fjerne sikkerhedsnøgler.";
 
 "Unexpected FIDO2 signature." = "Uventet FIDO2-signatur.";
 
 "We could not initiate the Secure Password update connection. Please try again." = "Vi kunne ikke starte forbindelsen til opdatering af Secure Password. Prøv igen.";
 
-"Join %@" = "Indgå i %@";
+"Join %@" = "Tilslut dig %@";
 
 "%@ added you to their Proton organization." = "%@ tilføjede dig til deres Proton-organisation.";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "Indlogning påkrævet på en anden enhed. Var det dig?";
 
-"Enter the confirmation code we sent on your other device for %@." = "Indtast bekræftelseskoden vi sendte på din anden enhed for %@.";
+"Enter the confirmation code we sent on your other device for %@." = "Indtast den bekræftelseskode, som vi sendte dig på din anden enhed for %@.";
 
 "Confirmation code" = "Bekræftelseskode";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "Godkend indlogningen fra en anden enhed";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "For at sikre, at det virkelig er dig, der forsøger at logge ind, bedes du dele bekræftelseskoden med din administrator %@, som dermed kan godkende anmodningen for %@.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "For at sikre at det virkelig er dig, der forsøger at logge ind, skal du dele bekræftelseskoden med din administrator %@, så anmodningen for %@ kan godkendes.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "For at sikre, at det virkelig er dig, der forsøger at logge ind på din konto, bedes du gennemgå bekræftelseskoden og godkende anmodningen fra en anden enhed.";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "Tillad adgang til kamera";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "For at logge ind med QR-kode, bliver du nødt til at give Proton %@ adgang til dit kamera. Du kan gøre dette i din enheds indstillinger.";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "For at logge ind med QR-kode skal du give Proton %@ adgang til dit kamera. Du kan gøre dette i din enheds indstillinger.";
 
 "Position QR code inside the square" = "Placer QR-koden inden for firkanten";
 

@@ -6,9 +6,9 @@
 
 "Grace_View_Title" = "Lösenordsåterställning";
 
-"We received a password reset request for **%@**." = "Vi har mottagit en begäran om lösenordsåterställning för **%@**";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
 
-"We received a password reset request for %@." = "Vi har mottagit en begäran om lösenordsåterställning för %@";
+"We received a password reset request for %@." = "We received a password reset request for %@";
 
 "If you didn't ask to reset your password, **cancel this request now**." = "Om du inte bad om att få återställa ditt lösenord, **avbryt denna begäran nu**.";
 
@@ -18,7 +18,7 @@
 
 "Insecure_View_line1" = "Du kan nu ändra ditt lösenord för kontot ";
 
-"You can change your password in %@." = "Du kan ändra ditt lösenord om %@.";
+"You can change your password in %@." = "You can change your password in %@.";
 
 "To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "För att vara säker på att det verkligen är du som försöker återställa ditt lösenord väntar vi 72 timmar innan vi godkänner begäran.";
 
@@ -44,9 +44,9 @@
 
 "If you didn't ask to reset your password, cancel this request now." = "Om du inte bad om att få återställa ditt lösenord, avbryt denna begäran nu.";
 
-"We received a password reset request for **%@**." = "Vi har mottagit en begäran om lösenordsåterställning för **%@**.";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
 
-"We received a password reset request for %@." = "Vi har mottagit en begäran om lösenordsåterställning för %@.";
+"We received a password reset request for %@." = "We received a password reset request for %@.";
 
 "Password reset cancelled" = "Lösenordsåterställning avbruten";
 
@@ -70,7 +70,7 @@
 
 "You can now reset your password" = "Du kan nu återställa ditt lösenord";
 
-"Reset available until %@." = "Återställning tillgänglig till %@.";
+"Reset available until %@." = "Reset available until %@.";
 
 "Change device to continue" = "Ändra enhet för att fortsätta";
 
@@ -78,4 +78,4 @@
 
 "To reset your password, go back to your active session on the originating device." = "För att återställa ditt lösenord, gå tillbaka till din aktiva session på den ursprungliga enheten.";
 
-"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "Du har %@ för att återställa ditt lösenord.\nDu måste göra detta på enheten och webbläsaren som du gjorde din begäran om lösenordsåterställning från.\nOm du inte bad om att få återställa ditt lösenord, avbryt begäran nu.";
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";

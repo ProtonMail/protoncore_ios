@@ -22,7 +22,7 @@
 
 "Wrong payment token status. Please relaunch the app. If error persists, contact support." = "สถานะโทเค็นการชำระเงินไม่ถูกต้อง โปรดเปิดแอปใหม่อีกครั้ง หากยังพบข้อผิดพลาด โปรดติดต่อฝ่ายสนับสนุน";
 
-"Do you want to activate the purchase for %@ address?" = "ต้องการเปิดใช้งานการซื้อสำหรับที่อยู่ %@ หรือไม่?";
+"Do you want to activate the purchase for %@ address?" = "Do you want to activate the purchase for %@ address?";
 
 "Yes, activate it for " = "ใช่ เปิดใช้งานสำหรับ ";
 

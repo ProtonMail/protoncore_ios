@@ -22,7 +22,7 @@
 
 "Wrong payment token status. Please relaunch the app. If error persists, contact support." = "Nepravilen status plačilnega žetona. Ponovno zaženite aplikacijo. Če se napaka nadaljuje, se obrnite na podporo.";
 
-"Do you want to activate the purchase for %@ address?" = "Ali želite aktivirati nakup za naslov %@?";
+"Do you want to activate the purchase for %@ address?" = "Do you want to activate the purchase for %@ address?";
 
 "Yes, activate it for " = "Da, aktiviraj za ";
 

@@ -1,0 +1,39 @@
+"pmsettings-settings-title" = "Tetapan";
+
+"pmsettings-settings-app-settings-section" = "Tetapan Apl";
+
+"pmsettings-settings-system-settings-section" = "Tetapan Sistem";
+
+"pmsettings-settings-system-settings-language-title" = "Bahasa";
+
+"pmsettings-settings-system-settings-language-description" = "Anda boleh memilih bahasa pilihan dalam tetapan sistem.";
+
+"pmsettings-settings-system-settings-language-button" = "Tetapkan bahasa dalam tetapan sistem.";
+
+"pmsettings-settings-system-settings-notifications-title" = "Pemberitahuan";
+
+"pmsettings-settings-system-settings-notifications-description" = "Kalendar ini boleh memaklumkan anda tentang acara yang berlaku atau jemputan. Jika anda mahu menerima pemberitahuan tolak, anda perlu mengubah tetapan sistem.";
+
+"pmsettings-settings-system-settings-notifications-button" = "Urus kebenaran dalam tetapan sistem";
+
+"pmsettings-settings-about-section" = "Perihal";
+
+"pmsettings-settings-about-acknowledgements" = "Penghargaan";
+
+"pmsettings-settings-about-privacy" = "Dasar Privasi";
+
+"pmsettings-settings-about-terms" = "Terma perkhidmatan";
+
+"pmsettings-settings-footer" = "App Version: %@";
+
+"Bug report" = "Laporan pepijat";
+
+"Send report" = "Hantar laporan";
+
+"Title" = "Tajuk";
+
+"What went wrong" = "Apa yang tidak kena";
+
+"Please describe the problem in as much detail as you can. If there was an error message, let us know what it said. Minimum 10 characters." = "Sila huraikan masalah ini dengan sedetail mungkin. Jika ada mesej ralat, beritahu kami kandungannya. Minimum 10 aksara.";
+
+"Your report was sent successfully" = "Laporan anda telah dihantar";

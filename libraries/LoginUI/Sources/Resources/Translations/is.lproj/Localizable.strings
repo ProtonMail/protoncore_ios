@@ -18,7 +18,7 @@
 
 "Search country" = "Leita að landi";
 
-"Code sent to %@" = "Kóði var sendur á %@";
+"Code sent to %@" = "Code sent to %@";
 
 "Request new code?" = "Biðja um nýjan kóða?";
 
@@ -360,7 +360,7 @@
 
 "Scan this code with your phone camera to sign in instantly." = "Scan this code with your phone camera to sign in instantly.";
 
-"Sign in to another device" = "Sign in to another device";
+"Sign in to another device" = "Skráðu þig inn á öðru tæki";
 
 "Sign in with your QR code" = "Sign in with your QR code";
 

@@ -1,0 +1,49 @@
+"support form" = "fọ́mù àtìlẹ́yìn";
+
+"email" = "ímeèlì";
+
+"Twitter" = "Twitter";
+
+"Troubleshooting" = "Yíyanjú ìṣòro";
+
+"Allow alternative routing" = "Gba yíyan ipa ọ̀nà míràn láàyè";
+
+"No internet connection" = "Kò sí àsopọ̀ ayélujára";
+
+"Internet Service Provider (ISP) problem" = "Ìṣòro olùpèsè iṣẹ́ ìtọ́jú íntánẹ́ẹ̀tì (ISP)";
+
+"Government block" = "Ìdẹ̀kun ìjọba";
+
+"Antivirus interference" = "Ìṣòro láti ọ̀dọ̀ àntívàírọ̀sù";
+
+"Proxy/Firewall interference" = "Ìṣòro láti ọ̀dọ̀ aṣojú tàbí ààbò orí kọ̀mpútà";
+
+"Proton is down" = "Proton kò ṣiṣẹ́";
+
+"Still can't find a solution" = "A kò tíì rí ojútùú";
+
+"In case Proton sites are blocked, this setting allows the app to try alternative network routing to reach Proton, which can be useful for bypassing firewalls or network issues. We recommend keeping this setting on for greater reliability. %1$@" = "In case Proton sites are blocked, this setting allows the app to try alternative network routing to reach Proton, which can be useful for bypassing firewalls or network issues. We recommend keeping this setting on for greater reliability. %1$@";
+
+"Learn more" = "Mọ̀ síi";
+
+"Please make sure that your internet connection is working." = "Ẹ rìí dáadáa pé àsopọ̀ ayélujára yín ń ṣiṣẹ́.";
+
+"Try connecting to Proton from a different network (or use %1$@ or %2$@)." = "Try connecting to Proton from a different network (or use %1$@ or %2$@).";
+
+"Your country may be blocking access to Proton. Try using %1$@ (or any other VPN) or %2$@ to access Proton." = "Your country may be blocking access to Proton. Try using %1$@ (or any other VPN) or %2$@ to access Proton.";
+
+"Temporarily disable or remove your antivirus software." = "Paná sọ́fweà àntívàírọ̀sù yín fún ìgbà díẹ̀ tàbí yọ ọ́ kúrò.";
+
+"Disable any proxies or firewalls, or contact your network administrator." = "Paná àwọn próksì tàbí ààbò orí kọ̀mpútà, tàbí kí ẹ bá olùdarí nẹ́tíwọ́ọ̀kì yín sọ̀rọ̀.";
+
+"Check Proton Status for our system status." = "Ẹ wo Proton Status fún ipò ètò wa.";
+
+"Proton Status" = "Proton Status";
+
+"Contact us directly through our support form, email (support@protonmail.zendesk.com), or Twitter." = "Ẹ kàn sí wa tààrà nípasẹ̀ fọ́mù àtìlẹ́yìn wa, ímeèlì (support@protonmail.zendesk.com) tàbí Twitter.";
+
+"Subject..." = "Àkòrí...";
+
+"Please share your problem." = "Ẹ ṣe alábàápín ìṣòro yín.";
+
+"Back" = "Padà";

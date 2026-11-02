@@ -6,9 +6,9 @@
 
 "Grace_View_Title" = "パスワードのリセット";
 
-"We received a password reset request for **%@**." = "**%@** のパスワードリセットリクエストを受け取りました";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
 
-"We received a password reset request for %@." = "%@ のパスワードリセットリクエストを受け取りました";
+"We received a password reset request for %@." = "We received a password reset request for %@";
 
 "If you didn't ask to reset your password, **cancel this request now**." = "もしパスワードのリセットをリクエストしていない場合は、**今すぐこのリクエストをキャンセル**してください。";
 
@@ -18,7 +18,7 @@
 
 "Insecure_View_line1" = "アカウントのパスワードを変更できます。 ";
 
-"You can change your password in %@." = "%@でパスワードを変更できます。";
+"You can change your password in %@." = "You can change your password in %@.";
 
 "To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "パスワードをリセットしようとしているのが本当にあなたであることを確認するために、リクエストを承認する前に72時間待ちます。";
 
@@ -44,9 +44,9 @@
 
 "If you didn't ask to reset your password, cancel this request now." = "もしパスワードのリセットをリクエストしていない場合は、今すぐこのリクエストをキャンセルしてください。";
 
-"We received a password reset request for **%@**." = "**%@** のパスワードリセットリクエストを受け取りました。";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
 
-"We received a password reset request for %@." = "%@ のパスワードリセットリクエストを受け取りました。";
+"We received a password reset request for %@." = "We received a password reset request for %@.";
 
 "Password reset cancelled" = "パスワードのリセットがキャンセルされました";
 
@@ -70,7 +70,7 @@
 
 "You can now reset your password" = "パスワードをリセットできるようになりました";
 
-"Reset available until %@." = "%@までリセットできます。";
+"Reset available until %@." = "Reset available until %@.";
 
 "Change device to continue" = "続行するにはデバイスを変更してください";
 
@@ -78,4 +78,4 @@
 
 "To reset your password, go back to your active session on the originating device." = "パスワードをリセットするには、元のデバイスのアクティブなセッションに戻ってください。";
 
-"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "パスワードをリセットするには、%@ が必要です。\nパスワードのリセットのリクエストを行ったデバイスとブラウザでこれを行う必要があります。\nパスワードのリセットを要求していない場合は、今すぐキャンセルしてください。";
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";

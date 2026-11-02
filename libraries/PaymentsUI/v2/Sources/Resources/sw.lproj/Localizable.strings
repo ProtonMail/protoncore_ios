@@ -1,0 +1,59 @@
+"All_cycle" = "Mizunguko yote ya malipo";
+
+"Available_plans_section_title" = "Pandisha daraja la mpango wako";
+
+"Available_subscriptions_view_subtitle" = "Mipango yetu kwa faragha yako";
+
+"Available_subscriptions_view_title" = "Teua mpango";
+
+"Current_free_plan_name" = "Free";
+
+"Current_plan_exipiration" = "Usajili wako utaisha muda tarehe";
+
+"Current_plan_renewal" = "Usajili wako utahuishwa kiotomatiki tarehe";
+
+"Error_view_button_title" = "Jaribu tena";
+
+"Error_view_message" = "Hatukuweza kupakia ukurasa huu. Tafadhali onyesha upya ukurasa au kagua muunganisho wako wa intaneti.";
+
+"Error_view_title" = "Hitilafu fulani imetokea";
+
+"Loading_plans_message" = "Inaleta mipango yako...";
+
+"Monthly_cycle" = "Mwezi 1";
+
+"No_available_plan_message" = "Usajili wako hauwezi kudhibitiwa ndani ya programu ya simu.";
+
+"No_available_plan_title" = "Hakuna mipango inayopatikana";
+
+"No_filtered_plan_message" = "Tafadhali teua mzunguko mwingine wa malipo";
+
+"No_filtered_plan_title" = "Hakuna mipango iliyopatikana";
+
+"Plans_footer_disclaimer" = "Hauwezi kudhibiti usajili ndani ya programu ya simu.";
+
+"Purchase_button_title" = "Get %@";
+
+"Select_plan_nav_title" = "Teua mpango";
+
+"Subscriptions_nav_title" = "Usajili";
+
+"Transaction_cancelled_by_user" = "Muamala ulighairiwa na mtumiaji";
+
+"Transaction_process_error" = "Hitilafu fulani imetokea, tafadhali jaribu tena. Tatizo likiendelea, tafadhali wasiliana na timu yetu ya usaidizi.";
+
+"Transaction_state_payment_account_update_complete" = "Akaunti imesasishwa";
+
+"Transaction_state_payment_account_update_progress" = "Inasasisha akaunti yako";
+
+"Transaction_state_payment_confirmation_complete" = "Malipo yamethibitishwa";
+
+"Transaction_state_payment_confirmation_progress" = "Inathibitisha malipo yako";
+
+"Transaction_state_view_subtitle" = "Hii haitachukua zaidi ya dakika moja.";
+
+"Transaction_state_view_title" = "Malipo yako yanathibitishwa...";
+
+"Yearly_cycle" = "Miezi 12";
+
+"Transaction_pending" = "Ununuzi unasubiri. Utaendelea mara tu hatua zinazohitajika zitakapotimizwa.";

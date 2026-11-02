@@ -6,9 +6,9 @@
 
 "Grace_View_Title" = "รีเซ็ตรหัสผ่าน";
 
-"We received a password reset request for **%@**." = "ได้รับคำขอรีเซ็ตรหัสผ่านสำหรับ **%@**";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
 
-"We received a password reset request for %@." = "ได้รับคำขอรีเซ็ตรหัสผ่านสำหรับ %@";
+"We received a password reset request for %@." = "We received a password reset request for %@";
 
 "If you didn't ask to reset your password, **cancel this request now**." = "หากไม่ได้ขอรีเซ็ตรหัสผ่าน **ให้ยกเลิกคำขอนี้ทันที**";
 
@@ -18,7 +18,7 @@
 
 "Insecure_View_line1" = "สามารถเปลี่ยนรหัสผ่านของบัญชี ";
 
-"You can change your password in %@." = "สามารถเปลี่ยนรหัสผ่านได้ใน %@";
+"You can change your password in %@." = "You can change your password in %@.";
 
 "To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "เพื่อให้แน่ใจว่าเป็นเจ้าของบัญชีที่ต้องการรีเซ็ตรหัสผ่าน จะต้องรอ 72 ชั่วโมงก่อนคำขอได้รับการอนุมัติ";
 
@@ -44,9 +44,9 @@
 
 "If you didn't ask to reset your password, cancel this request now." = "หากไม่ได้ขอรีเซ็ตรหัสผ่าน ให้ยกเลิกคำขอนี้ทันที";
 
-"We received a password reset request for **%@**." = "ได้รับคำขอรีเซ็ตรหัสผ่านสำหรับ **%@**";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
 
-"We received a password reset request for %@." = "ได้รับคำขอรีเซ็ตรหัสผ่านสำหรับ %@";
+"We received a password reset request for %@." = "We received a password reset request for %@.";
 
 "Password reset cancelled" = "ยกเลิกการรีเซ็ตรหัสผ่านแล้ว";
 
@@ -70,7 +70,7 @@
 
 "You can now reset your password" = "สามารถรีเซ็ตรหัสผ่านได้แล้ว";
 
-"Reset available until %@." = "รีเซ็ตได้ถึง %@";
+"Reset available until %@." = "Reset available until %@.";
 
 "Change device to continue" = "เปลี่ยนอุปกรณ์เพื่อดำเนินการต่อ";
 
@@ -78,4 +78,4 @@
 
 "To reset your password, go back to your active session on the originating device." = "เพื่อรีเซ็ตรหัสผ่าน ให้กลับไปที่เซสชันที่ใช้งานอยู่บน อุปกรณ์ต้นทาง";
 
-"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "มีเวลา %@ ในการรีเซ็ตรหัสผ่าน\nต้องดำเนินการบนอุปกรณ์และเบราว์เซอร์ที่ใช้ส่งคำขอรีเซ็ตรหัสผ่าน\nหากไม่ได้ขอรีเซ็ตรหัสผ่าน ให้ยกเลิกคำขอนี้ทันที";
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";

@@ -16,19 +16,19 @@
 
 "You cannot manage subscriptions inside the mobile application." = "U kunt geen abonnementen beheren in de mobiele applicatie.";
 
-"Your plan will automatically renew on %@" = "Uw abonnement wordt automatisch verlengd op %@";
+"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
 
-"Current plan will expire on %@" = "Huidig abonnement verloopt op %@";
+"Current plan will expire on %@" = "Current plan will expire on %@";
 
 "Contact an administrator to make changes to your Proton subscription." = "Neem contact op met een beheerder om wijzigingen aan te brengen in uw Proton abonnement.";
 
-"%1$@ of %2$@" = "%1$@ van %2$@";
+"%1$@ of %2$@" = "%1$@ of %2$@";
 
-"%@ storage" = "%@ Opslag";
+"%@ storage" = "%@ storage";
 
-"%@ storage / user" = "%@ opslagruimte / gebruiker";
+"%@ storage / user" = "%@ storage / user";
 
-"for %@" = "voor %@";
+"for %@" = "for %@";
 
 "Custom email addresses" = "Aangepaste e-mailadressen";
 
@@ -80,7 +80,7 @@
 
 "Unlimited folders, labels, and filters" = "Ongelimiteerd aantal mappen, labels en filters";
 
-"Up to %@ storage" = "Tot %@ Opslag";
+"Up to %@ storage" = "Up to %@ storage";
 
 "Free VPN on a single device" = "Gratis VPN op één apparaat";
 
@@ -96,13 +96,13 @@
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "Krijg %@";
+"Get %@" = "Get %@";
 
 "Get Proton for free" = "Krijg Proton gratis";
 
 "Extend subscription" = "Abonnement verlengen";
 
-"%@ of %@" = "%@ van %@";
+"%@ of %@" = "%@ of %@";
 
 "Connection issues" = "Verbindingsproblemen";
 

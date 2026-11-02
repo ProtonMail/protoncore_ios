@@ -16,7 +16,7 @@
 
 "Remove" = "移除";
 
-"Are you sure you want to sign out %@?" = "确定要退出账户 %@ 吗？";
+"Are you sure you want to sign out %@?" = "Are you sure you want to sign out %@?";
 
 "Dismiss account switcher" = "忽略切换账户";
 

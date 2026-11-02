@@ -16,19 +16,19 @@
 
 "You cannot manage subscriptions inside the mobile application." = "Du kan inte hantera prenumerationer i mobilapplikationen.";
 
-"Your plan will automatically renew on %@" = "Ditt paket kommer förnyas automatiskt den %@";
+"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
 
-"Current plan will expire on %@" = "Nuvarande paket kommer löpa ut den %@";
+"Current plan will expire on %@" = "Current plan will expire on %@";
 
 "Contact an administrator to make changes to your Proton subscription." = "Kontakta en administratör för att göra ändringar i din Proton-prenumeration.";
 
-"%1$@ of %2$@" = "%1$@ av %2$@";
+"%1$@ of %2$@" = "%1$@ of %2$@";
 
-"%@ storage" = "%@ lagringsutrymme";
+"%@ storage" = "%@ storage";
 
-"%@ storage / user" = "%@ lagringsutrymme/användare";
+"%@ storage / user" = "%@ storage / user";
 
-"for %@" = "för %@";
+"for %@" = "for %@";
 
 "Custom email addresses" = "Anpassade e-postadresser";
 
@@ -80,7 +80,7 @@
 
 "Unlimited folders, labels, and filters" = "Obegränsade mappar, etiketter och filter";
 
-"Up to %@ storage" = "Upp till %@ lagringsutrymme";
+"Up to %@ storage" = "Up to %@ storage";
 
 "Free VPN on a single device" = "Gratis VPN på en enhet";
 
@@ -96,13 +96,13 @@
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "Skaffa %@";
+"Get %@" = "Get %@";
 
 "Get Proton for free" = "Skaffa Proton gratis";
 
 "Extend subscription" = "Förläng prenumeration";
 
-"%@ of %@" = "%@ av %@";
+"%@ of %@" = "%@ of %@";
 
 "Connection issues" = "Anslutningsproblem";
 

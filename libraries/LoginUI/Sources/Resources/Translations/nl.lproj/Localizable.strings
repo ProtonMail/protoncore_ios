@@ -18,13 +18,13 @@
 
 "Search country" = "Zoek land";
 
-"Code sent to %@" = "Code verzonden naar %@";
+"Code sent to %@" = "Code sent to %@";
 
 "Request new code?" = "Nieuwe code aanvragen?";
 
 "Resend" = "Opnieuw versturen";
 
-"Get a replacement code sent to %@." = "Laat een vervangende code sturen naar %@.";
+"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
 
 "Request new code" = "Nieuwe code aanvragen";
 
@@ -70,7 +70,7 @@
 
 "Proton address required" = "Proton-adres vereist";
 
-"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "U hebt een Proton-e-mailadres nodig om Proton Mail en Proton Calendar te gebruiken.\nU zult nog steeds in staat zijn om %@ te gebruiken om in te loggen en uw account te herstellen.";
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
 
 "Username" = "Gebruikersnaam";
 
@@ -174,7 +174,7 @@
 
 "Account verification" = "Accountverificatie";
 
-"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "Voor uw veiligheid moeten wij verifiëren dat het door u ingevoerde adres aan u toebehoort. Wij hebben een verificatiecode gestuurd naar %@. Voer de code hieronder in:";
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:";
 
 "Verification code" = "Verificatiecode";
 
@@ -212,7 +212,7 @@
 
 "Proton Free" = "Proton Free";
 
-"Your payment was confirmed and your %@ account successfully created." = "Uw betaling is bevestigd en uw %@ account is succesvol aangemaakt.";
+"Your payment was confirmed and your %@ account successfully created." = "Your payment was confirmed and your %@ account successfully created.";
 
 "Your Proton account was successfully created." = "Uw Proton-account is aangemaakt.";
 
@@ -246,15 +246,15 @@
 
 "You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "U hebt nog geen beveiligingssleutels geregistreerd in uw account. Bezoek de sectie instellingen op onze website om beveiligingssleutels toe te voegen.";
 
-"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "Er is een fout opgetreden bij het ophalen van uw beveiligingssleutels. U kunt deze ook bekijken op de Proton %@ website.";
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
 
 "These are the security keys registered to your account" = "Dit zijn de beveiligingssleutels die geregistreerd zijn op uw account";
 
-"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "U hebt nog geen beveiligingssleutels geregistreerd in uw account. Gebruik de Proton %@ webapplicatie om beveiligingssleutels toe te voegen.";
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
 
 "Security Keys" = "Beveiligingssleutels";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "Om beveiligingssleutels te beheren, toe te voegen of te verwijderen gebruikt u de Proton %@ webapplicatie.";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
 
 "Unexpected FIDO2 signature." = "Onverwachte FIDO2 handtekening.";
 
@@ -262,7 +262,7 @@
 
 "Join %@" = "Join %@";
 
-"%@ added you to their Proton organization." = "%@ heeft u aan hun Proton organisatie toegevoegd.";
+"%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
 
 "Continue" = "Doorgaan";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "Inloggen op een ander apparaat. Was u dit?";
 
-"Enter the confirmation code we sent on your other device for %@." = "Voer de bevestigingscode in die we op uw andere apparaat voor %@ hebben verzonden.";
+"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
 
 "Confirmation code" = "Bevestigingscode";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "De aanmelding vanaf een ander apparaat goedkeuren";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Om zeker te zijn dat u echt probeert in te loggen, deel de bevestigingscode met uw beheerder %@ zodat deze het verzoek voor %@ kan goedkeuren.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "Om er zeker van te zijn dat u het echt bent die zich probeert aan te melden bij uw account, controleer de bevestigingscode en keur uw verzoek goed vanaf een ander apparaat.";
 
@@ -326,7 +326,7 @@
 
 "Grant access to user?" = "Toegang verlenen aan gebruiker?";
 
-"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ vraagt u om hulp bij hun Proton Account met een enkel signaal.\n\nVoer de bevestigingscode in die we naar deze gebruiker hebben gestuurd.";
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
 
 "Grant access" = "Toegang verlenen";
 
@@ -380,7 +380,7 @@
 
 "Verifying..." = "Verifiëren...";
 
-"You’re signed in to %@ on the other device." = "U bent ingelogd bij %@ op het andere apparaat.";
+"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
 
 "You're signed in" = "U bent ingelogd";
 
@@ -396,7 +396,7 @@
 
 "Go to Settings" = "Ga naar instellingen";
 
-"to Proton %@" = "naar Proton %@";
+"to Proton %@" = "to Proton %@";
 
 "Something went wrong" = "Er is iets fout gegaan";
 
@@ -408,7 +408,7 @@
 
 "Allow access to camera" = "Geef toegang tot camera";
 
-"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "Om een QR-code te scannen en in te loggen op een ander apparaat, verleent u Proton %@ toegang tot uw camera.";
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
 
 "You're always in control: You can change this anytime in your device settings." = "U heeft altijd de controle: u kunt dit op elk moment wijzigen in de instellingen van het apparaat.";
 
@@ -426,7 +426,7 @@
 
 "Continue as guest" = "Ga verder als gast";
 
-"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "Door deze app te gebruiken, accepteert u onze [Algemene voorwaarden](%1$@) en erkent u ons [Privacybeleid](%2$@).";
+"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@).";
 
 "Tap **Scan QR code**" = "Tik op **scan QR-code**";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "Verleen toegang tot de camera";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "Om in te loggen met de QR-code, moet u Proton %@ toegang geven tot uw camera. U kunt dit doen in de instellingen van uw apparaat.";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
 
 "Position QR code inside the square" = "Plaats QR-code in het vierkant";
 

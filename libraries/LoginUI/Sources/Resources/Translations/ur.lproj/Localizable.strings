@@ -1,0 +1,493 @@
+"Privacy by default" = "بطور ڈیفالٹ رازداری";
+
+"Proton address required" = "Proton پتہ درکار ہے";
+
+"Update required" = "اپ ڈیٹ درکار ہے";
+
+"Please enter your Proton Account password." = "براہِ کرم اپنے Proton اکاؤنٹ کا پاس ورڈ درج کریں۔";
+
+"OK" = "ٹھیک ہے";
+
+"Help" = "مدد";
+
+"Continue" = "جاری رکھیں";
+
+"Password" = "پاس ورڈ";
+
+"The Proton servers are unreachable. It might be caused by wrong network configuration, Proton servers not working or Proton servers being blocked" = "Proton سرورز تک رسائی نہیں ہو سکتی۔ اس کی وجہ غلط نیٹ ورک کنفیگریشن، Proton سرورز کا کام نہ کرنا یا Proton سرورز کا بلاک ہونا ہو سکتی ہے۔";
+
+"Search country" = "ملک تلاش کریں";
+
+"Code sent to %@" = "Code sent to %@";
+
+"Request new code?" = "نیا کوڈ چاہیے؟";
+
+"Resend" = "دوبارہ بھیجیں";
+
+"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
+
+"Request new code" = "نیا کوڈ طلب کریں";
+
+"Enter your Proton Account details." = "اپنے Proton اکاؤنٹ کی تفصیلات درج کریں۔";
+
+"Email or username" = "ای میل یا صارف نام";
+
+"Sign in" = "سائن ان کریں";
+
+"Sign in with password" = "پاس ورڈ سے سائن ان کریں";
+
+"Sign in with SSO" = "SSO سے سائن ان کریں";
+
+"Sign in with a QR code" = "QR کوڈ سے سائن ان کریں";
+
+"Sign in to your organization" = "اپنی تنظیم میں سائن ان کریں";
+
+"Create an account" = "اکاؤنٹ بنائیں";
+
+"How can we help?" = "ہم کس طرح مدد کر سکتے ہیں؟";
+
+"Forgot username" = "صارف نام بھول گئے";
+
+"Forgot password" = "پاس ورڈ بھول گئے";
+
+"Other sign-in issues" = "سائن ان کے دیگر مسائل";
+
+"Customer support" = "کسٹمر سپورٹ";
+
+"Still need help? Contact us directly." = "اب بھی مدد چاہیے؟ ہم سے براہِ راست رابطہ کریں۔";
+
+"Please enter your Proton Account email or username." = "براہِ کرم اپنے Proton اکاؤنٹ کا ای میل یا صارف نام درج کریں۔";
+
+"Complete Setup" = "سیٹ اپ مکمل کریں";
+
+"Your account is missing keys, please sign in on web to automatically generate required keys. Once you have signed in on web, please return to the app and sign in." = "آپ کے اکاؤنٹ میں کلیدیں موجود نہیں ہیں۔ براہِ کرم ضروری کلیدیں خودکار طور پر بنانے کے لیے ویب پر سائن ان کریں۔ ویب پر سائن ان کرنے کے بعد براہِ کرم ایپ پر واپس آ کر سائن ان کریں۔";
+
+"Account setup required" = "اکاؤنٹ سیٹ اپ درکار ہے";
+
+"Incorrect mailbox password" = "غلط میل باکس پاس ورڈ";
+
+"Your session has expired. Please log in again." = "آپ کے سیشن کی میعاد ختم ہو گئی ہے۔ براہِ کرم دوبارہ لاگ ان کریں۔";
+
+"Proton address required" = "Proton پتہ درکار ہے";
+
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
+
+"Username" = "صارف نام";
+
+"Please enter a username." = "براہِ کرم صارف نام درج کریں۔";
+
+"Unlock your mailbox" = "اپنا میل باکس ان لاک کریں";
+
+"Mailbox password" = "میل باکس پاس ورڈ";
+
+"Unlock" = "ان لاک کریں";
+
+"Forgot password" = "پاس ورڈ بھول گئے";
+
+"Two-factor authentication" = "دو عنصر کی تصدیق";
+
+"Authenticate" = "تصدیق کریں";
+
+"Two-factor code" = "دو عنصر کا کوڈ";
+
+"Recovery code" = "بازیابی کوڈ";
+
+"Use recovery code" = "بازیابی کوڈ استعمال کریں";
+
+"Use two-factor code" = "دو عنصر کا کوڈ استعمال کریں";
+
+"Enter the 6-digit code." = "6 ہندسوں کا کوڈ درج کریں۔";
+
+"Enter an 8-character recovery code." = "8 حروف کا بازیابی کوڈ درج کریں۔";
+
+"Learn more" = "مزید جانیں";
+
+"Change your password" = "اپنا پاس ورڈ تبدیل کریں";
+
+"Change password" = "پاس ورڈ تبدیل کریں";
+
+"To use the Proton app as a member of an organization, you first need to change your password by signing into Proton through a browser." = "تنظیم کے رکن کے طور پر Proton ایپ استعمال کرنے کے لیے آپ کو پہلے براؤزر کے ذریعے Proton میں سائن ان کر کے اپنا پاس ورڈ تبدیل کرنا ہوگا۔";
+
+"Error occured" = "نقص پیش آیا۔";
+
+"Create your Proton Account" = "اپنا Proton اکاؤنٹ بنائیں";
+
+"One account for all Proton services." = "تمام Proton سروسز کے لیے ایک اکاؤنٹ۔";
+
+"Next" = "اگلا";
+
+"Use your current email instead" = "اس کے بجائے اپنا موجودہ ای میل استعمال کریں";
+
+"Create a secure Proton Mail address instead" = "اس کے بجائے محفوظ Proton Mail پتہ بنائیں";
+
+"Email" = "ای میل";
+
+"Create your password" = "اپنا پاس ورڈ بنائیں";
+
+"Password must contain at least 8 characters" = "پاس ورڈ میں کم از کم 8 حروف ہونے چاہئیں";
+
+"Repeat password" = "پاس ورڈ دوبارہ لکھیں";
+
+"Domain" = "ڈومین";
+
+"Set recovery method" = "بازیابی کا طریقہ مقرر کریں";
+
+"Set recovery method (optional)" = "بازیابی کا طریقہ مقرر کریں (اختیاری)";
+
+"We will send recovery instructions to this email or phone number if you get locked out of your account." = "اگر آپ کا اکاؤنٹ لاک ہو جائے تو ہم اس ای میل یا فون نمبر پر بازیابی کی ہدایات بھیجیں گے۔";
+
+"Email" = "ای میل";
+
+"Phone" = "فون";
+
+"Recovery email" = "بازیابی ای میل";
+
+"Recovery phone number" = "بازیابی فون نمبر";
+
+"By clicking Next, you agree with Proton's Terms and Conditions" = "Next پر کلک کر کے آپ Proton کی شرائط و ضوابط سے اتفاق کرتے ہیں";
+
+"By clicking Next, you agree with Proton's Terms and Conditions and Privacy Policy" = "Next پر کلک کر کے آپ Proton کی شرائط و ضوابط اور رازداری کی پالیسی سے اتفاق کرتے ہیں";
+
+"Terms and Conditions" = "شرائط و ضوابط";
+
+"Privacy Policy" = "رازداری کی پالیسی";
+
+"Skip" = "چھوڑ دیں";
+
+"Skip recovery method?" = "بازیابی کا طریقہ چھوڑ دیں؟";
+
+"A recovery method will help you access your account in case you forget your password or get locked out of your account." = "بازیابی کا طریقہ آپ کو اکاؤنٹ تک رسائی حاصل کرنے میں مدد دے گا، اگر آپ اپنا پاس ورڈ بھول جائیں یا آپ کا اکاؤنٹ لاک ہو جائے۔";
+
+"Set recovery method" = "بازیابی کا طریقہ مقرر کریں";
+
+"Your account is being created" = "آپ کا اکاؤنٹ بنایا جا رہا ہے";
+
+"This should take no more than a minute." = "اس میں ایک منٹ سے زیادہ وقت نہیں لگے گا۔";
+
+"Creating your account" = "آپ کا اکاؤنٹ بنایا جا رہا ہے";
+
+"Generating your address" = "آپ کا پتہ بنایا جا رہا ہے";
+
+"Securing your account" = "آپ کا اکاؤنٹ محفوظ کیا جا رہا ہے";
+
+"Verifying your payment" = "آپ کی ادائیگی کی تصدیق کی جا رہی ہے";
+
+"Account verification" = "اکاؤنٹ کی توثیق";
+
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:";
+
+"Verification code" = "توثیقی کوڈ";
+
+"Enter the 6-digit code." = "6 ہندسوں کا کوڈ درج کریں۔";
+
+"Did not receive a code?" = "کوڈ موصول نہیں ہوا؟";
+
+"Terms and Conditions" = "شرائط و ضوابط";
+
+"Privacy Policy" = "رازداری کی پالیسی";
+
+"Invalid token request" = "غلط ٹوکن درخواست";
+
+"Invalid token error" = "غلط ٹوکن کا نقص";
+
+"Create user failed" = "صارف نہیں بنایا جا سکا۔";
+
+"Invalid hashed password" = "غلط ہیش شدہ پاس ورڈ";
+
+"Password can not be empty.\nPlease try again." = "پاس ورڈ خالی نہیں ہو سکتا۔\nبراہِ کرم دوبارہ کوشش کریں۔";
+
+"Passwords do not match.\nPlease try again." = "پاس ورڈ ایک دوسرے سے مماثل نہیں ہیں۔\nبراہِ کرم دوبارہ کوشش کریں۔";
+
+"Email address already used." = "یہ ای میل پتہ پہلے ہی استعمال ہو چکا ہے۔";
+
+"Please ask your admin to configure your sub-user." = "براہِ کرم اپنے ایڈمن سے کہیں کہ وہ آپ کے ذیلی صارف کی ترتیب بنائیں۔";
+
+"Would you like to receive a new verification code or use an alternate email address?" = "کیا آپ نیا توثیقی کوڈ موصول کرنا چاہیں گے یا کوئی متبادل ای میل پتہ استعمال کرنا چاہیں گے؟";
+
+"Change email address" = "ای میل پتہ تبدیل کریں";
+
+"Congratulations" = "مبارک ہو";
+
+"Your Proton Free account was successfully created." = "آپ کا Proton Free اکاؤنٹ بن گیا ہے۔";
+
+"Proton Free" = "Proton Free";
+
+"Your payment was confirmed and your %@ account successfully created." = "Your payment was confirmed and your %@ account successfully created.";
+
+"Your Proton account was successfully created." = "آپ کا Proton اکاؤنٹ بن گیا ہے۔";
+
+"Enjoy the world of privacy." = "رازداری کی دنیا سے لطف اٹھائیں۔";
+
+"Cancel" = "منسوخ کریں";
+
+"Sign in" = "سائن ان کریں";
+
+"Troubleshoot" = "مسائل حل کریں";
+
+"Please choose how you want to confirm your identity." = "براہِ کرم انتخاب کریں کہ آپ اپنی شناخت کیسے تصدیق کرنا چاہیں۔";
+
+"One-time code" = "ایک بار استعمال ہونے والا کوڈ";
+
+"Security key" = "سیکیورٹی کی";
+
+"Two-Factor Authentication" = "دو عنصر کی تصدیق";
+
+"Present a security key linked to your Proton Account." = "اپنے Proton اکاؤنٹ سے منسلک سیکیورٹی کی پیش کریں۔";
+
+"Learn more" = "مزید جانیں";
+
+"Invalid state. Please quit the app and try again in a few minutes." = "غلط حالت۔ براہِ کرم ایپ بند کریں اور چند منٹ بعد دوبارہ کوشش کریں۔";
+
+"There was a problem reading your security key." = "آپ کی سیکیورٹی کی پڑھنے میں مسئلہ پیش آیا۔";
+
+"We received an authorization from a type we don't support yet." = "ہمیں ایسی قسم سے اجازت موصول ہوئی ہے جسے ہم ابھی سپورٹ نہیں کرتے۔";
+
+"Fetching your security keys details" = "آپ کی سیکیورٹی کیز کی تفصیلات حاصل کی جا رہی ہیں";
+
+"You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "آپ کے اکاؤنٹ میں ابھی کوئی سیکیورٹی کی شامل نہیں ہے۔ سیکیورٹی کیز شامل کرنے کے لیے براہِ کرم ہماری ویب سائٹ کے سیٹنگز سیکشن پر جائیں۔";
+
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
+
+"These are the security keys registered to your account" = "یہ وہ سیکیورٹی کیز ہیں جو آپ کے اکاؤنٹ میں رجسٹرڈ ہیں۔";
+
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
+
+"Security Keys" = "سیکیورٹی کیز";
+
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
+
+"Unexpected FIDO2 signature." = "غیر متوقع FIDO2 دستخط۔";
+
+"We could not initiate the Secure Password update connection. Please try again." = "ہم Secure Password اپ ڈیٹ کنکشن شروع نہیں کر سکے۔ براہِ کرم دوبارہ کوشش کریں۔";
+
+"Join %@" = "Join %@";
+
+"%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
+
+"Continue" = "جاری رکھیں";
+
+"Set a backup password to continue. This password will allow you to sign in and recover your data if you get locked out of your Proton Account, so make sure to keep it somewhere safe." = "جاری رکھنے کے لیے ایک بیک اپ پاس ورڈ مقرر کریں۔ اگر آپ کا Proton اکاؤنٹ لاک ہو جائے تو یہ پاس ورڈ آپ کو سائن ان کرنے اور آپ کا ڈیٹا بازیافت کرنے کی اجازت دے گا، اس لیے اسے کسی محفوظ جگہ رکھیں۔";
+
+"Backup password" = "بیک اپ پاس ورڈ";
+
+"Repeat backup password" = "بیک اپ پاس ورڈ دہرائیں";
+
+"Password cannot be empty" = "پاس ورڈ خالی نہیں ہو سکتا۔";
+
+"Password must contain at least 8 characters" = "پاس ورڈ میں کم از کم 8 حروف ہونے چاہئیں";
+
+"Password doesn't match" = "پاس ورڈ مماثل نہیں ہے۔";
+
+"Sign-in requested on another device. Was it you?" = "کسی دوسرے ڈیوائس پر سائن ان کی درخواست کی گئی۔ کیا یہ درخواست آپ نے کی؟";
+
+"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
+
+"Confirmation code" = "تصدیقی کوڈ";
+
+"If you didn't make this request, cancel it now." = "اگر آپ نے یہ درخواست نہیں کی تو اسے ابھی منسوخ کریں۔";
+
+"Yes, it was me" = "جی ہاں، یہ درخواست میں نے کی";
+
+"No, it wasn't me" = "نہیں، یہ درخواست میں نے نہیں کی";
+
+"Share the confirmation code with your administrator" = "تصدیقی کوڈ اپنے ایڈمن کے ساتھ شیئر کریں";
+
+"Approve the sign-in from another device" = "دوسرے ڈیوائس سے سائن ان کی منظوری دیں";
+
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
+
+"To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "اس بات کو یقینی بنانے کے لیے کہ اپنے اکاؤنٹ میں سائن ان کی درخواست واقعی آپ ہی کی ہے، تصدیقی کوڈ کا جائزہ لیں اور دوسرے ڈیوائس سے درخواست منظور کریں۔";
+
+"Use backup password instead" = "اس کے بجائے بیک اپ پاس ورڈ استعمال کریں";
+
+"Ask administrator for help" = "ایڈمن سے مدد طلب کریں";
+
+"Devices available:" = "دستیاب ڈیوائسز:";
+
+"Operation couldn't be completed. Please try again." = "عمل مکمل نہیں کیا جا سکا۔ براہِ کرم دوبارہ کوشش کریں۔";
+
+"Enter your backup password" = "اپنا بیک اپ پاس ورڈ درج کریں";
+
+"To make sure it’s really you trying to sign-in, please enter your backup password." = "اس بات کو یقینی بنانے کے لیے کہ سائن ان کی درخواست واقعی آپ ہی کی ہے، براہِ کرم اپنا بیک اپ پاس ورڈ درج کریں۔";
+
+"Access granted" = "رسائی دی گئی";
+
+"Access denied" = "رسائی سے انکار";
+
+"For your security, you have been signed out of all your other active devices. Before accessing your account, you’ll need to enter a new backup password." = "آپ کی حفاظت کے لیے، آپ کو آپ کے دیگر تمام فعال ڈیوائسز سے سائن آؤٹ کر دیا گیا ہے۔ اپنے اکاؤنٹ تک رسائی سے پہلے آپ کو ایک نیا بیک اپ پاس ورڈ درج کرنا ہوگا۔";
+
+"Contact your administrator if the problem persists." = "اگر مسئلہ برقرار رہے تو اپنے ایڈمن سے رابطہ کریں۔";
+
+"Back to sign-in" = "سائن ان پر واپس جائیں";
+
+"Ask your administrator for access?" = "اپنے ایڈمن سے رسائی طلب کریں؟";
+
+"This will sign you out of your other devices and you will have to create a new backup password." = "اس سے آپ اپنے دیگر ڈیوائسز سے سائن آؤٹ ہو جائیں گے اور آپ کو ایک نیا بیک اپ پاس ورڈ بنانا ہوگا۔";
+
+"Grant access to user?" = "صارف کو رسائی دی جائے؟";
+
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
+
+"Grant access" = "رسائی دیں";
+
+"Deny access" = "رسائی سے انکار کریں";
+
+"Signing you in" = "آپ کو سائن ان کیا جا رہا ہے";
+
+"to your organization" = "آپ کی تنظیم میں";
+
+"Sign in with single sign-on" = "single sign-on کے ساتھ سائن ان کریں";
+
+"Your organization uses SSO. Continue to sign in with your third-party SSO provider." = "آپ کی تنظیم SSO استعمال کرتی ہے۔ اپنے فریق ثالث SSO فراہم کنندہ کے ساتھ سائن ان جاری رکھیں۔";
+
+"Unknown" = "نامعلوم";
+
+"Set backup password" = "بیک اپ پاس ورڈ سیٹ کریں";
+
+"Email is invalid" = "ای میل درست نہیں ہے۔";
+
+"Please enter your Proton Account email." = "براہِ کرم اپنے Proton اکاؤنٹ کا ای میل درج کریں۔";
+
+"Password not valid" = "پاس ورڈ درست نہیں ہے۔";
+
+"Passphrase not found" = "پاس فریز نہیں ملا۔";
+
+"Open the Proton app on your phone" = "اپنے فون پر Proton ایپ کھولیں";
+
+"Tap into Settings, then tap Sign in to another device" = "سیٹنگز میں جائیں، پھر دوسرے ڈیوائس میں سائن ان کرنے والے بٹن پر ٹیپ کریں۔";
+
+"Tap Scan QR code" = "QR کوڈ اسکین کرنے والے بٹن پر ٹیپ کریں۔";
+
+"Scan this code with your phone camera to sign in instantly." = "فوری سائن ان کے لیے اپنے فون کے کیمرے سے یہ کوڈ اسکین کریں۔";
+
+"Sign in to another device" = "دوسرے ڈیوائس میں سائن ان کریں";
+
+"Sign in with your QR code" = "اپنے QR کوڈ کے ساتھ سائن ان کریں";
+
+"Use this device to scan the QR code displayed on the device you want to sign in to. Both devices will stay active." = "جس ڈیوائس میں آپ سائن ان کرنا چاہتے ہیں، اس پر دکھایا گیا QR کوڈ اسکین کرنے کے لیے یہ ڈیوائس استعمال کریں۔ دونوں ڈیوائسز فعال رہیں گے۔";
+
+"To access the QR code, tap the **Sign in with QR code** button on the sign-in screen." = "QR کوڈ تک رسائی کے لیے سائن ان اسکرین پر **QR کوڈ کے ساتھ سائن ان کریں** بٹن پر ٹیپ کریں۔";
+
+"Watch out for messages that contain a QR code. Never scan a QR code from a website or a person you don't trust." = "QR کوڈ پر مشتمل پیغامات سے ہوشیار رہیں۔ کسی ایسی ویب سائٹ یا ایسے شخص کا QR کوڈ کبھی اسکین نہ کریں جس پر آپ بھروسا نہیں کرتے۔";
+
+"Proton will never ask you to scan a QR code that does not come from the domain **proton.me**." = "Proton آپ سے کبھی ایسا QR کوڈ اسکین کرنے کو نہیں کہے گا جو **proton.me** ڈومین سے نہ آئے۔";
+
+"Scan QR code" = "QR کوڈ اسکین کریں";
+
+"Authenticate to access the QR code scanner" = "QR کوڈ اسکینر تک رسائی کے لیے تصدیق کریں";
+
+"Place QR code within the square" = "QR کوڈ کو مربع کے اندر رکھیں";
+
+"Verifying..." = "تصدیق کی جا رہی ہے...";
+
+"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
+
+"You're signed in" = "آپ سائن ان ہو چکے ہیں";
+
+"Got it" = "ٹھیک ہے";
+
+"Code not recognized. Try again." = "کوڈ نہیں پہچانا گیا۔ دوبارہ کوشش کریں۔";
+
+"Tip: Never scan a QR code from a website or a person you don’t trust. Proton will never ask you to scan a QR code that doesn’t come from the domain account.proton.me." = "مشورہ: کسی ایسی ویب سائٹ یا ایسے شخص کا QR کوڈ کبھی اسکین نہ کریں جس پر آپ بھروسا نہیں کرتے۔ Proton آپ سے کبھی ایسا QR کوڈ اسکین کرنے کو نہیں کہے گا جو account.proton.me ڈومین سے نہ آئے۔";
+
+"Camera Access Denied." = "کیمرے تک رسائی سے انکار کر دیا گیا۔";
+
+"The permission to use the Camera is off. Please enable it from the Settings." = "کیمرہ استعمال کرنے کی اجازت بند ہے۔ براہِ کرم اسے سیٹنگز سے فعال کریں۔";
+
+"Go to Settings" = "سیٹنگز میں جائیں";
+
+"to Proton %@" = "to Proton %@";
+
+"Something went wrong" = "ایک خرابی پیش آئی";
+
+"We couldn't sign you in. Please scan a new QR code to try again." = "ہم آپ کو سائن ان نہیں کر سکے۔ دوبارہ کوشش کے لیے نیا QR کوڈ اسکین کریں۔";
+
+"We couldn't sign you in. Please sign in with your password." = "ہم آپ کو سائن ان نہیں کر سکے۔ براہِ کرم اپنے پاس ورڈ کے ساتھ سائن ان کریں۔";
+
+"New QR code" = "نیا QR کوڈ";
+
+"Allow access to camera" = "کیمرے تک رسائی کی اجازت دیں";
+
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
+
+"You're always in control: You can change this anytime in your device settings." = "کنٹرول ہمیشہ آپ کے پاس ہے: آپ اسے کسی بھی وقت اپنے ڈیوائس کی سیٹنگز میں تبدیل کر سکتے ہیں۔";
+
+"Settings" = "سیٹنگز";
+
+"We couldn't load the QR code" = "ہم QR کوڈ لوڈ نہیں کر سکے۔";
+
+"Retry" = "دوبارہ کوشش کریں";
+
+"Welcome to Proton VPN" = "Proton VPN میں خوش آمدید";
+
+"Browse privately, access blocked content, and enjoy digital freedom." = "نجی طور پر براؤز کریں، بلاک شدہ مواد تک رسائی حاصل کریں اور ڈیجیٹل آزادی سے لطف اٹھائیں۔";
+
+"Certified no-logs VPN" = "تصدیق شدہ بغیر لاگ VPN";
+
+"Continue as guest" = "بطور مہمان جاری رکھیں";
+
+"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@).";
+
+"Tap **Scan QR code**" = "**QR کوڈ اسکین کریں** پر ٹیپ کریں";
+
+"Tap into **Settings**, then tap **Sign in to another device**" = "**سیٹنگز** میں ٹیپ کریں، پھر **کسی دوسرے ڈیوائس پر سائن ان کریں** پر ٹیپ کریں";
+
+"Password must contain:" = "پاس ورڈ میں شامل ہونا ضروری ہے:";
+
+"Access shared" = "شیئر کردہ تک رسائی حاصل کریں";
+
+"Back to settings" = "سیٹنگز پر واپس جائیں";
+
+"How to sign in using another device" = "کسی دوسرے ڈیوائس سے سائن ان کرنے کا طریقہ";
+
+"Get another device that’s signed in to your Proton Account" = "کوئی دوسرا ڈیوائس حاصل کریں جو آپ کے Proton اکاؤنٹ میں سائن ان ہو";
+
+"Using that device, open any Proton app and select **Settings**" = "اُس ڈیوائس پر کوئی بھی Proton ایپ کھولیں اور **سیٹنگز** منتخب کریں";
+
+"Select **Sign in on another device → Scan QR code**" = "**کسی دوسرے ڈیوائس پر سائن ان کریں → QR کوڈ اسکین کریں** منتخب کریں";
+
+"Scan the code to sign in" = "سائن ان کرنے کے لیے کوڈ اسکین کریں";
+
+"We couldn't sign you in" = "ہم آپ کو سائن ان نہیں کر سکے";
+
+"Try generating a new QR code." = "نیا QR کوڈ بنانے کی کوشش کریں۔";
+
+"Generate QR code" = "QR کوڈ بنائیں";
+
+"Please try another sign in method." = "براہِ کرم سائن ان کا کوئی دوسرا طریقہ آزمائیں۔";
+
+"Sign in on another device" = "کسی دوسرے ڈیوائس پر سائن ان کریں";
+
+"How to sign in with QR code" = "QR کوڈ کے ساتھ سائن ان کرنے کا طریقہ";
+
+"Allow camera access" = "کیمرے تک رسائی کی اجازت دیں";
+
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
+
+"Position QR code inside the square" = "QR کوڈ کو مربع کے اندر رکھیں";
+
+"Sign in with QR code" = "QR کوڈ کے ساتھ سائن ان کریں";
+
+"Open any Proton app on the device you want to sign in to" = "جس ڈیوائس پر آپ سائن ان کرنا چاہتے ہیں، اُس پر کوئی بھی Proton ایپ کھولیں";
+
+"On the sign-in screen, select **Forgot password** or **Trouble signing in?** (on mobile apps, select **Help**)" = "سائن ان اسکرین پر **پاس ورڈ بھول گئے** یا **سائن ان میں دشواری؟** منتخب کریں (موبائل ایپس پر **مدد** منتخب کریں)";
+
+"Select **Sign in with QR code**. A QR code will appear." = "**QR کوڈ کے ساتھ سائن ان کریں** منتخب کریں۔ ایک QR کوڈ ظاہر ہوگا۔";
+
+"On this device, press **Scan QR code** and scan the code." = "اِس ڈیوائس پر **QR کوڈ اسکین کریں** دبائیں اور کوڈ اسکین کریں۔";
+
+"Security tips" = "سیکیورٹی تجاویز";
+
+"Be cautious of messages with QR codes. Only scan a code if you trust the source." = "QR کوڈز والے پیغامات سے محتاط رہیں۔ کوڈ صرف اُس وقت اسکین کریں جب ماخذ قابلِ اعتماد ہو۔";
+
+"Proton will never contact you unexpectedly asking you to sign in with a QR code." = "Proton کبھی بھی غیر متوقع طور پر آپ سے رابطہ کر کے QR کوڈ کے ساتھ سائن ان کرنے کو نہیں کہے گا۔";
+
+"Proton will never ask you to scan a QR code that’s not from **https://proton.me** or an official Proton app." = "Proton کبھی بھی آپ سے ایسا QR کوڈ اسکین کرنے کو نہیں کہے گا جو **https://proton.me** یا کسی سرکاری Proton ایپ سے نہ ہو۔";
+
+"Learn more" = "مزید جانیں";
+
+"**Security tips**" = "**سیکیورٹی تجاویز**";
+
+"SSO configuration error" = "SSO کنفیگریشن کا نقص";
+
+"Failed to obtain SSO response token" = "SSO رسپانس ٹوکن حاصل نہیں کیا جا سکا۔";

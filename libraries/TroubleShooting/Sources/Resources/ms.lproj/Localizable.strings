@@ -1,0 +1,49 @@
+"support form" = "borang sokongan";
+
+"email" = "e-mel";
+
+"Twitter" = "Twitter";
+
+"Troubleshooting" = "Penyelesaian masalah";
+
+"Allow alternative routing" = "Benarkan penghalaan alternatif";
+
+"No internet connection" = "Tiada sambungan internet";
+
+"Internet Service Provider (ISP) problem" = "Masalah penyedia perkhidmatan internet (ISP)";
+
+"Government block" = "Sekatan kerajaan";
+
+"Antivirus interference" = "Gangguan antivirus";
+
+"Proxy/Firewall interference" = "Gangguan proksi/tembok api";
+
+"Proton is down" = "Proton tidak berfungsi";
+
+"Still can't find a solution" = "Masih tidak menemui penyelesaian";
+
+"In case Proton sites are blocked, this setting allows the app to try alternative network routing to reach Proton, which can be useful for bypassing firewalls or network issues. We recommend keeping this setting on for greater reliability. %1$@" = "In case Proton sites are blocked, this setting allows the app to try alternative network routing to reach Proton, which can be useful for bypassing firewalls or network issues. We recommend keeping this setting on for greater reliability. %1$@";
+
+"Learn more" = "Ketahui lebih lanjut";
+
+"Please make sure that your internet connection is working." = "Sila pastikan sambungan internet anda berfungsi.";
+
+"Try connecting to Proton from a different network (or use %1$@ or %2$@)." = "Try connecting to Proton from a different network (or use %1$@ or %2$@).";
+
+"Your country may be blocking access to Proton. Try using %1$@ (or any other VPN) or %2$@ to access Proton." = "Your country may be blocking access to Proton. Try using %1$@ (or any other VPN) or %2$@ to access Proton.";
+
+"Temporarily disable or remove your antivirus software." = "Lumpuhkan atau alih keluar perisian antivirus anda buat sementara waktu.";
+
+"Disable any proxies or firewalls, or contact your network administrator." = "Lumpuhkan sebarang proksi atau tembok api, atau hubungi pentadbir rangkaian anda.";
+
+"Check Proton Status for our system status." = "Semak Status Proton untuk status sistem kami.";
+
+"Proton Status" = "Status Proton";
+
+"Contact us directly through our support form, email (support@protonmail.zendesk.com), or Twitter." = "Hubungi kami secara terus melalui borang sokongan kami, e-mel (support@protonmail.zendesk.com), atau Twitter.";
+
+"Subject..." = "Subjek...";
+
+"Please share your problem." = "Sila kongsi masalah anda.";
+
+"Back" = "Kembali";

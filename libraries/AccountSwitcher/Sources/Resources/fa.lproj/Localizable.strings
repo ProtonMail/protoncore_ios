@@ -16,7 +16,7 @@
 
 "Remove" = "حذف کردن";
 
-"Are you sure you want to sign out %@?" = "آیا مطمئنید که می‌خواهید از %@ خارج شوید؟";
+"Are you sure you want to sign out %@?" = "Are you sure you want to sign out %@?";
 
 "Dismiss account switcher" = "رد کردن تغییر دهنده حساب";
 

@@ -1,0 +1,59 @@
+"All_cycle" = "تمام بلنگ سائیکلز";
+
+"Available_plans_section_title" = "اپنا پلان اپ گریڈ کریں";
+
+"Available_subscriptions_view_subtitle" = "آپ کی رازداری کے لیے ہمارے پلان";
+
+"Available_subscriptions_view_title" = "پلان منتخب کریں";
+
+"Current_free_plan_name" = "Free";
+
+"Current_plan_exipiration" = "آپ کی سبسکرپشن کی میعاد ختم ہونے کی تاریخ";
+
+"Current_plan_renewal" = "آپ کی سبسکرپشن خودکار طور پر تجدید ہونے کی تاریخ";
+
+"Error_view_button_title" = "دوبارہ کوشش کریں";
+
+"Error_view_message" = "یہ صفحہ لوڈ نہیں ہو سکا۔ براہِ کرم صفحہ ریفریش کریں یا اپنا انٹرنیٹ کنکشن چیک کریں۔";
+
+"Error_view_title" = "ایک خرابی پیش آئی";
+
+"Loading_plans_message" = "آپ کے پلان حاصل کیے جا رہے ہیں...";
+
+"Monthly_cycle" = "1 ماہ";
+
+"No_available_plan_message" = "موبائل ایپ کے اندر آپ کی سبسکرپشن کا نظم نہیں کیا جا سکتا۔";
+
+"No_available_plan_title" = "کوئی دستیاب پلان نہیں ملا";
+
+"No_filtered_plan_message" = "براہِ کرم کوئی مختلف بلنگ سائیکل منتخب کریں";
+
+"No_filtered_plan_title" = "کوئی پلان نہیں ملا";
+
+"Plans_footer_disclaimer" = "آپ موبائل ایپ کے اندر سبسکرپشنز کا نظم نہیں کر سکتے۔";
+
+"Purchase_button_title" = "Get %@";
+
+"Select_plan_nav_title" = "پلان منتخب کریں";
+
+"Subscriptions_nav_title" = "سبسکرپشنز";
+
+"Transaction_cancelled_by_user" = "صارف نے ٹرانزیکشن منسوخ کر دی۔";
+
+"Transaction_process_error" = "ایک خرابی پیش آئی، براہِ کرم دوبارہ کوشش کریں۔ اگر مسئلہ برقرار رہے تو ہماری سپورٹ ٹیم سے رابطہ کریں۔";
+
+"Transaction_state_payment_account_update_complete" = "اکاؤنٹ اپ ڈیٹ ہو گیا۔";
+
+"Transaction_state_payment_account_update_progress" = "آپ کا اکاؤنٹ اپ ڈیٹ کیا جا رہا ہے";
+
+"Transaction_state_payment_confirmation_complete" = "ادائیگی کی تصدیق ہو گئی۔";
+
+"Transaction_state_payment_confirmation_progress" = "آپ کی ادائیگی کی تصدیق کی جا رہی ہے";
+
+"Transaction_state_view_subtitle" = "اس میں ایک منٹ سے زیادہ وقت نہیں لگے گا۔";
+
+"Transaction_state_view_title" = "آپ کی ادائیگی کی توثیق کی جا رہی ہے...";
+
+"Yearly_cycle" = "12 ماہ";
+
+"Transaction_pending" = "خریداری زیر التوا ہے۔ مطلوبہ اقدامات مکمل ہونے کے بعد یہ دوبارہ شروع ہو جائے گی۔";

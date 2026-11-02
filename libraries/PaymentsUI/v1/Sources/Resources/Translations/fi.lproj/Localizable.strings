@@ -16,19 +16,19 @@
 
 "You cannot manage subscriptions inside the mobile application." = "Et voi hallita tilauksia mobiilisovelluksessa.";
 
-"Your plan will automatically renew on %@" = "Tilauksesi uudistuu automaattisesti %@";
+"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
 
-"Current plan will expire on %@" = "Nykyinen tilaus päättyy %@";
+"Current plan will expire on %@" = "Current plan will expire on %@";
 
 "Contact an administrator to make changes to your Proton subscription." = "Ole Proton-tilauksesi muutoksista yhteydessä ylläpitoosi.";
 
-"%1$@ of %2$@" = "%1$@/%2$@";
+"%1$@ of %2$@" = "%1$@ of %2$@";
 
-"%@ storage" = "%@ tallennustilaa";
+"%@ storage" = "%@ storage";
 
-"%@ storage / user" = "%@ tallennustilaa/käyttäjä";
+"%@ storage / user" = "%@ storage / user";
 
-"for %@" = "%@ varten";
+"for %@" = "for %@";
 
 "Custom email addresses" = "Omat sähköpostiosoitteet";
 
@@ -80,7 +80,7 @@
 
 "Unlimited folders, labels, and filters" = "Rajattomasti kansioita, tunnisteita ja suodattimia";
 
-"Up to %@ storage" = "Jopa %@ tallennustilaa";
+"Up to %@ storage" = "Up to %@ storage";
 
 "Free VPN on a single device" = "Ilmainen VPN yhdelle laitteelle";
 
@@ -96,13 +96,13 @@
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "Hanki %@";
+"Get %@" = "Get %@";
 
 "Get Proton for free" = "Hanki Proton ilmaiseksi";
 
 "Extend subscription" = "Jatka tilausta";
 
-"%@ of %@" = "%@/%@";
+"%@ of %@" = "%@ of %@";
 
 "Connection issues" = "Yhteysongelmia";
 

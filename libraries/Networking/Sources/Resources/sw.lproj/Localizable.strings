@@ -1,0 +1,3 @@
+"Network connection error" = "Hitilafu ya muunganisho wa mtandao";
+
+"The TLS certificate validation failed when trying to connect to the Proton API. Your current Internet connection may be monitored. To keep your data secure, we are preventing the app from accessing the Proton API.\nTo log in or access your account, switch to a new network and try to connect again." = "Uthibitisho wa cheti cha TLS haukufanikiwa wakati wa kujaribu kuunganisha na API ya Proton. Muunganisho wako wa intaneti wa sasa unaweza kufuatiliwa. Ili kulinda data yako, tunazuia programu isifikie API ya Proton.\nIli kuingia au kufikia akaunti yako, badilisha hadi mtandao mpya na ujaribu kuunganisha tena.";

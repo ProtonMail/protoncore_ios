@@ -6,9 +6,9 @@
 
 "Grace_View_Title" = "Ponovno postavljanje lozinke";
 
-"We received a password reset request for **%@**." = "Zaprimili smo zahtjev za ponovno postavljanje lozinke za **%@**";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
 
-"We received a password reset request for %@." = "Zaprimili smo zahtjev za ponovno postavljanje lozinke za %@";
+"We received a password reset request for %@." = "We received a password reset request for %@";
 
 "If you didn't ask to reset your password, **cancel this request now**." = "Ako niste zatražili ponovno postavljanje lozinke, **odmah otkažite ovaj zahtjev**.";
 
@@ -18,7 +18,7 @@
 
 "Insecure_View_line1" = "Sada možete promijeniti svoju lozinku za račun ";
 
-"You can change your password in %@." = "Svoju lozinku možete promijeniti u %@.";
+"You can change your password in %@." = "You can change your password in %@.";
 
 "To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "Da bismo bili sigurni da zaista Vi želite ponovno postaviti svoju lozinku, čekamo 72 sata prije odobravanja zahtjeva.";
 
@@ -44,9 +44,9 @@
 
 "If you didn't ask to reset your password, cancel this request now." = "Ako niste zatražili ponovno postavljanje lozinke, odmah otkažite ovaj zahtjev.";
 
-"We received a password reset request for **%@**." = "Zaprimili smo zahtjev za ponovno postavljanje lozinke za **%@**.";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
 
-"We received a password reset request for %@." = "Zaprimili smo zahtjev za ponovno postavljanje lozinke za %@.";
+"We received a password reset request for %@." = "We received a password reset request for %@.";
 
 "Password reset cancelled" = "Ponovno postavljanje lozinke je otkazano";
 
@@ -70,7 +70,7 @@
 
 "You can now reset your password" = "Sada možete ponovno postaviti svoju lozinku";
 
-"Reset available until %@." = "Ponovno postavljanje je dostupno do %@.";
+"Reset available until %@." = "Reset available until %@.";
 
 "Change device to continue" = "Promijenite uređaj za nastavak";
 
@@ -78,4 +78,4 @@
 
 "To reset your password, go back to your active session on the originating device." = "Idite na aktivnu sesiju na uređaju s kojeg potječe zahtjev da biste ponovno postavili lozinku.";
 
-"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "Imate %@ za ponovno postavljanje lozinke.\nTo ćete morati učiniti na uređaju i u pregledniku s kojeg je zatraženo ponovno postavljanje lozinke.\nAko niste zatražili ponovno postavljanje lozinke, odmah otkažite zahtjev.";
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";

@@ -24,11 +24,11 @@
 
 "%1$@ of %2$@" = "%1$@ de %2$@";
 
-"%@ storage" = "%@ d'emmagatzematge";
+"%@ storage" = "%@ emmagatzematge";
 
-"%@ storage / user" = "%@ emmagatzematge per usuari";
+"%@ storage / user" = "%@ d'emmagatzematge / usuari";
 
-"for %@" = "per a %@";
+"for %@" = "per %@";
 
 "Custom email addresses" = "Adreces de correu personalitzades";
 

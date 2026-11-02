@@ -1,0 +1,47 @@
+"Contact customer support" = "کسٹمر سپورٹ سے رابطہ کریں";
+
+"Failed to get list of available products from App Store." = "App Store سے دستیاب پروڈکٹس کی فہرست حاصل نہیں کی جا سکی۔";
+
+"Purchase is not possible." = "خریداری ممکن نہیں ہے۔";
+
+"Apple informed us you've upgraded the service plan, but some technical data was missing. Please fill in the bug report and our customer support team will contact you." = "Apple نے ہمیں بتایا کہ آپ نے سروس پلان اپ گریڈ کر لیا ہے، لیکن کچھ تکنیکی ڈیٹا موجود نہیں تھا۔ براہِ کرم بگ کی اطلاع بھریں اور ہماری کسٹمر سپورٹ ٹیم آپ سے رابطہ کرے گی۔";
+
+"Apple informed us you've upgraded the service plan, but we detected you have logged out of the account since then." = "Apple نے ہمیں بتایا کہ آپ نے سروس پلان اپ گریڈ کر لیا ہے، لیکن ہم نے دیکھا کہ اس کے بعد آپ اکاؤنٹ سے سائن آؤٹ کر چکے ہیں۔";
+
+"It wasn't possible to match your purchased App Store product to any products on our server. Please fill in the bug report and our customer support team will contact you." = "آپ کی خریدی ہوئی App Store پروڈکٹ کو ہمارے سرور پر موجود کسی بھی پروڈکٹ سے ملانا ممکن نہیں تھا۔ براہِ کرم بگ کی اطلاع بھریں اور ہماری کسٹمر سپورٹ ٹیم آپ سے رابطہ کرے گی۔";
+
+"Please log in to the Proton Mail account you're upgrading the service plan for so we can complete the purchase." = "براہِ کرم اس Proton Mail اکاؤنٹ میں سائن ان کریں جس کا سروس پلان آپ اپ گریڈ کر رہے ہیں تاکہ ہم خریداری مکمل کر سکیں۔";
+
+"Apple informed us they could not process the purchase." = "Apple نے ہمیں بتایا کہ وہ خریداری پر کارروائی نہیں کر سکے۔";
+
+"We have successfully activated your subscription. Please relaunch the app to start using your new service plan." = "آپ کی سبسکرپشن فعال کر دی گئی ہے۔ نیا سروس پلان استعمال کرنا شروع کرنے کے لیے براہِ کرم ایپ دوبارہ لانچ کریں۔";
+
+"Please unlock the app to proceed with your service plan activation" = "سروس پلان کی ایکٹیویشن جاری رکھنے کے لیے براہِ کرم ایپ اَن لاک کریں۔";
+
+"Please log in to the Proton Mail account you're upgrading the service plan for so we can complete the service plan activation." = "براہِ کرم اس Proton Mail اکاؤنٹ میں سائن ان کریں جس کا سروس پلان آپ اپ گریڈ کر رہے ہیں تاکہ ہم سروس پلان کی ایکٹیویشن مکمل کر سکیں۔";
+
+"Wrong payment token status. Please relaunch the app. If error persists, contact support." = "پیمنٹ ٹوکن کی حیثیت درست نہیں۔ براہِ کرم ایپ دوبارہ لانچ کریں۔ اگر نقص برقرار رہے تو سپورٹ سے رابطہ کریں۔";
+
+"Do you want to activate the purchase for %@ address?" = "Do you want to activate the purchase for %@ address?";
+
+"Yes, activate it for " = "جی ہاں، اس کے لیے فعال کریں ";
+
+"No, for another Proton Mail account" = "نہیں، کسی دوسرے Proton Mail اکاؤنٹ کے لیے";
+
+"We were unable to upgrade your account to the plan you selected, so we added your payment as credits to your account. For more information and to complete your upgrade, please contact Support." = "ہم آپ کے اکاؤنٹ کو آپ کے منتخب کردہ پلان پر اپ گریڈ نہیں کر سکے، اس لیے ہم نے آپ کی ادائیگی کو کریڈٹ کے طور پر آپ کے اکاؤنٹ میں شامل کر دیا ہے۔ مزید معلومات اور اپ گریڈ مکمل کرنے کے لیے براہِ کرم سپورٹ سے رابطہ کریں۔";
+
+"Contact Support" = "سپورٹ سے رابطہ کریں";
+
+"Dismiss" = "برخواست کریں";
+
+"Payment failed" = "ادائیگی نہیں ہو سکی";
+
+"You have successfully registered but your payment was not processed. To resend your payment information, click Retry. You will only be charged once. If the problem persists, please contact customer support." = "آپ رجسٹر ہو چکے ہیں لیکن آپ کی ادائیگی پر کارروائی نہیں ہو سکی۔ اپنی ادائیگی کی معلومات دوبارہ بھیجنے کے لیے دوبارہ کوشش پر کلک کریں۔ آپ سے صرف ایک بار رقم لی جائے گی۔ اگر مسئلہ برقرار رہے تو براہِ کرم کسٹمر سپورٹ سے رابطہ کریں۔";
+
+"Retry" = "دوبارہ کوشش کریں";
+
+"OK" = "ٹھیک ہے";
+
+"The Proton servers are unreachable. It might be caused by wrong network configuration, Proton servers not working or Proton servers being blocked" = "Proton سرورز تک رسائی نہیں ہو سکتی۔ اس کی وجہ غلط نیٹ ورک کنفیگریشن، Proton سرورز کا کام نہ کرنا یا Proton سرورز کا بلاک ہونا ہو سکتی ہے۔";
+
+"The signed-in Apple account already purchased this item." = "سائن ان شدہ Apple اکاؤنٹ نے یہ آئٹم پہلے ہی خرید لیا ہے۔";

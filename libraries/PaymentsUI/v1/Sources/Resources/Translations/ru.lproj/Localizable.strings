@@ -16,19 +16,19 @@
 
 "You cannot manage subscriptions inside the mobile application." = "Вы не можете управлять подписками в мобильном приложении.";
 
-"Your plan will automatically renew on %@" = "Ваш тариф автоматически продлится %@";
+"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
 
-"Current plan will expire on %@" = "Текущий тариф истекает %@";
+"Current plan will expire on %@" = "Current plan will expire on %@";
 
 "Contact an administrator to make changes to your Proton subscription." = "Обратитесь к администратору, чтобы изменить подписку Proton.";
 
-"%1$@ of %2$@" = "%1$@ из %2$@";
+"%1$@ of %2$@" = "%1$@ of %2$@";
 
-"%@ storage" = "%@ хранилища";
+"%@ storage" = "%@ storage";
 
-"%@ storage / user" = "%@ хранилища на пользователя";
+"%@ storage / user" = "%@ storage / user";
 
-"for %@" = "для %@";
+"for %@" = "for %@";
 
 "Custom email addresses" = "Пользовательские адреса электронной почты";
 
@@ -80,7 +80,7 @@
 
 "Unlimited folders, labels, and filters" = "Неограниченное количество папок, ярлыков и фильтров";
 
-"Up to %@ storage" = "До %@ хранилища";
+"Up to %@ storage" = "Up to %@ storage";
 
 "Free VPN on a single device" = "Бесплатный VPN на одном устройстве";
 
@@ -96,13 +96,13 @@
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "Получить %@";
+"Get %@" = "Get %@";
 
 "Get Proton for free" = "Получить Proton бесплатно";
 
 "Extend subscription" = "Продлить подписку";
 
-"%@ of %@" = "%@ из %@";
+"%@ of %@" = "%@ of %@";
 
 "Connection issues" = "Проблемы с подключением";
 

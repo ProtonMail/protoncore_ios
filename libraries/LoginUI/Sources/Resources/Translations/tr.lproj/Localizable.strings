@@ -260,7 +260,7 @@
 
 "We could not initiate the Secure Password update connection. Please try again." = "Güvenli parola güncelleme bağlantısını başlatamadık. Lütfen yeniden deneyin.";
 
-"Join %@" = "%@ kuruluşuna katılın";
+"Join %@" = "%@ kuruluşuna katıl";
 
 "%@ added you to their Proton organization." = "%@ sizi kendi Proton kuruluşuna ekledi.";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "Başka bir aygıttan oturum açılması istendi. Bunu siz mi yaptınız?";
 
-"Enter the confirmation code we sent on your other device for %@." = "%@ için diğer aygıtınıza gönderdiğimiz onay kodunu yazın.";
+"Enter the confirmation code we sent on your other device for %@." = "%@ için diğer aygıtınıza gönderdiğimiz doğrulama kodunu yazın.";
 
 "Confirmation code" = "Onay kodu";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "Başka bir aygıtta oturum açılmasına izin ver";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Oturum açmaya çalışanın gerçekten siz olduğunuzdan emin olmak için, onay kodunu yöneticinizle %@ paylaşın. Böylece %@ isteğini onaylayabilir.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Oturum açmaya çalışanın gerçekten siz olduğunuzdan emin olması için doğrulama kodunu yöneticiniz ile %@ paylaşın. Böylece %@ isteğini onaylayabilir.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "Hesabınızda oturum açmaya çalışan kişinin gerçekten siz olduğunuzdan emin olmak için onay kodunu inceleyin ve başka bir aygıttan isteği onaylayın.";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "Kameraya erişme izni ver";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "Kare kod ile oturum açmak için Proton %@ için kameraya erişme izni vermelisiniz. Bunu aygıt ayarlarınızdan yapabilirsiniz.";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "Kare kod ile oturum açmak için %@ uygulamasına kameraya erişme izni vermelisiniz. Bunu aygıt ayarlarınızdan yapabilirsiniz.";
 
 "Position QR code inside the square" = "Kare kodu çerçeve içine yerleştirin";
 

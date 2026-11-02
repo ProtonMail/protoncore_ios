@@ -22,7 +22,7 @@
 
 "Wrong payment token status. Please relaunch the app. If error persists, contact support." = "Status token pembayaran salah. Silakan buka ulang aplikasi. Apabila masalah ini terus berlanjut, hubungi bagian dukungan.";
 
-"Do you want to activate the purchase for %@ address?" = "Apakah Anda ingin mengaktifkan pembayaran untuk alamat %@?";
+"Do you want to activate the purchase for %@ address?" = "Do you want to activate the purchase for %@ address?";
 
 "Yes, activate it for " = "Ya, aktifkan untuk ";
 

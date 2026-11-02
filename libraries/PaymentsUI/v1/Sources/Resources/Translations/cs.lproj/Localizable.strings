@@ -16,19 +16,19 @@
 
 "You cannot manage subscriptions inside the mobile application." = "Předplatné nelze spravovat v mobilní aplikaci.";
 
-"Your plan will automatically renew on %@" = "Váš tarif bude automaticky obnoven %@";
+"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
 
-"Current plan will expire on %@" = "Aktuální tarif vyprší %@";
+"Current plan will expire on %@" = "Current plan will expire on %@";
 
 "Contact an administrator to make changes to your Proton subscription." = "Chcete-li provést změny v předplatném Proton, kontaktujte správce.";
 
-"%1$@ of %2$@" = "%1$@ z %2$@";
+"%1$@ of %2$@" = "%1$@ of %2$@";
 
-"%@ storage" = "%@ úložiště";
+"%@ storage" = "%@ storage";
 
-"%@ storage / user" = "%@ úložiště / uživatele";
+"%@ storage / user" = "%@ storage / user";
 
-"for %@" = "za %@";
+"for %@" = "for %@";
 
 "Custom email addresses" = "Vlastní e-mailové adresy";
 
@@ -80,7 +80,7 @@
 
 "Unlimited folders, labels, and filters" = "Neomezený počet složek, štítků a filtrů";
 
-"Up to %@ storage" = "Až %@ úložiště";
+"Up to %@ storage" = "Up to %@ storage";
 
 "Free VPN on a single device" = "Bezplatná VPN na jednom zařízení";
 
@@ -96,13 +96,13 @@
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "Získejte %@";
+"Get %@" = "Get %@";
 
 "Get Proton for free" = "Získejte Proton zdarma";
 
 "Extend subscription" = "Prodloužit předplatné";
 
-"%@ of %@" = "%@ z %@";
+"%@ of %@" = "%@ of %@";
 
 "Connection issues" = "Problémy s připojením";
 

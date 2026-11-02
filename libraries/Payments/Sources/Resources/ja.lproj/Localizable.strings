@@ -22,7 +22,7 @@
 
 "Wrong payment token status. Please relaunch the app. If error persists, contact support." = "支払いトークンのステータスが間違っています。アプリを再起動してください。エラーが解決しない場合はサポートにお問い合わせください。";
 
-"Do you want to activate the purchase for %@ address?" = "購読したプランをアドレス %@ に対して有効化しますか？";
+"Do you want to activate the purchase for %@ address?" = "Do you want to activate the purchase for %@ address?";
 
 "Yes, activate it for " = "はい、有効化してください ";
 

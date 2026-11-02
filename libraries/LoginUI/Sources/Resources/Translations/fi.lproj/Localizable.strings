@@ -18,13 +18,13 @@
 
 "Search country" = "Etsi maa";
 
-"Code sent to %@" = "Koodi lähetettiin kohteeseen %@";
+"Code sent to %@" = "Code sent to %@";
 
 "Request new code?" = "Pyydetäänkö uusi koodi?";
 
 "Resend" = "Lähetä uudelleen";
 
-"Get a replacement code sent to %@." = "Pyydä korvaava koodi kohteeseen %@.";
+"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
 
 "Request new code" = "Pyydä uusi koodi";
 
@@ -70,7 +70,7 @@
 
 "Proton address required" = "Proton-osoite vaaditaan";
 
-"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "Tarvitset Proton Mailin ja Proton Calendarin käyttöön Proton-sähköpostiosoitteen.\nVoit edelleen kirjautua sisään ja palauttaa tilisi osoitteella %@.";
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
 
 "Username" = "Käyttäjätunnus";
 
@@ -174,7 +174,7 @@
 
 "Account verification" = "Tilin vahvistus";
 
-"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "Suojauksesi varmistamiseksi sinun on vahvistettava olevasi syöttämäsi osoitteen omistaja. Osoitteeseen %@ lähetettiin vahvistuskoodi, joka tulee syöttää alle:";
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:";
 
 "Verification code" = "Vahvistuskoodi";
 
@@ -212,7 +212,7 @@
 
 "Proton Free" = "Proton Free";
 
-"Your payment was confirmed and your %@ account successfully created." = "Maksusi vahvistettiin ja %@-tilisi luotiin.";
+"Your payment was confirmed and your %@ account successfully created." = "Your payment was confirmed and your %@ account successfully created.";
 
 "Your Proton account was successfully created." = "Proton-tilisi on luotu.";
 
@@ -246,23 +246,23 @@
 
 "You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "Tiliisi ei ole vielä liitetty suojausavaimia. Liitä suojausavaimia verkkosivustomme asetustusosiosta.";
 
-"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "Virhe noudettaessa suojausavaimiasi. Löydät ne myös Proton %@ -sivustolta.";
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
 
 "These are the security keys registered to your account" = "Tässä ovat tiliisi liitetyt suojausavaimet";
 
-"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "Tiliisi ei ole vielä liitetty suojausavaimia. Liitä suojausavaimia Proton %@ -verkkosovelluksessa.";
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
 
 "Security Keys" = "Suojausavaimet";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "Hallitse, liitä tai poista suojausavaimia Proton %@ -verkkosovelluksessa.";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
 
 "Unexpected FIDO2 signature." = "Odottamaton FIDO2-allekirjoitus.";
 
 "We could not initiate the Secure Password update connection. Please try again." = "Emme pystyneet muodostamaan Secure Passwordin päivitysyhteyttä. Yritä uudelleen.";
 
-"Join %@" = "Liity ryhmään %@";
+"Join %@" = "Join %@";
 
-"%@ added you to their Proton organization." = "%@ lisäsi sinut heidän Proton organisaatioon.";
+"%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
 
 "Continue" = "Jatka";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "Kirjautumista pyydettiin toisella laitteella. Olitko se sinä?";
 
-"Enter the confirmation code we sent on your other device for %@." = "Syötä tilin %@ vahvistuskoodi, jonka lähetimme toiseen laitteeseesi.";
+"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
 
 "Confirmation code" = "Vahvistuskoodi";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "Hyväksy kirjautuminen toiselta laitteelta";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Varmistaaksemme juuri sinun olevan kirjautumassa, jaa vahvistuskoodi ylläpitäjällesi (%@), jotta hän voi hyväksyä pyynnön tunnukselta %@.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "Varmistaaksemme, että sinä todella yrität kirjautua tilillesi, tarkista vahvistuskoodi ja hyväksy pyyntö toisella laitteella.";
 
@@ -326,7 +326,7 @@
 
 "Grant access to user?" = "Myönnetäänkö käyttäjälle käyttöoikeus?";
 
-"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ pyytää apuasi Proton-tilille kirjautumiseen kertakirjautumisella.\n\nSyötä vahvistuskoodi, jonka lähetimme tälle käyttäjälle.";
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
 
 "Grant access" = "Myönnä käyttöoikeus";
 
@@ -380,7 +380,7 @@
 
 "Verifying..." = "Vahvistetaan...";
 
-"You’re signed in to %@ on the other device." = "Olet sisäänkirjattuna kohteeseen %@ toisella laitteella.";
+"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
 
 "You're signed in" = "Olet kirjautunut sisään";
 
@@ -396,7 +396,7 @@
 
 "Go to Settings" = "Mene asetuksiin";
 
-"to Proton %@" = "kohteeseen Proton %@";
+"to Proton %@" = "to Proton %@";
 
 "Something went wrong" = "Jotain meni pieleen";
 
@@ -408,7 +408,7 @@
 
 "Allow access to camera" = "Salli pääsy kameraan";
 
-"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "Proton %@ tarvitsee pääsyn kameraasi, jotta voit skannata QR-koodin ja kirjautua toiseen laitteeseen.";
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
 
 "You're always in control: You can change this anytime in your device settings." = "Olet aina hallinnassa: Voit muuttaa tämän milloin vain laitteesi asetuksissa.";
 
@@ -426,7 +426,7 @@
 
 "Continue as guest" = "Jatka vieraana";
 
-"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "Käyttämällä tätä sovellusta hyväksyt [käyttöehtomme](%1$@) ja [tietosuojakäytäntömme](%2$@).";
+"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@).";
 
 "Tap **Scan QR code**" = "Napauta **Lue QR-koodi**";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "Salli pääsy kameraan";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "Kirjautuaksesi sisään QR-koodilla, sinun täytyy antaa Proton %@:lle pääsy kameraasi. Voit tehdä tämän laitteesi asetuksissa.";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
 
 "Position QR code inside the square" = "Aseta QR-koodi neliön sisälle";
 

@@ -1,0 +1,81 @@
+"Settings_Item" = "Tetapkan semula kata laluan";
+
+"Insecure_View_Title" = "Tetapan semula kata laluan";
+
+"Cancelled_View_Title" = "Tetapan semula kata laluan";
+
+"Grace_View_Title" = "Tetapan semula kata laluan";
+
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
+
+"We received a password reset request for %@." = "We received a password reset request for %@";
+
+"If you didn't ask to reset your password, **cancel this request now**." = "Jika anda tidak meminta untuk menetapkan semula kata laluan, **batalkan permintaan ini sekarang**.";
+
+"If you didn't ask to reset your password, cancel this request now." = "Jika anda tidak meminta untuk menetapkan semula kata laluan, batalkan permintaan ini sekarang.";
+
+"Password reset requested" = "Tetapan semula kata laluan diminta";
+
+"Insecure_View_line1" = "Anda kini boleh menukar kata laluan untuk akaun ";
+
+"You can change your password in %@." = "You can change your password in %@.";
+
+"To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "Untuk memastikan anda benar-benar yang cuba menetapkan semula kata laluan, kami menunggu 72 jam sebelum meluluskan permintaan.";
+
+"Insecure_View_line2" = " secara bebas dalam tempoh ";
+
+"Insecure_View_line3" = "Sila pergi ke peranti yang telah log masuk (dalam sesi tempat permintaan dibuat) untuk menukar kata laluan anda.";
+
+"Grace_View_Cancel_Button_CTA" = "Batalkan permintaan";
+
+"Grace_View_Undefined_Time_Left" = "beberapa jam";
+
+"Settings_Item_Value_Grace" = "Belum selesai";
+
+"Settings_Item_Value_Expired" = "Telah luput";
+
+"Settings_Item_Value_Cancelled" = "Dibatalkan";
+
+"Settings_Item_Value_Insecure" = "Tersedia";
+
+"Insecure_View_Cancel_Button_CTA" = "Batalkan tetapan semula";
+
+"If you didn't ask to reset your password, **cancel this request now**." = "Jika anda tidak meminta untuk menetapkan semula kata laluan, **batalkan permintaan ini sekarang**.";
+
+"If you didn't ask to reset your password, cancel this request now." = "Jika anda tidak meminta untuk menetapkan semula kata laluan, batalkan permintaan ini sekarang.";
+
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
+
+"We received a password reset request for %@." = "We received a password reset request for %@.";
+
+"Password reset cancelled" = "Tetapan semula kata laluan telah dibatalkan";
+
+"Cancelled by the user" = "Dibatalkan oleh pengguna";
+
+"Authenticated in another session" = "Disahkan dalam sesi lain";
+
+"none" = "tiada";
+
+"The account recovery process expired due to inaction" = "Proses pemulihan akaun telah luput kerana tiada tindakan";
+
+"If you never made a password reset request, someone else could have access to your account. **Change your password now**" = "Jika anda tidak pernah membuat permintaan tetapan semula kata laluan, orang lain mungkin mempunyai akses kepada akaun anda. **Tukar kata laluan anda sekarang**";
+
+"If you never made a password reset request, someone else could have access to your account. Change your password now" = "Jika anda tidak pernah membuat permintaan tetapan semula kata laluan, orang lain mungkin mempunyai akses kepada akaun anda. Tukar kata laluan anda sekarang";
+
+"The account recovery process expired due to inaction" = "Proses pemulihan akaun telah luput kerana tiada tindakan";
+
+"Recovery process not started" = "Proses pemulihan belum dimulakan";
+
+"Currently there is no account recovery in process. Please go to a session on the web application to recover your password." = "Tiada pemulihan akaun yang sedang berjalan pada masa ini. Sila pergi ke sesi dalam aplikasi web untuk memulihkan kata laluan anda.";
+
+"You can now reset your password" = "Anda kini boleh menetapkan semula kata laluan";
+
+"Reset available until %@." = "Reset available until %@.";
+
+"Change device to continue" = "Tukar peranti untuk meneruskan";
+
+"To reset your password, go back to your active session on **the originating device**." = "Untuk menetapkan semula kata laluan, kembali ke sesi aktif anda pada **peranti asal**.";
+
+"To reset your password, go back to your active session on the originating device." = "Untuk menetapkan semula kata laluan, kembali ke sesi aktif anda pada peranti asal.";
+
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";

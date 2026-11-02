@@ -18,13 +18,13 @@
 
 "Search country" = "Vyhledat zemi";
 
-"Code sent to %@" = "Kód odeslán na %@";
+"Code sent to %@" = "Code sent to %@";
 
 "Request new code?" = "Požádat o nový kód?";
 
 "Resend" = "Poslat znovu";
 
-"Get a replacement code sent to %@." = "Získat náhradní kód zaslaný na adresu %@.";
+"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
 
 "Request new code" = "Požádat o nový kód";
 
@@ -70,7 +70,7 @@
 
 "Proton address required" = "Vyžadována Proton adresa";
 
-"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "Abyste mohli používat Proton Mail a Proton Calendar, potřebujete e-mailovou adresu Proton.\nStále můžete používat %@ k přihlášení a obnovení svého účtu.";
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
 
 "Username" = "Uživatelské jméno";
 
@@ -174,7 +174,7 @@
 
 "Account verification" = "Ověření účtu";
 
-"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "Z důvodu vaší bezpečnosti musíme ověřit, zda zadaná adresa patří vám. Poslali jsme ověřovací kód na adresu %@. Prosím zadejte kód níže:";
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:";
 
 "Verification code" = "Ověřovací kód";
 
@@ -212,7 +212,7 @@
 
 "Proton Free" = "Proton Free";
 
-"Your payment was confirmed and your %@ account successfully created." = "Vaše platba byla potvrzena a váš účet %@ byl úspěšně vytvořen.";
+"Your payment was confirmed and your %@ account successfully created." = "Your payment was confirmed and your %@ account successfully created.";
 
 "Your Proton account was successfully created." = "Váš účet Proton byl úspěšně vytvořen.";
 
@@ -246,23 +246,23 @@
 
 "You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "Ve svém účtu zatím nemáte zapsány žádné bezpečnostní klíče. Chcete-li přidat bezpečnostní klíče, navštivte sekci nastavení na našich webových stránkách.";
 
-"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "Stahování bezpečnostních klíčů selhalo. Můžete si je také prohlédnout na webových stránkách Proton %@.";
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
 
 "These are the security keys registered to your account" = "Toto jsou bezpečnostní klíče registrované k vašemu účtu";
 
-"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "Ve svém účtu zatím nemáte zapsány žádné bezpečnostní klíče. K přidání bezpečnostních klíčů použijte webovou aplikaci Proton %@.";
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
 
 "Security Keys" = "Bezpečnostní klíče";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "Chcete-li spravovat, přidávat nebo odebírat bezpečnostní klíče, použijte webovou aplikaci Proton %@.";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
 
 "Unexpected FIDO2 signature." = "Neočekávaný podpis FIDO2.";
 
 "We could not initiate the Secure Password update connection. Please try again." = "Nepodařilo se nám zahájit spojení pro bezpečnou aktualizaci hesla. Zkuste to prosím znovu.";
 
-"Join %@" = "Připojit se k %@";
+"Join %@" = "Join %@";
 
-"%@ added you to their Proton organization." = "%@ vás přidal(a) do jejich organizace Proton.";
+"%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
 
 "Continue" = "Pokračovat";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "Požadavek na přihlášení na jiném zařízení. Byli jste to vy?";
 
-"Enter the confirmation code we sent on your other device for %@." = "Zadejte potvrzovací kód pro %@, který jsme vám poslali na vaše druhé zařízení.";
+"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
 
 "Confirmation code" = "Potvrzovací kód";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "Schválení přihlášení z jiného zařízení";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Pro ověření vašeho pokusu o přihlášení prosím sdílejte potvrzovací kód se správcem %@, aby mohl(a) schválit žádost pro %@.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "Pro ověření vašeho pokusu o přihlášení prosím zkontrolujte potvrzovací kód a schvalte požadavek pocházející z jiného zařízení.";
 
@@ -326,7 +326,7 @@
 
 "Grant access to user?" = "Povolit přístup uživateli?";
 
-"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ vás žádá o pomoc s přihlášením k účtu Proton pomocí jednotného přihlášení.\n\nZadejte potvrzovací kód, který jsme tomuto uživateli zaslali.";
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
 
 "Grant access" = "Povolit přístup";
 
@@ -380,7 +380,7 @@
 
 "Verifying..." = "Ověřování...";
 
-"You’re signed in to %@ on the other device." = "Jste přihlášeni k %@ na jiném zařízení.";
+"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
 
 "You're signed in" = "Jste přihlášeni";
 
@@ -396,7 +396,7 @@
 
 "Go to Settings" = "Přejít do Nastavení";
 
-"to Proton %@" = "do Protonu %@";
+"to Proton %@" = "to Proton %@";
 
 "Something went wrong" = "Něco se pokazilo";
 
@@ -408,7 +408,7 @@
 
 "Allow access to camera" = "Povolit přístup k fotoaparátu";
 
-"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "Chcete-li naskenovat kód QR a přihlásit se k jinému zařízení, povolte Protonu %@ přístup k fotoaparátu.";
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
 
 "You're always in control: You can change this anytime in your device settings." = "Vždy máte vše pod kontrolou: V nastavení zařízení to můžete kdykoli změnit.";
 
@@ -426,7 +426,7 @@
 
 "Continue as guest" = "Pokračovat jako host";
 
-"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "Používáním této aplikace přijímáte naše [Smluvní podmínky](%1$@) a berete na vědomí naše [Zásady ochrany osobních údajů](%2$@).";
+"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@).";
 
 "Tap **Scan QR code**" = "Klepněte na **Skenovat QR kód**";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "Povolit přístup k fotoaparátu";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "Chcete-li se přihlásit pomocí QR kódu, musíte povolit aplikaci Proton %@ přístup k fotoaparátu. To můžete provést v nastavení zařízení.";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
 
 "Position QR code inside the square" = "Zarovnejte QR kód uvnitř čtverce";
 
