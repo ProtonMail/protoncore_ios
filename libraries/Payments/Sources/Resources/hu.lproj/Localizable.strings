@@ -22,7 +22,7 @@
 
 "Wrong payment token status. Please relaunch the app. If error persists, contact support." = "Hibás fizetési token állapot. Indítsa újra az alkalmazást. Ha a hiba továbbra is fennáll, kérjük lépjen kapcsolatba velünk.";
 
-"Do you want to activate the purchase for %@ address?" = "Aktiválja a vásárlást a %@ címhez?";
+"Do you want to activate the purchase for %@ address?" = "Do you want to activate the purchase for %@ address?";
 
 "Yes, activate it for " = "Igen, aktiváljuk ehhez: ";
 

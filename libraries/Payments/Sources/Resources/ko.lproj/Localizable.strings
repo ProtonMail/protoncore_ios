@@ -22,7 +22,7 @@
 
 "Wrong payment token status. Please relaunch the app. If error persists, contact support." = "결제 토큰 상태 틀림. 다시 앱을 실행하여 주세요. 오류가 다시 발생한다면, 지원팀에 연락하세요.";
 
-"Do you want to activate the purchase for %@ address?" = "%@ 주소를 위해 구독하는 서비스 플랜을 활성화 하시겠습니까?";
+"Do you want to activate the purchase for %@ address?" = "Do you want to activate the purchase for %@ address?";
 
 "Yes, activate it for " = "예, 활성화해주세요 ";
 

@@ -22,7 +22,7 @@
 
 "Wrong payment token status. Please relaunch the app. If error persists, contact support." = "Wrong payment token status. Please relaunch the app. If error persists, contact support.";
 
-"Do you want to activate the purchase for %@ address?" = "Viltu virkja kaupin fyrir %@ póstfangið?";
+"Do you want to activate the purchase for %@ address?" = "Do you want to activate the purchase for %@ address?";
 
 "Yes, activate it for " = "Já, virkja það fyrir ";
 

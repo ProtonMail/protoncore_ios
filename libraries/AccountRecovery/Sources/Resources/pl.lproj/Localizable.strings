@@ -6,9 +6,9 @@
 
 "Grace_View_Title" = "Resetowanie hasła";
 
-"We received a password reset request for **%@**." = "Otrzymaliśmy żądanie zresetowania hasła konta **%@**";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
 
-"We received a password reset request for %@." = "Otrzymaliśmy żądanie zresetowania hasła konta %@";
+"We received a password reset request for %@." = "We received a password reset request for %@";
 
 "If you didn't ask to reset your password, **cancel this request now**." = "Jeśli żądanie zmiany hasła nie zostało wysłane przez Ciebie, **anuluj je**.";
 
@@ -18,7 +18,7 @@
 
 "Insecure_View_line1" = "Możesz zmienić hasło konta ";
 
-"You can change your password in %@." = "Możesz zmienić hasło za %@.";
+"You can change your password in %@." = "You can change your password in %@.";
 
 "To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "Aby upewnić się, że to Ty próbujesz zresetować hasło, czekamy 72 godziny przed zatwierdzeniem żądań.";
 
@@ -44,9 +44,9 @@
 
 "If you didn't ask to reset your password, cancel this request now." = "Jeśli żądanie zmiany hasła nie zostało wysłane przez Ciebie, anuluj je.";
 
-"We received a password reset request for **%@**." = "Otrzymaliśmy żądanie zresetowania hasła konta **%@**.";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
 
-"We received a password reset request for %@." = "Otrzymaliśmy żądanie zresetowania hasła konta %@.";
+"We received a password reset request for %@." = "We received a password reset request for %@.";
 
 "Password reset cancelled" = "Resetowanie hasła zostało anulowane";
 
@@ -70,7 +70,7 @@
 
 "You can now reset your password" = "Możesz zresetować hasło";
 
-"Reset available until %@." = "Resetowanie dostępne do %@.";
+"Reset available until %@." = "Reset available until %@.";
 
 "Change device to continue" = "Zmień urządzenie, aby kontynuować";
 
@@ -78,4 +78,4 @@
 
 "To reset your password, go back to your active session on the originating device." = "Aby zresetować hasło, wróć do aktywnej sesji na urządzeniu początkowym.";
 
-"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "Masz %@ na zresetowanie hasła.\nMusisz to zrobić na urządzeniu i w przeglądarce, z której wysłano prośbę o zresetowanie hasła.\nJeśli żądanie zmiany hasła nie zostało wysłane przez Ciebie, anuluj je.";
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";

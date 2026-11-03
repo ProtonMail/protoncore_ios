@@ -22,7 +22,7 @@
 
 "Wrong payment token status. Please relaunch the app. If error persists, contact support." = "गलत भुगतान टोकन स्थिति। ऐप को वापस से लॉन्च करें। अगर समस्या बनी रहती है, तो सहायता टीम से संपर्क करें।";
 
-"Do you want to activate the purchase for %@ address?" = "क्या %@ खाते के लिए खरीदारी को सक्रिय करना है?";
+"Do you want to activate the purchase for %@ address?" = "Do you want to activate the purchase for %@ address?";
 
 "Yes, activate it for " = "हां, इसके लिए सक्षम करें: ";
 

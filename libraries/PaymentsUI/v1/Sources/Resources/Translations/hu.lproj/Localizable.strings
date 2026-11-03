@@ -16,19 +16,19 @@
 
 "You cannot manage subscriptions inside the mobile application." = "Nem lehet kezelni az előfizetéseket a mobil alkalmazásban.";
 
-"Your plan will automatically renew on %@" = "A csomagja automatikusan megújul ekkor: %@";
+"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
 
-"Current plan will expire on %@" = "Jelenlegi csomagja lejár: %@";
+"Current plan will expire on %@" = "Current plan will expire on %@";
 
 "Contact an administrator to make changes to your Proton subscription." = "Lépjen kapcsolatba egy rendszergazdával a Proton előfizetésén végzendő módosításokhoz.";
 
-"%1$@ of %2$@" = "%1$@ / %2$@";
+"%1$@ of %2$@" = "%1$@ of %2$@";
 
-"%@ storage" = "%@ tárhely";
+"%@ storage" = "%@ storage";
 
-"%@ storage / user" = "%@ tárhely / felhasználó";
+"%@ storage / user" = "%@ storage / user";
 
-"for %@" = "%@ számára";
+"for %@" = "for %@";
 
 "Custom email addresses" = "Egyéni e-mail címek";
 
@@ -80,7 +80,7 @@
 
 "Unlimited folders, labels, and filters" = "Korlátlan számú mappa, címke és szűrő";
 
-"Up to %@ storage" = "Legfeljebb %@ tárhely";
+"Up to %@ storage" = "Up to %@ storage";
 
 "Free VPN on a single device" = "Ingyenes VPN egyetlen eszközön";
 
@@ -96,13 +96,13 @@
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "%@ beszerzése";
+"Get %@" = "Get %@";
 
 "Get Proton for free" = "Szerezze meg a Protont ingyen";
 
 "Extend subscription" = "Előfizetés meghosszabbítása";
 
-"%@ of %@" = "%@ / %@";
+"%@ of %@" = "%@ of %@";
 
 "Connection issues" = "Kapcsolódási problémák";
 

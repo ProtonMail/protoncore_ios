@@ -16,17 +16,17 @@
 
 "You cannot manage subscriptions inside the mobile application." = "Du kan ikke administrere abonnementer i mobilapplikasjonen.";
 
-"Your plan will automatically renew on %@" = "Planen din fornyes automatisk den %@";
+"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
 
-"Current plan will expire on %@" = "Gjeldende plan utløper %@";
+"Current plan will expire on %@" = "Current plan will expire on %@";
 
 "Contact an administrator to make changes to your Proton subscription." = "Kontakt en administrator for å gjøre endringer i ditt Proton-abonnement.";
 
-"%1$@ of %2$@" = "%1$@ av %2$@";
+"%1$@ of %2$@" = "%1$@ of %2$@";
 
-"%@ storage" = "%@ lagringsplass";
+"%@ storage" = "%@ storage";
 
-"%@ storage / user" = "%@ lagringsplass / bruker";
+"%@ storage / user" = "%@ storage / user";
 
 "for %@" = "for %@";
 
@@ -80,7 +80,7 @@
 
 "Unlimited folders, labels, and filters" = "Ubegrenset antall mapper, etiketter og filtre";
 
-"Up to %@ storage" = "Opptil %@ med lagringsplass";
+"Up to %@ storage" = "Up to %@ storage";
 
 "Free VPN on a single device" = "Gratis VPN på én enkelt enhet";
 
@@ -96,13 +96,13 @@
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "Skaff deg %@";
+"Get %@" = "Get %@";
 
 "Get Proton for free" = "Få Proton gratis";
 
 "Extend subscription" = "Forleng abonnement";
 
-"%@ of %@" = "%@ av %@";
+"%@ of %@" = "%@ of %@";
 
 "Connection issues" = "Problemer med tilkoblingen";
 

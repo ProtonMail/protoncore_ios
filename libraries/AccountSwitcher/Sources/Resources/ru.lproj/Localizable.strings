@@ -16,7 +16,7 @@
 
 "Remove" = "Удалить";
 
-"Are you sure you want to sign out %@?" = "Вы уверены, что хотите выйти из %@?";
+"Are you sure you want to sign out %@?" = "Are you sure you want to sign out %@?";
 
 "Dismiss account switcher" = "Отключить переключатель аккаунтов";
 

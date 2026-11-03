@@ -22,15 +22,15 @@
 
 "Still can't find a solution" = "Kan fremdeles ikke finne en løsning";
 
-"In case Proton sites are blocked, this setting allows the app to try alternative network routing to reach Proton, which can be useful for bypassing firewalls or network issues. We recommend keeping this setting on for greater reliability. %1$@" = "Denne innstillingen tillater appen å forsøke alternative nettverksruter for å nå Proton dersom Proton-nettsteder er blokkert. Det kan være nyttig for å komme rundt brannmurer og nettverksproblemer. Vi anbefaler å ha denne innstillingen på for mest pålitelighet. %1$@";
+"In case Proton sites are blocked, this setting allows the app to try alternative network routing to reach Proton, which can be useful for bypassing firewalls or network issues. We recommend keeping this setting on for greater reliability. %1$@" = "In case Proton sites are blocked, this setting allows the app to try alternative network routing to reach Proton, which can be useful for bypassing firewalls or network issues. We recommend keeping this setting on for greater reliability. %1$@";
 
 "Learn more" = "Lær mer";
 
 "Please make sure that your internet connection is working." = "Forsikre deg om at internett-forbindelsen din fungerer.";
 
-"Try connecting to Proton from a different network (or use %1$@ or %2$@)." = "Prøv å koble til Proton fra et annet nettverk (eller bruk %1$@ eller %2$@).";
+"Try connecting to Proton from a different network (or use %1$@ or %2$@)." = "Try connecting to Proton from a different network (or use %1$@ or %2$@).";
 
-"Your country may be blocking access to Proton. Try using %1$@ (or any other VPN) or %2$@ to access Proton." = "Kan hende landet ditt blokkerer tilgang til Proton. Prøv å bruke %1$@ (eller hvilken som helst annet VPN) eller %2$@ for å få tilgang til Proton.";
+"Your country may be blocking access to Proton. Try using %1$@ (or any other VPN) or %2$@ to access Proton." = "Your country may be blocking access to Proton. Try using %1$@ (or any other VPN) or %2$@ to access Proton.";
 
 "Temporarily disable or remove your antivirus software." = "Deaktiver eller fjern antivirusprogramvaren midlertidig.";
 

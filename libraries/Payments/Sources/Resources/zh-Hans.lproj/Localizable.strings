@@ -22,7 +22,7 @@
 
 "Wrong payment token status. Please relaunch the app. If error persists, contact support." = "支付状态未知，请重启应用。如果问题仍存在，请联系客服";
 
-"Do you want to activate the purchase for %@ address?" = "您想要激活 %@ 地址的购入吗？";
+"Do you want to activate the purchase for %@ address?" = "Do you want to activate the purchase for %@ address?";
 
 "Yes, activate it for " = "是的，用于 ";
 

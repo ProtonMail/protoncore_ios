@@ -18,13 +18,13 @@
 
 "Search country" = "ค้นหาประเทศ";
 
-"Code sent to %@" = "ส่งรหัสไปที่ %@ แล้ว";
+"Code sent to %@" = "Code sent to %@";
 
 "Request new code?" = "ขอรหัสใหม่หรือไม่?";
 
 "Resend" = "ส่งอีกครั้ง";
 
-"Get a replacement code sent to %@." = "รับรหัสใหม่ส่งไปที่ %@";
+"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
 
 "Request new code" = "ขอรหัสใหม่";
 
@@ -70,7 +70,7 @@
 
 "Proton address required" = "ต้องระบุที่อยู่ Proton";
 
-"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "ต้องใช้ที่อยู่อีเมล Proton เพื่อใช้งาน Proton Mail และ Proton Calendar";
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
 
 "Username" = "ชื่อผู้ใช้";
 
@@ -174,7 +174,7 @@
 
 "Account verification" = "การยืนยันบัญชี";
 
-"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "เพื่อความปลอดภัย เราต้องยืนยันว่าที่อยู่ที่ป้อนเป็นของคุณ เราได้ส่งรหัสยืนยันไปยัง %@ แล้ว โปรดป้อนรหัสด้านล่าง:";
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:";
 
 "Verification code" = "รหัสยืนยัน";
 
@@ -212,7 +212,7 @@
 
 "Proton Free" = "Proton Free";
 
-"Your payment was confirmed and your %@ account successfully created." = "ยืนยันการชำระเงินแล้วและสร้างบัญชี %@ สำเร็จแล้ว";
+"Your payment was confirmed and your %@ account successfully created." = "Your payment was confirmed and your %@ account successfully created.";
 
 "Your Proton account was successfully created." = "สร้างบัญชี Proton สำเร็จแล้ว";
 
@@ -246,23 +246,23 @@
 
 "You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "ยังไม่มีคีย์ความปลอดภัยลงทะเบียนในบัญชี โปรดไปที่ส่วนการตั้งค่าบนเว็บไซต์ของเราเพื่อเพิ่มคีย์ความปลอดภัย";
 
-"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "เกิดข้อผิดพลาดในการดึงคีย์ความปลอดภัย สามารถตรวจสอบได้บนเว็บไซต์ Proton %@";
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
 
 "These are the security keys registered to your account" = "นี่คือคีย์ความปลอดภัยที่ลงทะเบียนไว้กับบัญชี";
 
-"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "ยังไม่มีคีย์ความปลอดภัยลงทะเบียนในบัญชี โปรดใช้เว็บแอปพลิเคชั่น Proton %@ เพื่อเพิ่มคีย์ความปลอดภัย";
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
 
 "Security Keys" = "คีย์ความปลอดภัย";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "หากต้องการจัดการ เพิ่ม หรือลบคีย์ความปลอดภัย โปรดใช้เว็บแอปพลิเคชั่น Proton %@";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
 
 "Unexpected FIDO2 signature." = "ลายเซ็น FIDO2 ที่ไม่คาดคิด";
 
 "We could not initiate the Secure Password update connection. Please try again." = "ไม่สามารถเริ่มต้นการเชื่อมต่ออัปเดตรหัสผ่านที่ปลอดภัยได้ โปรดลองอีกครั้ง";
 
-"Join %@" = "เข้าร่วม %@";
+"Join %@" = "Join %@";
 
-"%@ added you to their Proton organization." = "%@ เพิ่มคุณเข้าสู่องค์กร Proton แล้ว";
+"%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
 
 "Continue" = "ดำเนินการต่อไป";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "มีการร้องขอการเข้าสู่ระบบบนอุปกรณ์อื่น ใช่คุณหรือไม่?";
 
-"Enter the confirmation code we sent on your other device for %@." = "ป้อนรหัสยืนยันที่เราส่งไปยังอุปกรณ์อีกเครื่องสำหรับ %@";
+"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
 
 "Confirmation code" = "รหัสยืนยัน";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "อนุมัติการเข้าสู่ระบบจากอุปกรณ์อื่น";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "เพื่อให้แน่ใจว่าเป็นคุณที่พยายามเข้าสู่ระบบจริงๆ ให้แชร์รหัสยืนยันกับผู้ดูแลระบบ %@ เพื่อให้พวกเขาสามารถอนุมัติคำขอสำหรับ %@";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "เพื่อให้แน่ใจว่าเป็นคุณที่พยายามเข้าสู่ระบบบัญชีจริงๆ ให้ตรวจสอบรหัสยืนยันและอนุมัติคำขอจากอุปกรณ์อื่น";
 
@@ -326,7 +326,7 @@
 
 "Grant access to user?" = "อนุญาตการเข้าถึงให้ผู้ใช้หรือไม่?";
 
-"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ กำลังขอความช่วยเหลือในการเข้าสู่ระบบ Proton Account ด้วยการลงชื่อเข้าใช้เพียงครั้งเดียว (SSO)\n\nป้อนรหัสยืนยันที่เราส่งให้ผู้ใช้นี้";
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
 
 "Grant access" = "อนุญาตการเข้าถึง";
 
@@ -380,7 +380,7 @@
 
 "Verifying..." = "กำลังยืนยัน...";
 
-"You’re signed in to %@ on the other device." = "คุณเข้าสู่ระบบ %@ บนอุปกรณ์อื่นแล้ว";
+"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
 
 "You're signed in" = "คุณเข้าสู่ระบบแล้ว";
 
@@ -396,7 +396,7 @@
 
 "Go to Settings" = "ไปที่การตั้งค่า";
 
-"to Proton %@" = "ไปยัง Proton %@";
+"to Proton %@" = "to Proton %@";
 
 "Something went wrong" = "เกิดข้อผิดพลาดบางประการ";
 
@@ -408,7 +408,7 @@
 
 "Allow access to camera" = "อนุญาตการเข้าถึงกล้อง";
 
-"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "เพื่อสแกนคิวอาร์โค้ดและเข้าสู่ระบบอุปกรณ์อื่น โปรดอนุญาตให้ Proton %@ เข้าถึงกล้อง";
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
 
 "You're always in control: You can change this anytime in your device settings." = "คุณเป็นผู้ควบคุมเสมอ: สามารถเปลี่ยนแปลงได้ตลอดเวลาในการตั้งค่าอุปกรณ์";
 
@@ -426,7 +426,7 @@
 
 "Continue as guest" = "ดำเนินการต่อในฐานะผู้เยี่ยมชม";
 
-"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "การใช้แอปนี้ถือว่ายอมรับ [ข้อกำหนดและเงื่อนไข](%1$@) ของเราและรับทราบ [นโยบายความเป็นส่วนตัว](%2$@) ของเรา";
+"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@).";
 
 "Tap **Scan QR code**" = "แตะ **สแกนคิวอาร์โค้ด**";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "อนุญาตการเข้าถึงกล้อง";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "เพื่อเข้าสู่ระบบด้วยคิวอาร์โค้ด คุณต้องอนุญาตให้ Proton %@ เข้าถึงกล้อง สามารถทำได้ในการตั้งค่าอุปกรณ์";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
 
 "Position QR code inside the square" = "จัดตำแหน่งคิวอาร์โค้ดให้อยู่ในกรอบสี่เหลี่ยม";
 

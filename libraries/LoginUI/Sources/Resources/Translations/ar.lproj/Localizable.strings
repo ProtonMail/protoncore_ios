@@ -18,13 +18,13 @@
 
 "Search country" = "البحث عن بلد";
 
-"Code sent to %@" = "الكود تم إرساله إلى %@";
+"Code sent to %@" = "Code sent to %@";
 
 "Request new code?" = "اطلب رمزاً جديدًا?";
 
 "Resend" = "إعادة الإرسال";
 
-"Get a replacement code sent to %@." = "احصل على رمز بديل تم إرساله إلى %@.";
+"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
 
 "Request new code" = "اطلب رمزاً جديدًا";
 
@@ -70,7 +70,7 @@
 
 "Proton address required" = "عنوان Proton مطلوب";
 
-"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "تحتاج إلى عنوان بريد إلكتروني في بروتون لاستخدام بروتون ميل وبروتون تقويم.\n\\";
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
 
 "Username" = "اسم المستخدم";
 
@@ -174,7 +174,7 @@
 
 "Account verification" = "التحقق من الحساب";
 
-"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "لزيادة الأمان، يجب أن نتحقق من العنوان البريد الإلكتروني الذي أدخلته. لقد أرسلنا رمز التحقق إلى %@. رجاءً ادخل الرمز هنا:";
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:";
 
 "Verification code" = "رمز التحقق";
 
@@ -212,7 +212,7 @@
 
 "Proton Free" = "Proton المجانية";
 
-"Your payment was confirmed and your %@ account successfully created." = "تم تأكيد الدفع الخاص بك وتم إنشاء حسابك %@ بنجاح.";
+"Your payment was confirmed and your %@ account successfully created." = "Your payment was confirmed and your %@ account successfully created.";
 
 "Your Proton account was successfully created." = "تم إنشاء حساب Proton الخاص بك بنجاح.";
 
@@ -246,23 +246,23 @@
 
 "You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "ليس لديك حتى الآن أي مفاتيح أمان مسجلة في حسابك. يُرجى زيارة قسم الإعدادات على موقعنا الإلكتروني لإضافة مفاتيح الأمان.";
 
-"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "حدث خطأ في جلب مفاتيح الأمان الخاصة بك. يمكنك أيضا التحقق منها على موقع proton %@.";
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
 
 "These are the security keys registered to your account" = "هذه مفاتيح الأمان المسجلة في حسابك";
 
-"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "ليس لديك حتى الآن أي مفاتيح أمان مسجلة في حسابك. الرجاء استخدام تطبيق الويب Proton %@ لإضافة مفاتيح الأمان.";
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
 
 "Security Keys" = "مفاتيح الأمان";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "لإدارة مفاتيح الأمان أو إضافتها أو إزالتها، يرجى استخدام تطبيق الويب Proton %@.";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
 
 "Unexpected FIDO2 signature." = "توقيع FIDO2 غير متوقع.";
 
 "We could not initiate the Secure Password update connection. Please try again." = "لم نتمكن من بدء اتصال تحديث كلمة المرور الآمنة. من فضلك حاول مرة أخرى.";
 
-"Join %@" = "انضم إلى %@";
+"Join %@" = "Join %@";
 
-"%@ added you to their Proton organization." = "أضافك %@ إلى مؤسسة Proton التابعة له.";
+"%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
 
 "Continue" = "استمرار";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "طُلِب تسجيل الدخول على جهاز آخر. هل هذا أنت؟";
 
-"Enter the confirmation code we sent on your other device for %@." = "أدخل رمز التأكيد الذي أرسلناه إلى جهازك الآخر لـ %@.";
+"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
 
 "Confirmation code" = "رمز التأكيد";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "الموافقة على تسجيل الدخول من جهاز آخر";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "للتأكد من أنك أنت من يحاول تسجيل الدخول، شارك رمز التأكيد مع مسؤولك %@ حتى يتمكن من الموافقة على طلب %@.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "للتأكد من أنك أنت من يحاول تسجيل الدخول إلى حسابك، راجع رمز التأكيد ووافق على الطلب من جهاز آخر.";
 
@@ -326,7 +326,7 @@
 
 "Grant access to user?" = "هل تمنح الوصول للمستخدم؟";
 
-"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "يطلب %@ مساعدتك لتسجيل الدخول إلى حسابه في Proton باستخدام تسجيل الدخول الأحادي.\n\nأدخل رمز التأكيد الذي أرسلناه إلى هذا المستخدم.";
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
 
 "Grant access" = "منح الوصول";
 
@@ -380,7 +380,7 @@
 
 "Verifying..." = "جارٍ التحقق...";
 
-"You’re signed in to %@ on the other device." = "تم تسجيل دخولك إلى %@ على الجهاز الآخر.";
+"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
 
 "You're signed in" = "تم تسجيل دخولك";
 
@@ -396,7 +396,7 @@
 
 "Go to Settings" = "اذهب إلى الإعدادات";
 
-"to Proton %@" = "إلى Proton %@";
+"to Proton %@" = "to Proton %@";
 
 "Something went wrong" = "حدث خطأ ما";
 
@@ -408,7 +408,7 @@
 
 "Allow access to camera" = "السماح بالوصول إلى الكاميرا";
 
-"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "لمسح رمز QR وتسجيل الدخول إلى جهاز آخر، امنح Proton %@ حق الوصول إلى كاميرتك.";
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
 
 "You're always in control: You can change this anytime in your device settings." = "القرار قرارك دوما: يمكنك تغيير هذا في أي وقت من إعدادات جهازك.";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "السماح بالوصول إلى الكاميرا";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "لتسجيل الدخول باستخدام رمز QR، يلزم السماح لتطبيق Proton ‏%@ بالوصول إلى الكاميرا. يمكنك ذلك من إعدادات جهازك.";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
 
 "Position QR code inside the square" = "ضع رمز QR داخل المربع";
 

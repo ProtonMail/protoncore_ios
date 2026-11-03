@@ -24,7 +24,7 @@
 
 "%1$@ of %2$@" = "%1$@ din %2$@";
 
-"%@ storage" = "%@ spațiu";
+"%@ storage" = "%@ spațiu de stocare";
 
 "%@ storage / user" = "%@ spațiu/utilizator";
 

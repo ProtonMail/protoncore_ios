@@ -16,19 +16,19 @@
 
 "You cannot manage subscriptions inside the mobile application." = "ไม่สามารถจัดการการสมัครสมาชิกภายในแอปพลิเคชั่นมือถือได้";
 
-"Your plan will automatically renew on %@" = "แผนจะต่ออายุอัตโนมัติเมื่อ %@";
+"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
 
-"Current plan will expire on %@" = "แผนปัจจุบันจะหมดอายุเมื่อ %@";
+"Current plan will expire on %@" = "Current plan will expire on %@";
 
 "Contact an administrator to make changes to your Proton subscription." = "ติดต่อผู้ดูแลระบบเพื่อเปลี่ยนแปลงการสมัครสมาชิก Proton";
 
-"%1$@ of %2$@" = "%1$@ จาก %2$@";
+"%1$@ of %2$@" = "%1$@ of %2$@";
 
-"%@ storage" = "พื้นที่จัดเก็บ %@";
+"%@ storage" = "%@ storage";
 
-"%@ storage / user" = "พื้นที่จัดเก็บ %@ / ผู้ใช้";
+"%@ storage / user" = "%@ storage / user";
 
-"for %@" = "สำหรับ %@";
+"for %@" = "for %@";
 
 "Custom email addresses" = "ที่อยู่อีเมลที่กำหนดเอง";
 
@@ -80,7 +80,7 @@
 
 "Unlimited folders, labels, and filters" = "โฟลเดอร์ ป้ายกำกับ และตัวกรองไม่จำกัด";
 
-"Up to %@ storage" = "พื้นที่จัดเก็บสูงสุด %@";
+"Up to %@ storage" = "Up to %@ storage";
 
 "Free VPN on a single device" = "VPN ฟรีบนอุปกรณ์เดียว";
 
@@ -96,13 +96,13 @@
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "รับ %@";
+"Get %@" = "Get %@";
 
 "Get Proton for free" = "รับ Proton ฟรี";
 
 "Extend subscription" = "ขยายเวลาการสมัครสมาชิก";
 
-"%@ of %@" = "%@ จาก %@";
+"%@ of %@" = "%@ of %@";
 
 "Connection issues" = "ปัญหาการเชื่อมต่อ";
 

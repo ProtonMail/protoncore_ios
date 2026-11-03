@@ -16,7 +16,7 @@
 
 "Remove" = "ลบออก";
 
-"Are you sure you want to sign out %@?" = "แน่ใจหรือไม่ว่าต้องการลงชื่อออก %@?";
+"Are you sure you want to sign out %@?" = "Are you sure you want to sign out %@?";
 
 "Dismiss account switcher" = "ปิดตัวสลับบัญชี";
 

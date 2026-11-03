@@ -16,19 +16,19 @@
 
 "You cannot manage subscriptions inside the mobile application." = "모바일앱에서 구독을 관리할 수 없습니다.";
 
-"Your plan will automatically renew on %@" = "플랜이 자동으로 %@에 갱신됩니다";
+"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
 
-"Current plan will expire on %@" = "현재 플랜이 %@에 만료됩니다";
+"Current plan will expire on %@" = "Current plan will expire on %@";
 
 "Contact an administrator to make changes to your Proton subscription." = "Proton 구독을 변경하기 위해선 관리자에게 연락하십시오.";
 
-"%1$@ of %2$@" = "%1$@ 중 %2$@";
+"%1$@ of %2$@" = "%1$@ of %2$@";
 
-"%@ storage" = "%@ 저장공간";
+"%@ storage" = "%@ storage";
 
-"%@ storage / user" = "%@ 저장공간 / 사용자당";
+"%@ storage / user" = "%@ storage / user";
 
-"for %@" = "%@";
+"for %@" = "for %@";
 
 "Custom email addresses" = "사용자 지정 이메일 주소";
 
@@ -80,7 +80,7 @@
 
 "Unlimited folders, labels, and filters" = "무제한 폴더, 라벨, 필터";
 
-"Up to %@ storage" = "최대 %@ 저장공간";
+"Up to %@ storage" = "Up to %@ storage";
 
 "Free VPN on a single device" = "하나의 디바이스에서 무료 VPN";
 
@@ -96,13 +96,13 @@
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "%@ 가져오기";
+"Get %@" = "Get %@";
 
 "Get Proton for free" = "Proton을 무료로 받기";
 
 "Extend subscription" = "구독 연장";
 
-"%@ of %@" = "%@ 중 %@";
+"%@ of %@" = "%@ of %@";
 
 "Connection issues" = "연결 문제";
 

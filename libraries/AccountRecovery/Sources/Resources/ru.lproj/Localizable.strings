@@ -6,9 +6,9 @@
 
 "Grace_View_Title" = "Сброс пароля";
 
-"We received a password reset request for **%@**." = "Мы получили запрос на сброс пароля для **%@**";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
 
-"We received a password reset request for %@." = "Мы получили запрос на сброс пароля для %@";
+"We received a password reset request for %@." = "We received a password reset request for %@";
 
 "If you didn't ask to reset your password, **cancel this request now**." = "Если вы не запрашивали сброс пароля, **отмените этот запрос прямо сейчас**.";
 
@@ -18,7 +18,7 @@
 
 "Insecure_View_line1" = "Теперь вы можете изменить свой пароль для аккаунта ";
 
-"You can change your password in %@." = "Вы можете изменить свой пароль через %@.";
+"You can change your password in %@." = "You can change your password in %@.";
 
 "To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "Чтобы убедиться, что это действительно вы пытаетесь сбросить пароль, мы ждем 72 часа, прежде чем одобрить запрос.";
 
@@ -44,9 +44,9 @@
 
 "If you didn't ask to reset your password, cancel this request now." = "Если вы не запрашивали сброс пароля, то отмените этот запрос прямо сейчас.";
 
-"We received a password reset request for **%@**." = "Мы получили запрос на сброс пароля для **%@**.";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
 
-"We received a password reset request for %@." = "Мы получили запрос на сброс пароля для %@.";
+"We received a password reset request for %@." = "We received a password reset request for %@.";
 
 "Password reset cancelled" = "Сброс пароля отменён";
 
@@ -70,7 +70,7 @@
 
 "You can now reset your password" = "Теперь вы можете сбросить свой пароль";
 
-"Reset available until %@." = "Сброс доступен до %@.";
+"Reset available until %@." = "Reset available until %@.";
 
 "Change device to continue" = "Смените устройство, чтобы продолжить";
 
@@ -78,4 +78,4 @@
 
 "To reset your password, go back to your active session on the originating device." = "Чтобы сбросить свой пароль, вернитесь к вашему активному сеансу на исходном устройстве.";
 
-"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "У вас есть %@ для сброса пароля.\nЭто нужно сделать на том устройстве и в том браузере, с которого вы отправляли запрос на сброс пароля.\nЕсли вы не просили сбросить пароль, отмените запрос сейчас.";
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";

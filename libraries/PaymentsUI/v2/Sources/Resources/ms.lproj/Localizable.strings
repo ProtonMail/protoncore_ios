@@ -1,0 +1,59 @@
+"All_cycle" = "Semua kitaran pengebilan";
+
+"Available_plans_section_title" = "Naik taraf pelan anda";
+
+"Available_subscriptions_view_subtitle" = "Pelan kami untuk privasi anda";
+
+"Available_subscriptions_view_title" = "Pilih pelan";
+
+"Current_free_plan_name" = "Free";
+
+"Current_plan_exipiration" = "Langganan anda akan luput pada";
+
+"Current_plan_renewal" = "Langganan anda diperbaharui secara automatik pada";
+
+"Error_view_button_title" = "Cuba lagi";
+
+"Error_view_message" = "Kami tidak dapat memuatkan halaman ini. Sila muat semula halaman ini atau periksa sambungan internet anda.";
+
+"Error_view_title" = "Sesuatu masalah telah berlaku";
+
+"Loading_plans_message" = "Sedang mengambil pelan anda...";
+
+"Monthly_cycle" = "1 bulan";
+
+"No_available_plan_message" = "Langganan anda tidak boleh diurus dalam apl mudah alih.";
+
+"No_available_plan_title" = "Tiada pelan tersedia ditemui";
+
+"No_filtered_plan_message" = "Sila pilih kitaran pengebilan yang lain";
+
+"No_filtered_plan_title" = "Tiada pelan ditemui";
+
+"Plans_footer_disclaimer" = "Anda tidak boleh mengurus langganan dalam apl mudah alih";
+
+"Purchase_button_title" = "Get %@";
+
+"Select_plan_nav_title" = "Pilih pelan";
+
+"Subscriptions_nav_title" = "Langganan";
+
+"Transaction_cancelled_by_user" = "Transaksi dibatalkan oleh pengguna";
+
+"Transaction_process_error" = "Sesuatu masalah telah berlaku, sila cuba lagi. Jika masalah berterusan, sila hubungi pasukan sokongan kami.";
+
+"Transaction_state_payment_account_update_complete" = "Akaun dikemas kini";
+
+"Transaction_state_payment_account_update_progress" = "Sedang mengemas kini akaun anda";
+
+"Transaction_state_payment_confirmation_complete" = "Pembayaran disahkan";
+
+"Transaction_state_payment_confirmation_progress" = "Sedang mengesahkan pembayaran anda";
+
+"Transaction_state_view_subtitle" = "Ini tidak sepatutnya mengambil masa lebih daripada satu minit.";
+
+"Transaction_state_view_title" = "Pembayaran anda sedang disahkan...";
+
+"Yearly_cycle" = "12 bulan";
+
+"Transaction_pending" = "Pembelian belum selesai. Ia akan disambung semula sebaik sahaja tindakan yang diperlukan dipenuhi";

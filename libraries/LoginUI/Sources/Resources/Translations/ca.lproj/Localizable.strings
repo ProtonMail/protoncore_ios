@@ -246,21 +246,21 @@
 
 "You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "Encara no teniu cap clau de seguretat registrada al vostre compte. Visiteu la secció de configuració del nostre lloc web per afegir claus de seguretat.";
 
-"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "S'ha produït un error en recuperar les vostres claus de seguretat. També podeu consultar-les al lloc web de Proton %@.";
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "Hi ha hagut un error en recuperar les vostres claus de seguretat. També les podeu consultar al lloc web de Proton %@";
 
 "These are the security keys registered to your account" = "Aquestes són les claus de seguretat registrades al vostre compte";
 
-"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "Encara no teniu cap clau de seguretat registrada al vostre compte. Utilitzeu l'aplicació web de Proton %@ per a afegir claus de seguretat.";
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "Encara no teniu cap clau de seguretat registrada al compte. Utilitzeu l'aplicació web de Proton %@ per afegir-ne.";
 
 "Security Keys" = "Claus de seguretat";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "Per a gestionar, afegir o esborrar claus de seguretat, utilitzeu l'aplicació web de Proton %@.";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "Per gestionar, afegir o eliminar claus de seguretat, utilitzeu l'aplicació web de Proton %@.";
 
 "Unexpected FIDO2 signature." = "S'ha trobat una signatura FIDO2 inesperada.";
 
 "We could not initiate the Secure Password update connection. Please try again." = "No hem pogut iniciar la connexió d'actualització de la contrasenya segura. Torneu-ho a provar.";
 
-"Join %@" = "Uniu-vos %@";
+"Join %@" = "Uniu-vos a %@";
 
 "%@ added you to their Proton organization." = "%@ us ha afegit a la seva organització de Proton.";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "S'ha sol·licitat l'inici de sessió en un altre dispositiu. És vostra la sol·licitud?";
 
-"Enter the confirmation code we sent on your other device for %@." = "Introduïu el codi de confirmació enviat a l'altre dispositiu per %@.";
+"Enter the confirmation code we sent on your other device for %@." = "Introduïu el codi de confirmació que hem enviat al vostre altre dispositiu per a %@.";
 
 "Confirmation code" = "Codi de confirmació";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "Aprova l'inici de sessió des d'un altre dispositiu";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Per assegurar-nos que l'intent d'inici de sessió és realment vostre, compartiu el codi de confirmació amb el vostre administrador %@ perquè pugui aprovar la sol·licitud de %@.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Per assegurar que sou realment vós qui intenteu iniciar la sessió, compartiu el codi de confirmació amb l'administrador %@ perquè pugui aprovar la sol·licitud per a %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "Per assegurar-nos que l'intent d'inici de sessió al vostre compte és realment vostre, reviseu el codi de confirmació i aproveu la sol·licitud des d'un altre dispositiu.";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "Permet l'accés a la càmera";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "Per iniciar sessió amb un codi QR, haureu de permetre que Proton %@ accedeixi a la càmera. Podeu fer-ho a la configuració del dispositiu.";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "Per iniciar la sessió amb un codi QR, heu de permetre que Proton %@ accedeixi a la càmera. Podeu fer-ho a les preferències del dispositiu.";
 
 "Position QR code inside the square" = "Enfoqueu el codi QR dins del quadrat";
 

@@ -1,0 +1,81 @@
+"Settings_Item" = "پاس ورڈ ری سیٹ";
+
+"Insecure_View_Title" = "پاس ورڈ ری سیٹ";
+
+"Cancelled_View_Title" = "پاس ورڈ ری سیٹ";
+
+"Grace_View_Title" = "پاس ورڈ ری سیٹ";
+
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
+
+"We received a password reset request for %@." = "We received a password reset request for %@";
+
+"If you didn't ask to reset your password, **cancel this request now**." = "اگر آپ نے پاس ورڈ ری سیٹ کرنے کی درخواست نہیں کی تو **یہ درخواست ابھی منسوخ کریں**۔";
+
+"If you didn't ask to reset your password, cancel this request now." = "اگر آپ نے پاس ورڈ ری سیٹ کرنے کی درخواست نہیں کی تو یہ درخواست ابھی منسوخ کریں۔";
+
+"Password reset requested" = "پاس ورڈ ری سیٹ کی درخواست کی گئی";
+
+"Insecure_View_line1" = "اب آپ اکاؤنٹ ";
+
+"You can change your password in %@." = "You can change your password in %@.";
+
+"To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "یہ یقینی بنانے کے لیے کہ پاس ورڈ ری سیٹ کرنے کی کوشش واقعی آپ ہی کر رہے ہیں، ہم درخواستیں منظور کرنے سے پہلے 72 گھنٹے انتظار کرتے ہیں۔";
+
+"Insecure_View_line2" = " کا پاس ورڈ آزادانہ تبدیل کر سکتے ہیں، اس مدت کے دوران: ";
+
+"Insecure_View_line3" = "اپنا پاس ورڈ تبدیل کرنے کے لیے سائن ان شدہ ڈیوائس پر جائیں (اسی سیشن میں جہاں سے درخواست شروع کی گئی تھی)۔";
+
+"Grace_View_Cancel_Button_CTA" = "درخواست منسوخ کریں";
+
+"Grace_View_Undefined_Time_Left" = "چند گھنٹے";
+
+"Settings_Item_Value_Grace" = "زیر التوا";
+
+"Settings_Item_Value_Expired" = "میعاد ختم ہوچکی";
+
+"Settings_Item_Value_Cancelled" = "منسوخ شدہ";
+
+"Settings_Item_Value_Insecure" = "دستیاب";
+
+"Insecure_View_Cancel_Button_CTA" = "ری سیٹ منسوخ کریں";
+
+"If you didn't ask to reset your password, **cancel this request now**." = "اگر آپ نے پاس ورڈ ری سیٹ کرنے کی درخواست نہیں کی تو **یہ درخواست ابھی منسوخ کریں**۔";
+
+"If you didn't ask to reset your password, cancel this request now." = "اگر آپ نے پاس ورڈ ری سیٹ کرنے کی درخواست نہیں کی تو یہ درخواست ابھی منسوخ کریں۔";
+
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
+
+"We received a password reset request for %@." = "We received a password reset request for %@.";
+
+"Password reset cancelled" = "پاس ورڈ ری سیٹ منسوخ کر دیا گیا";
+
+"Cancelled by the user" = "صارف کی جانب سے منسوخ کیا گیا";
+
+"Authenticated in another session" = "کسی دوسرے سیشن میں توثیق ہو گئی";
+
+"none" = "کوئی نہیں";
+
+"The account recovery process expired due to inaction" = "کوئی کارروائی نہ ہونے کی وجہ سے اکاؤنٹ کی بازیابی کے عمل کی میعاد ختم ہو گئی";
+
+"If you never made a password reset request, someone else could have access to your account. **Change your password now**" = "اگر آپ نے کبھی پاس ورڈ ری سیٹ کرنے کی درخواست نہیں کی تو ہو سکتا ہے کسی اور کو آپ کے اکاؤنٹ تک رسائی حاصل ہو۔ **ابھی اپنا پاس ورڈ تبدیل کریں**";
+
+"If you never made a password reset request, someone else could have access to your account. Change your password now" = "اگر آپ نے کبھی پاس ورڈ ری سیٹ کرنے کی درخواست نہیں کی تو ہو سکتا ہے کسی اور کو آپ کے اکاؤنٹ تک رسائی حاصل ہو۔ ابھی اپنا پاس ورڈ تبدیل کریں";
+
+"The account recovery process expired due to inaction" = "کوئی کارروائی نہ ہونے کی وجہ سے اکاؤنٹ کی بازیابی کے عمل کی میعاد ختم ہو گئی";
+
+"Recovery process not started" = "بازیابی کا عمل شروع نہیں ہوا";
+
+"Currently there is no account recovery in process. Please go to a session on the web application to recover your password." = "فی الحال اکاؤنٹ کی بازیابی کا کوئی عمل جاری نہیں ہے۔ اپنا پاس ورڈ بازیاب کرنے کے لیے ویب ایپلیکیشن کے کسی سیشن میں جائیں۔";
+
+"You can now reset your password" = "اب آپ اپنا پاس ورڈ ری سیٹ کر سکتے ہیں";
+
+"Reset available until %@." = "Reset available until %@.";
+
+"Change device to continue" = "جاری رکھنے کے لیے ڈیوائس تبدیل کریں";
+
+"To reset your password, go back to your active session on **the originating device**." = "اپنا پاس ورڈ ری سیٹ کرنے کے لیے **اصل ڈیوائس** پر اپنے فعال سیشن میں واپس جائیں۔";
+
+"To reset your password, go back to your active session on the originating device." = "اپنا پاس ورڈ ری سیٹ کرنے کے لیے اصل ڈیوائس پر اپنے فعال سیشن میں واپس جائیں۔";
+
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";

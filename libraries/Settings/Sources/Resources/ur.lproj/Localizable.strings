@@ -1,0 +1,39 @@
+"pmsettings-settings-title" = "سیٹنگز";
+
+"pmsettings-settings-app-settings-section" = "ایپ سیٹنگز";
+
+"pmsettings-settings-system-settings-section" = "سسٹم سیٹنگز";
+
+"pmsettings-settings-system-settings-language-title" = "زبان";
+
+"pmsettings-settings-system-settings-language-description" = "آپ اپنی پسندیدہ زبان سسٹم سیٹنگز میں منتخب کر سکتے ہیں۔";
+
+"pmsettings-settings-system-settings-language-button" = "سسٹم سیٹنگز میں زبان سیٹ کریں";
+
+"pmsettings-settings-system-settings-notifications-title" = "اطلاعات";
+
+"pmsettings-settings-system-settings-notifications-description" = "یہ کیلنڈر آپ کو ہونے والے ایونٹس یا دعوتوں سے باخبر رکھ سکتا ہے۔ پش اطلاعات حاصل کرنے کے لیے سسٹم سیٹنگز میں تبدیلی کرنا ہوگی۔";
+
+"pmsettings-settings-system-settings-notifications-button" = "سسٹم سیٹنگز میں اجازتیں نظم کریں";
+
+"pmsettings-settings-about-section" = "تعارف";
+
+"pmsettings-settings-about-acknowledgements" = "اعترافات";
+
+"pmsettings-settings-about-privacy" = "رازداری کی پالیسی";
+
+"pmsettings-settings-about-terms" = "سروس کی شرائط";
+
+"pmsettings-settings-footer" = "App Version: %@";
+
+"Bug report" = "بگ کی اطلاع";
+
+"Send report" = "رپورٹ بھیجیں";
+
+"Title" = "عنوان";
+
+"What went wrong" = "کیا خرابی پیش آئی؟";
+
+"Please describe the problem in as much detail as you can. If there was an error message, let us know what it said. Minimum 10 characters." = "براہِ کرم مسئلے کی جتنی تفصیل ممکن ہو بیان کریں۔ اگر کوئی نقص پیغام سامنے آیا تھا تو ہمیں بتائیں کہ اس میں کیا لکھا تھا۔ کم از کم 10 حروف۔";
+
+"Your report was sent successfully" = "آپ کی رپورٹ بھیج دی گئی ہے۔";

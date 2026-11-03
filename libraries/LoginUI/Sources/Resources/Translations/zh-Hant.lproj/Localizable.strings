@@ -18,13 +18,13 @@
 
 "Search country" = "搜尋國家";
 
-"Code sent to %@" = "代碼已傳送至 %@";
+"Code sent to %@" = "Code sent to %@";
 
 "Request new code?" = "申請新驗證碼？";
 
 "Resend" = "重新傳送";
 
-"Get a replacement code sent to %@." = "取得傳送給 %@ 的取代驗證碼。";
+"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
 
 "Request new code" = "申請新驗證碼";
 
@@ -70,7 +70,7 @@
 
 "Proton address required" = "需要 Proton 位址";
 
-"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "您需要一個 Proton 電子郵件位址，以便使用 Proton Mail 和 Proton Calendar。\n您將仍可使用 %@ 登入，以及救援您的帳號。";
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
 
 "Username" = "使用者名稱";
 
@@ -174,7 +174,7 @@
 
 "Account verification" = "帳號驗證";
 
-"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "為保障您帳號安全，我們必須驗證您輸入的電子郵件真實性。我們已傳送一組驗證碼至 %@ ，請在下方輸入驗證碼：";
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:";
 
 "Verification code" = "驗證碼";
 
@@ -212,7 +212,7 @@
 
 "Proton Free" = "Proton Free";
 
-"Your payment was confirmed and your %@ account successfully created." = "已確認您的付款，同時您的 %@ 帳號也已成功建立。";
+"Your payment was confirmed and your %@ account successfully created." = "Your payment was confirmed and your %@ account successfully created.";
 
 "Your Proton account was successfully created." = "您的 Proton 帳號已成功創建。";
 
@@ -246,23 +246,23 @@
 
 "You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "您的帳號尚未註冊任何安全金鑰。請造訪我們網站上的設定區段以新增安全金鑰。";
 
-"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "擷取您的安全金鑰時發生錯誤。您也可以在 Proton %@ 網站上查看它們。";
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
 
 "These are the security keys registered to your account" = "這些是註冊在您帳號的安全性密鑰。";
 
-"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "您的帳號尚未註冊任何安全金鑰。請使用 Proton %@ 網路應用程式來新增安全金鑰。";
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
 
 "Security Keys" = "安全金鑰";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "若要管理、新增或移除安全金鑰，請使用 Proton %@ 網路應用程式。";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
 
 "Unexpected FIDO2 signature." = "非預期的 FIDO2 簽章。";
 
 "We could not initiate the Secure Password update connection. Please try again." = "我們無法啟動安全密碼更新連線。請再試一次。";
 
-"Join %@" = "加入 %@";
+"Join %@" = "Join %@";
 
-"%@ added you to their Proton organization." = "%@ 已新增至您的 Proton 組織。";
+"%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
 
 "Continue" = "繼續";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "在其他裝置上要求登入。是您嗎？";
 
-"Enter the confirmation code we sent on your other device for %@." = "輸入我們在您其他裝置上傳送的 %@ 確認碼。";
+"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
 
 "Confirmation code" = "確認碼";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "允許從其它裝置登入";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "若要確定真的是您在登入，請與您的管理員 %@ 分享確認碼，以便他們批准 %@ 的請求。";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "若要確定真的是您試圖登入您的帳號，請檢視確認碼，並批准從其他裝置提出的要求。";
 
@@ -326,7 +326,7 @@
 
 "Grant access to user?" = "授予使用者存取權?";
 
-"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ 正在請求您的協助，以單一登入方式登入其 Proton 帳號。";
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
 
 "Grant access" = "獲取權限";
 
@@ -380,7 +380,7 @@
 
 "Verifying..." = "正在驗證...";
 
-"You’re signed in to %@ on the other device." = "您已在其他裝置上登入 %@。";
+"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
 
 "You're signed in" = "您已登入";
 
@@ -396,7 +396,7 @@
 
 "Go to Settings" = "前往設定值";
 
-"to Proton %@" = "至 Proton %@";
+"to Proton %@" = "to Proton %@";
 
 "Something went wrong" = "出了點問題";
 
@@ -408,7 +408,7 @@
 
 "Allow access to camera" = "允許存取相機";
 
-"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "若要掃描 QR 碼並登入另一裝置，請授予 Proton %@ 相機存取權限。";
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
 
 "You're always in control: You can change this anytime in your device settings." = "您始終掌控：您可以隨時在裝置設定中更改此項。";
 
@@ -426,7 +426,7 @@
 
 "Continue as guest" = "以訪客身分繼續";
 
-"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "使用此應用程式即表示您接受我們的 [條款及細則](%1$@) 並知悉我們的 [隱私權政策](%2$@)。";
+"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@).";
 
 "Tap **Scan QR code**" = "輕點 **掃描 QR Code**";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "允許相機存取";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "若要使用 QR Code 登入，您需要允許 Proton %@ 存取您的相機。您可以在裝置設定中執行此動作。";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
 
 "Position QR code inside the square" = "將 QR Code 置於方框內";
 

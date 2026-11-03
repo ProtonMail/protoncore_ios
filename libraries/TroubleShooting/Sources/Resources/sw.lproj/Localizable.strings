@@ -1,0 +1,49 @@
+"support form" = "fomu ya usaidizi";
+
+"email" = "barua pepe";
+
+"Twitter" = "Twitter";
+
+"Troubleshooting" = "Utatuzi wa matatizo";
+
+"Allow alternative routing" = "Ruhusu uelekezaji mbadala";
+
+"No internet connection" = "Hakuna muunganisho wa intaneti";
+
+"Internet Service Provider (ISP) problem" = "Tatizo la mtoa huduma ya intaneti (ISP)";
+
+"Government block" = "Kizuizi cha serikali";
+
+"Antivirus interference" = "Uingiliaji wa programu ya kingavirusi";
+
+"Proxy/Firewall interference" = "Uingiliaji wa mbadala/ngome";
+
+"Proton is down" = "Proton haipatikani";
+
+"Still can't find a solution" = "Bado huwezi kupata suluhisho";
+
+"In case Proton sites are blocked, this setting allows the app to try alternative network routing to reach Proton, which can be useful for bypassing firewalls or network issues. We recommend keeping this setting on for greater reliability. %1$@" = "In case Proton sites are blocked, this setting allows the app to try alternative network routing to reach Proton, which can be useful for bypassing firewalls or network issues. We recommend keeping this setting on for greater reliability. %1$@";
+
+"Learn more" = "Pata maelezo zaidi";
+
+"Please make sure that your internet connection is working." = "Hakikisha kwamba muunganisho wako wa intaneti unafanya kazi.";
+
+"Try connecting to Proton from a different network (or use %1$@ or %2$@)." = "Try connecting to Proton from a different network (or use %1$@ or %2$@).";
+
+"Your country may be blocking access to Proton. Try using %1$@ (or any other VPN) or %2$@ to access Proton." = "Your country may be blocking access to Proton. Try using %1$@ (or any other VPN) or %2$@ to access Proton.";
+
+"Temporarily disable or remove your antivirus software." = "Zima au ondoa programu yako ya kingavirusi kwa muda.";
+
+"Disable any proxies or firewalls, or contact your network administrator." = "Zima mbadala au ngome zozote, au wasiliana na msimamizi wa mtandao wako.";
+
+"Check Proton Status for our system status." = "Angalia Proton Status ili kuona hali ya mfumo wetu.";
+
+"Proton Status" = "Proton Status";
+
+"Contact us directly through our support form, email (support@protonmail.zendesk.com), or Twitter." = "Wasiliana nasi moja kwa moja kupitia fomu yetu ya usaidizi, barua pepe (support@protonmail.zendesk.com) au Twitter.";
+
+"Subject..." = "Mada...";
+
+"Please share your problem." = "Tafadhali eleza tatizo lako.";
+
+"Back" = "Rudi";

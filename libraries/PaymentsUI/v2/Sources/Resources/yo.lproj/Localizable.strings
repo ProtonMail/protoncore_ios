@@ -1,0 +1,59 @@
+"All_cycle" = "Gbogbo sáà ìdíyeléni";
+
+"Available_plans_section_title" = "Gbé ètò yín ga";
+
+"Available_subscriptions_view_subtitle" = "Àwọn ètò wa fún àṣírí yín";
+
+"Available_subscriptions_view_title" = "Ẹ yan ètò kan";
+
+"Current_free_plan_name" = "Free";
+
+"Current_plan_exipiration" = "Ìforúkọsílẹ̀ yín á wá sí òpin ní";
+
+"Current_plan_renewal" = "Ìforúkọsílẹ̀ yín á tún ṣe fúnra rẹ̀ ní";
+
+"Error_view_button_title" = "Ẹ tún gbìyànjú";
+
+"Error_view_message" = "A kò lè gbé ojú-ewé yìí wọlé. Jọ̀wọ́ tún ojú-ewé náà sọjí tàbí ṣàyẹ̀wò àsopọ̀ ayélujára yín.";
+
+"Error_view_title" = "Àṣìṣe kan wáyé";
+
+"Loading_plans_message" = "A ń mú àwọn ètò yín jáde...";
+
+"Monthly_cycle" = "Oṣù 1";
+
+"No_available_plan_message" = "A kò lè bójú tó ìforúkọsílẹ̀ yín nínú áàpù alágbèéká.";
+
+"No_available_plan_title" = "A kò rí ètò tí ó wà";
+
+"No_filtered_plan_message" = "Ẹ yan sáà ìdíyeléni mìíràn";
+
+"No_filtered_plan_title" = "A kò rí ètò kankan";
+
+"Plans_footer_disclaimer" = "Ẹ kò lè bójú tó àwọn ìforúkọsílẹ̀ nínú áàpù alágbèéká.";
+
+"Purchase_button_title" = "Get %@";
+
+"Select_plan_nav_title" = "Ẹ yan ètò kan";
+
+"Subscriptions_nav_title" = "Àwọn ìforúkọsílẹ̀";
+
+"Transaction_cancelled_by_user" = "Olùmúlò ti fagi lé ìdúnàádúrà náà";
+
+"Transaction_process_error" = "Àṣìṣe kan wáyé, jọ̀wọ́ tún gbìyànjú. Bí ìṣòro náà bá ń tẹ̀síwájú, jọ̀wọ́ kàn sí ẹgbẹ́ àtìlẹ́yìn wa.";
+
+"Transaction_state_payment_account_update_complete" = "A ti mú àkántì dé ojú ìwọ̀n";
+
+"Transaction_state_payment_account_update_progress" = "A ń mú àkántì yín dé ojú ìwọ̀n";
+
+"Transaction_state_payment_confirmation_complete" = "A ti jẹ́rìísí ìsanwó";
+
+"Transaction_state_payment_confirmation_progress" = "A ń jẹ́rìísí ìsanwó yín";
+
+"Transaction_state_view_subtitle" = "Èyí kò ní gba ju ìṣẹ́jú kan lọ.";
+
+"Transaction_state_view_title" = "A ń ṣàyẹ̀wò ìsanwó yín...";
+
+"Yearly_cycle" = "Oṣù 12";
+
+"Transaction_pending" = "Ìrà wà ní ìdúró. Yóò padà bẹ̀rẹ̀ nígbà tí a bá ti ṣe àwọn ìgbésẹ̀ tí ó yẹ.";

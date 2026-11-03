@@ -16,19 +16,19 @@
 
 "You cannot manage subscriptions inside the mobile application." = "Không thể quản lý gói đăng ký trên ứng dụng di động.";
 
-"Your plan will automatically renew on %@" = "Gói của bạn sẽ tự động gia hạn vào %@";
+"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
 
-"Current plan will expire on %@" = "Gói hiện tại sẽ hết hạn vào %@";
+"Current plan will expire on %@" = "Current plan will expire on %@";
 
 "Contact an administrator to make changes to your Proton subscription." = "Liên hệ với quản trị viên để thay đổi gói đăng ký Proton.";
 
-"%1$@ of %2$@" = "%1$@ trên %2$@";
+"%1$@ of %2$@" = "%1$@ of %2$@";
 
-"%@ storage" = "%@ dung lượng lưu trữ";
+"%@ storage" = "%@ storage";
 
-"%@ storage / user" = "%@ dung lượng lưu trữ/người dùng";
+"%@ storage / user" = "%@ storage / user";
 
-"for %@" = "cho %@";
+"for %@" = "for %@";
 
 "Custom email addresses" = "Địa chỉ email tùy chỉnh";
 
@@ -80,7 +80,7 @@
 
 "Unlimited folders, labels, and filters" = "Không giới hạn thư mục, nhãn và bộ lọc";
 
-"Up to %@ storage" = "Lên tới %@ dung lượng lưu trữ";
+"Up to %@ storage" = "Up to %@ storage";
 
 "Free VPN on a single device" = "VPN miễn phí trên một thiết bị";
 
@@ -96,13 +96,13 @@
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "Nhận %@";
+"Get %@" = "Get %@";
 
 "Get Proton for free" = "Sử dụng Proton miễn phí";
 
 "Extend subscription" = "Gia hạn gói đăng ký";
 
-"%@ of %@" = "%@ trên %@";
+"%@ of %@" = "%@ of %@";
 
 "Connection issues" = "Sự cố kết nối";
 

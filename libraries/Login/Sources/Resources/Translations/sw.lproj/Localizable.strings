@@ -1,0 +1,17 @@
+"The Proton servers are unreachable. It might be caused by wrong network configuration, Proton servers not working or Proton servers being blocked" = "Seva za Proton hazipatikani. Huenda sababu ni mpangilio mbovu wa mtandao, seva za Proton kutofanya kazi au seva za Proton kuzuiwa.";
+
+"An error has occured" = "Hitilafu imetokea.";
+
+"Get a Proton Mail address linked to this account in your Proton web settings." = "Pata anwani ya Proton Mail iliyounganishwa na akaunti hii katika mipangilio yako ya wavuti ya Proton.";
+
+"Proton address required" = "Anwani ya Proton inahitajika";
+
+"Code doesn't match" = "Msimbo haulingani.";
+
+"Code isn't valid" = "Msimbo si sahihi.";
+
+"Device secret not found" = "Siri ya kifaa haikupatikana.";
+
+"Passphrase not found" = "Kaulisiri haikupatikana.";
+
+"Password update failed" = "Usasishaji wa nenosiri haukufanikiwa.";

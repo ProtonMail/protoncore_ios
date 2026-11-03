@@ -1,0 +1,15 @@
+"Delete account" = "Padam akaun";
+
+"This will permanently delete your account and all of its data. You will not be able to reactivate this account." = "Tindakan ini akan memadamkan akaun anda dan semua datanya secara kekal. Anda tidak akan dapat mengaktifkan semula akaun ini.";
+
+"Account deleted.\nLogging out..." = "Akaun telah dipadam.\nSedang log keluar...";
+
+"Close" = "Tutup";
+
+"OK" = "OK";
+
+"A networking error has occured" = "Ralat rangkaian telah berlaku";
+
+"The Proton servers are unreachable. It might be caused by wrong network configuration, Proton servers not working or Proton servers being blocked" = "Pelayan Proton tidak dapat dihubungi. Ini mungkin disebabkan oleh konfigurasi rangkaian yang salah, pelayan Proton tidak berfungsi atau pelayan Proton disekat";
+
+"Troubleshoot" = "Selesaikan masalah";

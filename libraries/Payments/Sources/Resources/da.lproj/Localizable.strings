@@ -22,7 +22,7 @@
 
 "Wrong payment token status. Please relaunch the app. If error persists, contact support." = "Forkert status for betalingstoken. Genstart appen. Hvis fejlen fortsætter, skal du kontakte support.";
 
-"Do you want to activate the purchase for %@ address?" = "Vil du aktivere det købte abonnement for %@ adresse?";
+"Do you want to activate the purchase for %@ address?" = "Vil du aktivere det købte abonnement til %@ adresse?";
 
 "Yes, activate it for " = "Ja, aktivér det for ";
 

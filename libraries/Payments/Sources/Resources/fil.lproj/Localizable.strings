@@ -22,7 +22,7 @@
 
 "Wrong payment token status. Please relaunch the app. If error persists, contact support." = "Maling status ng token sa pagbabayad. Paki-relaunch ang app. Kung magpatuloy ang error, makipag-ugnayan sa suporta.";
 
-"Do you want to activate the purchase for %@ address?" = "Gusto mo bang i-activate ang pagbili para sa %@ na address?";
+"Do you want to activate the purchase for %@ address?" = "Do you want to activate the purchase for %@ address?";
 
 "Yes, activate it for " = "Oo, i-activate ito para sa ";
 

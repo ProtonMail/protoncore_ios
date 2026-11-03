@@ -18,13 +18,13 @@
 
 "Search country" = "국가 검색";
 
-"Code sent to %@" = "%@ 로 코드가 전송됨";
+"Code sent to %@" = "Code sent to %@";
 
 "Request new code?" = "새로운 코드를 받아보시겠어요?";
 
 "Resend" = "재전송";
 
-"Get a replacement code sent to %@." = "대체 코드를 %@로 보내세요.";
+"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
 
 "Request new code" = "새로운 코드 받기";
 
@@ -70,7 +70,7 @@
 
 "Proton address required" = "Proton 주소 필요";
 
-"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "Proton Mail과 Proton Calendar를 사용하려면 Proton 이메일 주소가 필요합니다.\n여전히 %@ 을(를) 사용하여 로그인하고 계정을 복구할 수 있습니다.";
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
 
 "Username" = "사용자 이름";
 
@@ -174,7 +174,7 @@
 
 "Account verification" = "계정 인증";
 
-"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "사용자의 안전을 위해, 입력한 주소가 자신의 소유인 이메일인지 확인해야 합니다. %@으로 인증 코드를 전송하였습니다. 해당 코드를 입력해 주세요:";
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:";
 
 "Verification code" = "인증 코드";
 
@@ -212,7 +212,7 @@
 
 "Proton Free" = "Proton Free";
 
-"Your payment was confirmed and your %@ account successfully created." = "사용자의 결제 수단이 승인되었고 %@ 계정이 성공적으로 생성되었습니다.";
+"Your payment was confirmed and your %@ account successfully created." = "Your payment was confirmed and your %@ account successfully created.";
 
 "Your Proton account was successfully created." = "Proton 계정이 성공적으로 생성되었습니다.";
 
@@ -246,23 +246,23 @@
 
 "You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "아직 계정에 등록된 보안 키가 없습니다. 보안 키를 추가하려면 웹사이트의 설정 영역을 방문해 주세요.";
 
-"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "보안 키를 가져오던 중 오류가 발생했습니다. Proton %@ 웹사이트에서도 확인하실 수 있습니다.";
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
 
 "These are the security keys registered to your account" = "아래는 사용자의 계정에 등록된 보안 키입니다.";
 
-"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "아직 계정에 등록된 보안 키가 없습니다. 보안 키를 추가하려면 Proton %@ 웹 앱을 사용해 주세요.";
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
 
 "Security Keys" = "보안 키";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "보안 키를 관리, 추가하거나 제거하려면 Proton %@ 웹 앱을 사용해 주세요.";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
 
 "Unexpected FIDO2 signature." = "알 수 없는 FIDO2 서명";
 
 "We could not initiate the Secure Password update connection. Please try again." = "보안 비밀번호 업데이트 연결을 초기화하지 못했습니다. 다시 시도하십시오.";
 
-"Join %@" = "%@ 합류";
+"Join %@" = "Join %@";
 
-"%@ added you to their Proton organization." = "%@님이 나를 Proton 조직에 초대했습니다.";
+"%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
 
 "Continue" = "계속";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "다른 기기에서 로그인이 요청되었습니다. 본인이 맞나요?";
 
-"Enter the confirmation code we sent on your other device for %@." = "회원님의 다른 기기에 전송된 %@을(를) 위한 확인 코드를 입력하세요.";
+"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
 
 "Confirmation code" = "확인 코드";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "다른 기기에서 로그인을 수락하세요";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "정말로 내가 로그인하려고 하는 것인지 확인하려면, %@에 대한 요청을 승인할 수 있도록 관리자 %@와(과) 확인 코드를 공유하세요.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "정말로 자신의 계정에 로그인하려고 하는지 확인하기 위해, 확인 코드를 검토하고 다른 장치에서 요청을 승인하세요.";
 
@@ -326,7 +326,7 @@
 
 "Grant access to user?" = "유저에게 접근을 허락하시겠습니까?";
 
-"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@님이 SSO로 Proton Account에 로그인하기 위해 내게 요청을 보냈습니다.\n\n이 사용자에게 전송해드린 확인 코드를 입력하세요.";
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
 
 "Grant access" = "액세스 허용";
 
@@ -380,7 +380,7 @@
 
 "Verifying..." = "인증 중...";
 
-"You’re signed in to %@ on the other device." = "다른 기기에서 %@(으)로 로그인되었습니다.";
+"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
 
 "You're signed in" = "로그인 완료";
 
@@ -396,7 +396,7 @@
 
 "Go to Settings" = "설정으로 이동";
 
-"to Proton %@" = "Proton %@(으)로";
+"to Proton %@" = "to Proton %@";
 
 "Something went wrong" = "문제가 발생했습니다";
 
@@ -408,7 +408,7 @@
 
 "Allow access to camera" = "카메라에 접근 권한 허용";
 
-"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "QR 코드를 스캔하고 다른 기기에서 로그인하려면, Proton %@에 카메라 접근 권한을 부여해 주세요.";
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
 
 "You're always in control: You can change this anytime in your device settings." = "항상 설정을 변경하실 수 있습니다: 언제든지 기기 설정에서 변경할 수 있습니다.";
 
@@ -426,7 +426,7 @@
 
 "Continue as guest" = "게스트로 계속하기";
 
-"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "이 앱을 사용함으로써 [이용 약관](%1$@)에 동의하고 [개인정보취급방침](%2$@)을 확인하게 됩니다.";
+"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@).";
 
 "Tap **Scan QR code**" = "**QR 코드 스캔**을 터치해주세요";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "카메라 접근 권한 허용";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "QR 코드로 로그인하려면 Proton %@(에)서 카메라에 접근하도록 허용해야 합니다. 기기 설정에서 변경할 수 있습니다.";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
 
 "Position QR code inside the square" = "QR 코드를 사각형 안에 위치시켜 주세요";
 

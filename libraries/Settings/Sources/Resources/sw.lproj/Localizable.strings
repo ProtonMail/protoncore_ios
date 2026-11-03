@@ -1,0 +1,39 @@
+"pmsettings-settings-title" = "Mipangilio";
+
+"pmsettings-settings-app-settings-section" = "Mipangilio ya programu";
+
+"pmsettings-settings-system-settings-section" = "Mipangilio ya mfumo";
+
+"pmsettings-settings-system-settings-language-title" = "Lugha";
+
+"pmsettings-settings-system-settings-language-description" = "Unaweza kuchagua lugha unayopendelea katika mipangilio ya mfumo wako.";
+
+"pmsettings-settings-system-settings-language-button" = "Weka lugha katika mipangilio ya mfumo";
+
+"pmsettings-settings-system-settings-notifications-title" = "Arifa";
+
+"pmsettings-settings-system-settings-notifications-description" = "Kalenda hii inaweza kukufahamisha kuhusu matukio yanayotokea au mialiko. Ikiwa unataka kupata arifa zinazotumwa na programu, lazima ubadilishe mipangilio ya mfumo wako.";
+
+"pmsettings-settings-system-settings-notifications-button" = "Dhibiti ruhusa katika mipangilio ya mfumo";
+
+"pmsettings-settings-about-section" = "Kuhusu";
+
+"pmsettings-settings-about-acknowledgements" = "Shukrani";
+
+"pmsettings-settings-about-privacy" = "Sera ya Faragha";
+
+"pmsettings-settings-about-terms" = "Masharti ya huduma";
+
+"pmsettings-settings-footer" = "App Version: %@";
+
+"Bug report" = "Ripoti ya kasoro";
+
+"Send report" = "Tuma ripoti";
+
+"Title" = "Kichwa";
+
+"What went wrong" = "Nini kiliharibika";
+
+"Please describe the problem in as much detail as you can. If there was an error message, let us know what it said. Minimum 10 characters." = "Tafadhali eleza tatizo kwa maelezo mengi kadiri uwezavyo. Ikiwa kulikuwa na ujumbe wa hitilafu, tujulishe ulisema nini. Angalau herufi 10.";
+
+"Your report was sent successfully" = "Ripoti yako imetumwa.";

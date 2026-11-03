@@ -1,0 +1,493 @@
+"Privacy by default" = "Àṣírí bí ó ti wà";
+
+"Proton address required" = "A nílò àdírẹ́sì Proton.";
+
+"Update required" = "Ó pọndandan láti mú u dé ojú ìwọ̀n.";
+
+"Please enter your Proton Account password." = "Ẹ tẹ̀ ọ̀rọ̀ ìgbaniwọlé àkántì Proton yín wọlé.";
+
+"OK" = "Ó dára";
+
+"Help" = "Ìrànlọ́wọ́";
+
+"Continue" = "Tẹ̀síwájú";
+
+"Password" = "Ọ̀rọ̀ ìgbaniwọlé";
+
+"The Proton servers are unreachable. It might be caused by wrong network configuration, Proton servers not working or Proton servers being blocked" = "A kò lè dé àwọn sáfà Proton. Ó lè jẹ́ nítorí ìṣètò nẹ́tíwọ́ọ̀kì tí kò tọ́, àwọn sáfà Proton tí kò ṣiṣẹ́, tàbí àwọn sáfà Proton tí a dínà.";
+
+"Search country" = "Wá orílẹ̀ èdè";
+
+"Code sent to %@" = "Code sent to %@";
+
+"Request new code?" = "Ṣé ẹ fẹ́ kóòdù tuntun?";
+
+"Resend" = "Tún fi ránṣẹ́";
+
+"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
+
+"Request new code" = "Béèrè kóòdù tuntun";
+
+"Enter your Proton Account details." = "Ẹ tẹ̀ àwọn àlàyé àkántì Proton yín sínú.";
+
+"Email or username" = "Ímeèlì tàbí orúkọ olùmúlò";
+
+"Sign in" = "Wọlé";
+
+"Sign in with password" = "Fi ọ̀rọ̀ ìgbaniwọlé wọlé";
+
+"Sign in with SSO" = "Fi SSO wọlé";
+
+"Sign in with a QR code" = "Fi kóòdù QR wọlé";
+
+"Sign in to your organization" = "Wọlé sí àjọ yín";
+
+"Create an account" = "Ẹ ṣẹ̀dá àkántì";
+
+"How can we help?" = "Báwo ni a lè ràn yín lọ́wọ́?";
+
+"Forgot username" = "Mo gbàgbé orúkọ olùmúlò";
+
+"Forgot password" = "Mo gbàgbé ọ̀rọ̀ ìgbaniwọlé";
+
+"Other sign-in issues" = "Àwọn ìṣòro wíwọlé mìíràn";
+
+"Customer support" = "Ẹ̀ka àtìlẹ́yìn oníbàárà";
+
+"Still need help? Contact us directly." = "Ṣé ẹ ṣì nílò ìrànlọ́wọ́? Kàn sí wa tààrà.";
+
+"Please enter your Proton Account email or username." = "Ẹ tẹ̀ ímeèlì tàbí orúkọ olùmúlò àkántì Proton yín sínú.";
+
+"Complete Setup" = "Parí ìṣètò";
+
+"Your account is missing keys, please sign in on web to automatically generate required keys. Once you have signed in on web, please return to the app and sign in." = "Àkántì yín kò ní àwọn kọ́kọ́rọ́, jọ̀wọ́ ẹ wọlé lórí wẹ́ẹ̀bù kí a lè ṣẹ̀dá àwọn kọ́kọ́rọ́ tí ó pọndandan fúnra wọn. Tí ẹ bá ti wọlé lórí wẹ́ẹ̀bù, jọ̀wọ́ ẹ padà sí áàpù kí ẹ sì wọlé.";
+
+"Account setup required" = "A nílò ìṣètò àkántì.";
+
+"Incorrect mailbox password" = "Ọ̀rọ̀ ìgbaniwọlé àpótí ìfìwéránṣẹ́ kò tọ́";
+
+"Your session has expired. Please log in again." = "Sáà yín ti wá sí òpin. Jọ̀wọ́, ẹ wọlé padà.";
+
+"Proton address required" = "A nílò àdírẹ́sì Proton.";
+
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
+
+"Username" = "Orúkọ olùmúlò";
+
+"Please enter a username." = "Ẹ tẹ̀ orúkọ olùmúlò wọlé.";
+
+"Unlock your mailbox" = "Ṣí àpótí ìfìwéránṣẹ́ yín";
+
+"Mailbox password" = "Ọ̀rọ̀ ìgbaniwọlé àpótí ìfìwéránṣẹ́";
+
+"Unlock" = "Ṣí";
+
+"Forgot password" = "Mo gbàgbé ọ̀rọ̀ ìgbaniwọlé";
+
+"Two-factor authentication" = "Ìjẹ́rìísí oníbejì";
+
+"Authenticate" = "Jẹ́rìísí";
+
+"Two-factor code" = "Kóòdù oníbejì";
+
+"Recovery code" = "Kóòdù ìmúbọ̀sípò";
+
+"Use recovery code" = "Lo kóòdù ìmúbọ̀sípò";
+
+"Use two-factor code" = "Lo kóòdù oníbejì";
+
+"Enter the 6-digit code." = "Ẹ tẹ̀ kóòdù nọ́mbà 6 wọlé.";
+
+"Enter an 8-character recovery code." = "Ẹ tẹ̀ kóòdù ìmúbọ̀sípò oní àmì 8 wọlé.";
+
+"Learn more" = "Mọ̀ síi";
+
+"Change your password" = "Yí ọ̀rọ̀ ìgbaniwọlé yín padà";
+
+"Change password" = "Yí ọ̀rọ̀ ìgbaniwọlé padà";
+
+"To use the Proton app as a member of an organization, you first need to change your password by signing into Proton through a browser." = "Láti lò áàpù Proton gẹ́gẹ́ bí ọmọ ẹgbẹ́ àjọ kan, ẹ gbọ́dọ̀ kọ́kọ́ yí ọ̀rọ̀ ìgbaniwọlé yín padà nípa wíwọlé sí Proton nípasẹ̀ bráósà.";
+
+"Error occured" = "Àṣìṣe wáyé.";
+
+"Create your Proton Account" = "Ẹ ṣẹ̀dá àkántì Proton yín";
+
+"One account for all Proton services." = "Àkántì kan fún gbogbo àwọn iṣẹ́ Proton.";
+
+"Next" = "Tókàn";
+
+"Use your current email instead" = "Ẹ lo ímeèlì yín tí ẹ ń lò báyìí dípò rẹ̀";
+
+"Create a secure Proton Mail address instead" = "Ẹ ṣẹ̀dá àdírẹ́sì Proton Mail tí ó ní ààbò dípò rẹ̀";
+
+"Email" = "Ímeèlì";
+
+"Create your password" = "Ẹ ṣẹ̀dá ọ̀rọ̀ ìgbaniwọlé yín";
+
+"Password must contain at least 8 characters" = "Ọ̀rọ̀ ìgbaniwọlé gbọ́dọ̀ ní ó kéré tán àmì 8";
+
+"Repeat password" = "Tún ọ̀rọ̀ ìgbaniwọlé kọ";
+
+"Domain" = "Ojú òpó";
+
+"Set recovery method" = "Ẹ ṣètò ọ̀nà ìmúbọ̀sípò";
+
+"Set recovery method (optional)" = "Ẹ ṣètò ọ̀nà ìmúbọ̀sípò, kì í ṣe dandan";
+
+"We will send recovery instructions to this email or phone number if you get locked out of your account." = "A ó fi àwọn ìtọ́nisọ́nà ìmúbọ̀sípò ránṣẹ́ sí ímeèlì yìí tàbí nọ́mbà fọ́nù yìí bí ẹ kò bá lè wọlé sí àkántì yín.";
+
+"Email" = "Ímeèlì";
+
+"Phone" = "Fọ́nù";
+
+"Recovery email" = "Ímeèlì ìmúbọ̀sípò";
+
+"Recovery phone number" = "Nọ́mbà fọ́nù ìmúbọ̀sípò";
+
+"By clicking Next, you agree with Proton's Terms and Conditions" = "Nípa títẹ Tókàn, ẹ gbà àwọn àdéhùn àti ọ̀rọ̀ àjọsọ Proton";
+
+"By clicking Next, you agree with Proton's Terms and Conditions and Privacy Policy" = "Nípa títẹ Tókàn, ẹ gbà àwọn àdéhùn àti ọ̀rọ̀ àjọsọ Proton àti Ìlànà Àṣírí";
+
+"Terms and Conditions" = "Àwọn àdéhùn àti ọ̀rọ̀ àjọsọ";
+
+"Privacy Policy" = "Ìlànà Àṣírí";
+
+"Skip" = "Fò ó";
+
+"Skip recovery method?" = "Ṣé ẹ fẹ́ fò ọ̀nà ìmúbọ̀sípò?";
+
+"A recovery method will help you access your account in case you forget your password or get locked out of your account." = "Ọ̀nà ìmúbọ̀sípò yóò ràn yín lọ́wọ́ láti ní ìráàyèsí sí àkántì yín bí ẹ bá gbàgbé ọ̀rọ̀ ìgbaniwọlé yín tàbí tí ẹ kò bá lè wọlé sí àkántì yín.";
+
+"Set recovery method" = "Ẹ ṣètò ọ̀nà ìmúbọ̀sípò";
+
+"Your account is being created" = "A ń ṣẹ̀dá àkántì yín";
+
+"This should take no more than a minute." = "Èyí kò ní gba ju ìṣẹ́jú kan lọ.";
+
+"Creating your account" = "Ṣẹ̀dá àkántì yín";
+
+"Generating your address" = "Ṣẹ̀dá àdírẹ́sì yín";
+
+"Securing your account" = "Dáàbò bo àkántì yín";
+
+"Verifying your payment" = "Jẹ́rìísí ìsanwó yín";
+
+"Account verification" = "Ìjẹ́rìísí àkántì";
+
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:";
+
+"Verification code" = "Kóòdù ìjẹ́rìísí";
+
+"Enter the 6-digit code." = "Ẹ tẹ̀ kóòdù nọ́mbà 6 wọlé.";
+
+"Did not receive a code?" = "Ṣé ẹ kò gba kóòdù?";
+
+"Terms and Conditions" = "Àwọn àdéhùn àti ọ̀rọ̀ àjọsọ";
+
+"Privacy Policy" = "Ìlànà Àṣírí";
+
+"Invalid token request" = "Ìbéèrè àmì ìwọlé tí kò tọ́";
+
+"Invalid token error" = "Àṣìṣe àmì ìwọlé tí kò tọ́";
+
+"Create user failed" = "A kò lè ṣẹ̀dá olùmúlò.";
+
+"Invalid hashed password" = "Ọ̀rọ̀ ìgbaniwọlé tí a fi háàṣì sí tí kò tọ́";
+
+"Password can not be empty.\nPlease try again." = "Ọ̀rọ̀ ìgbaniwọlé kò lè ṣófo.\nẸ tún gbìyànjú.";
+
+"Passwords do not match.\nPlease try again." = "Àwọn ọ̀rọ̀ ìgbaniwọlé kò bára wọn mu.\nẸ tún gbìyànjú.";
+
+"Email address already used." = "A ti lo àdírẹ́sì ímeèlì yìí tẹ́lẹ̀.";
+
+"Please ask your admin to configure your sub-user." = "Jọ̀wọ́ ẹ béèrè lọ́wọ́ alákòóso yín kí ó ṣètò olùmúlò abẹ́ yín.";
+
+"Would you like to receive a new verification code or use an alternate email address?" = "Ṣé ẹ fẹ́ gba kóòdù ìjẹ́rìísí tuntun tàbí lo àdírẹ́sì ímeèlì mìíràn?";
+
+"Change email address" = "Yí àdírẹ́sì ímeèlì padà";
+
+"Congratulations" = "Ẹ kú oríire";
+
+"Your Proton Free account was successfully created." = "A ti ṣẹ̀dá àkántì Proton Free yín.";
+
+"Proton Free" = "Proton Free";
+
+"Your payment was confirmed and your %@ account successfully created." = "Your payment was confirmed and your %@ account successfully created.";
+
+"Your Proton account was successfully created." = "A ti ṣẹ̀dá àkántì Proton yín.";
+
+"Enjoy the world of privacy." = "Ẹ gbádùn ayé àṣírí.";
+
+"Cancel" = "Fagi lé e";
+
+"Sign in" = "Wọlé";
+
+"Troubleshoot" = "Yíyanjú ìṣòro";
+
+"Please choose how you want to confirm your identity." = "Ẹ yan bí ẹ ṣe fẹ́ jẹ́rìísí ìdánimọ̀ yín.";
+
+"One-time code" = "Kóòdù ìgbà kan";
+
+"Security key" = "Kọ́kọ́rọ́ ààbò";
+
+"Two-Factor Authentication" = "Ìjẹ́rìísí oníbejì";
+
+"Present a security key linked to your Proton Account." = "Ẹ fi kọ́kọ́rọ́ ààbò tí a so mọ́ àkántì Proton yín hàn.";
+
+"Learn more" = "Mọ̀ síi";
+
+"Invalid state. Please quit the app and try again in a few minutes." = "Ìpò àìtọ́. Jọ̀wọ́ kúrò ní áàpù náà kí ẹ sì tún gbìyànjú ní ìṣẹ́jú mélòó kan.";
+
+"There was a problem reading your security key." = "Ìṣòro kan wáyé nígbà kíkà kọ́kọ́rọ́ ààbò yín.";
+
+"We received an authorization from a type we don't support yet." = "A gba àṣẹ láti irú kan tí a kò tíì ṣe àtìlẹ́yìn fún.";
+
+"Fetching your security keys details" = "Ń mú àwọn àlàyé kọ́kọ́rọ́ ààbò yín jáde";
+
+"You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "Ẹ kò tíì ní kọ́kọ́rọ́ ààbò kankan tí a ti forúkọ sílẹ̀ nínú àkántì yín. Jọ̀wọ́ lọ sí apá àwọn ààtò lórí wẹ́bsáìtì wa láti ṣàfikún àwọn kọ́kọ́rọ́ ààbò.";
+
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
+
+"These are the security keys registered to your account" = "Àwọn wọ̀nyí ni kọ́kọ́rọ́ ààbò tí a forúkọ sílẹ̀ mọ́ àkántì yín.";
+
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
+
+"Security Keys" = "Àwọn kọ́kọ́rọ́ ààbò";
+
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
+
+"Unexpected FIDO2 signature." = "Ìbọwọ́lù FIDO2 tí a kò retí.";
+
+"We could not initiate the Secure Password update connection. Please try again." = "A kò lè bẹ̀rẹ̀ àsopọ̀ ìṣàtúnṣe Ọ̀rọ̀ Ìgbaniwọlé Ààbò. Jọ̀wọ́ tún gbìyànjú.";
+
+"Join %@" = "Join %@";
+
+"%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
+
+"Continue" = "Tẹ̀síwájú";
+
+"Set a backup password to continue. This password will allow you to sign in and recover your data if you get locked out of your Proton Account, so make sure to keep it somewhere safe." = "Ẹ ṣètò ọ̀rọ̀ ìgbaniwọlé ti àtìlẹ́yìn láti tẹ̀síwájú. Ọ̀rọ̀ ìgbaniwọlé yìí yóò jẹ́ kí ẹ lè wọlé kí ẹ sì mú dátà yín bọ̀ sípò tí wọ́n bá lé yín kúrò ní àkántì Proton yín, nítorí náà ẹ rí i dájú pé ẹ tọ́jú rẹ̀ sí ibi tí ó ní ààbò.";
+
+"Backup password" = "Ọ̀rọ̀ ìgbaniwọlé ti àtìlẹ́yìn";
+
+"Repeat backup password" = "Tún ọ̀rọ̀ ìgbaniwọlé ti àtìlẹ́yìn tẹ̀ wọlé";
+
+"Password cannot be empty" = "Ọ̀rọ̀ ìgbaniwọlé kò lè jẹ́ òfìfo";
+
+"Password must contain at least 8 characters" = "Ọ̀rọ̀ ìgbaniwọlé gbọ́dọ̀ ní ó kéré tán àmì 8";
+
+"Password doesn't match" = "Ọ̀rọ̀ ìgbaniwọlé kò bá ara wọn mu";
+
+"Sign-in requested on another device. Was it you?" = "A ti béèrè ìwọlé lórí irin iṣẹ́ mìíràn. Ṣé ẹ̀yin ni?";
+
+"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
+
+"Confirmation code" = "Kóòdù ìjẹ́rìísí";
+
+"If you didn't make this request, cancel it now." = "Tí ẹ̀yin kò bá ṣe ìbéèrè yìí, ẹ fagi lé e báyìí.";
+
+"Yes, it was me" = "Bẹ́ẹ̀ ni, èmi ni";
+
+"No, it wasn't me" = "Rárá, èmi kọ́ ni";
+
+"Share the confirmation code with your administrator" = "Ẹ ṣe alábàápín kóòdù ìjẹ́rìísí náà pẹ̀lú alákòóso yín";
+
+"Approve the sign-in from another device" = "Ẹ fọwọ́ sí ìwọlé láti irin iṣẹ́ mìíràn";
+
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
+
+"To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "Láti rí i dájú pé ẹ̀yin ni ó ń gbìyànjú láti wọlé sí àkántì yín, ẹ wo kóòdù ìjẹ́rìísí náà kí ẹ sì fọwọ́ sí ìbéèrè náà láti irin iṣẹ́ mìíràn.";
+
+"Use backup password instead" = "Ẹ lo ọ̀rọ̀ ìgbaniwọlé ti àtìlẹ́yìn dípò èyí";
+
+"Ask administrator for help" = "Ẹ béèrè fún ìrànlọ́wọ́ lọ́wọ́ alákòóso";
+
+"Devices available:" = "Àwọn irin iṣẹ́ tí ó wà:";
+
+"Operation couldn't be completed. Please try again." = "A kò lè parí ìgbésẹ̀ náà. Jọ̀wọ́ tún gbìyànjú.";
+
+"Enter your backup password" = "Ẹ tẹ ọ̀rọ̀ ìgbaniwọlé ti àtìlẹ́yìn yín wọlé";
+
+"To make sure it’s really you trying to sign-in, please enter your backup password." = "Láti rí i dájú pé ẹ̀yin ni ó ń gbìyànjú láti wọlé, jọ̀wọ́ tẹ ọ̀rọ̀ ìgbaniwọlé ti àtìlẹ́yìn yín wọlé.";
+
+"Access granted" = "A ti fún ní ìráàyèsí.";
+
+"Access denied" = "A ti fi ìráàyèsí dù yín.";
+
+"For your security, you have been signed out of all your other active devices. Before accessing your account, you’ll need to enter a new backup password." = "Fún ààbò yín, a ti jáde yín kúrò ní gbogbo àwọn irin iṣẹ́ yín mìíràn tí wọ́n ń ṣiṣẹ́. Kí ẹ tó gba ìráàyèsí sí àkántì yín, ẹ ní láti tẹ ọ̀rọ̀ ìgbaniwọlé ti àtìlẹ́yìn tuntun wọlé.";
+
+"Contact your administrator if the problem persists." = "Ẹ kàn sí alákòóso yín tí ìṣòro náà bá ń tẹ̀síwájú.";
+
+"Back to sign-in" = "Padà sí ìwọlé";
+
+"Ask your administrator for access?" = "Ẹ béèrè fún ìráàyèsí lọ́wọ́ alákòóso yín?";
+
+"This will sign you out of your other devices and you will have to create a new backup password." = "Èyí yóò jáde yín kúrò ní àwọn irin iṣẹ́ yín mìíràn, ẹ̀yin yóò sì ní láti ṣẹ̀dá ọ̀rọ̀ ìgbaniwọlé ti àtìlẹ́yìn tuntun.";
+
+"Grant access to user?" = "Ẹ fún olùmúlò ní ìráàyèsí?";
+
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
+
+"Grant access" = "Fún ní ìráàyèsí";
+
+"Deny access" = "Fi ìráàyèsí dù ú";
+
+"Signing you in" = "A ń mú yín wọlé";
+
+"to your organization" = "sí àjọ yín";
+
+"Sign in with single sign-on" = "Fi SSO wọlé";
+
+"Your organization uses SSO. Continue to sign in with your third-party SSO provider." = "Àjọ yín ń lo SSO. Ẹ tẹ̀síwájú láti fi olùpèsè SSO alàgàta yín wọlé.";
+
+"Unknown" = "Àìmọ̀";
+
+"Set backup password" = "Ṣètò ọ̀rọ̀ ìgbaniwọlé ti àtìlẹ́yìn";
+
+"Email is invalid" = "Ímeèlì kò tọ́.";
+
+"Please enter your Proton Account email." = "Ẹ tẹ̀ ímeèlì àkántì Proton yín wọlé.";
+
+"Password not valid" = "Ọ̀rọ̀ ìgbaniwọlé kò tọ́.";
+
+"Passphrase not found" = "A kò rí àwọn ọ̀rọ̀ ìgbaniwọlé náà.";
+
+"Open the Proton app on your phone" = "Ẹ ṣí áàpù Proton lórí fọ́nù yín";
+
+"Tap into Settings, then tap Sign in to another device" = "Ẹ fi ọwọ́ tọ́ Àwọn ààtò, kí ẹ sì fi ọwọ́ tọ́ Wọlé sí irin iṣẹ́ mìíràn";
+
+"Tap Scan QR code" = "Ẹ fi ọwọ́ tọ́ Ṣe àyẹ̀wò kóòdù QR";
+
+"Scan this code with your phone camera to sign in instantly." = "Ẹ fi kámẹ́rà fọ́nù yín ṣe àyẹ̀wò kóòdù yìí láti wọlé lẹ́sẹ̀kẹsẹ̀.";
+
+"Sign in to another device" = "Wọlé sí irin iṣẹ́ mìíràn";
+
+"Sign in with your QR code" = "Fi kóòdù QR yín wọlé";
+
+"Use this device to scan the QR code displayed on the device you want to sign in to. Both devices will stay active." = "Ẹ lo irin iṣẹ́ yìí láti ṣe àyẹ̀wò kóòdù QR tí ó hàn lórí irin iṣẹ́ tí ẹ fẹ́ wọlé sí. Àwọn irin iṣẹ́ méjèèjì yóò wà ní ṣíṣiṣẹ́.";
+
+"To access the QR code, tap the **Sign in with QR code** button on the sign-in screen." = "Láti ní ìráàyèsí sí kóòdù QR, ẹ fi ọwọ́ tọ́ bọ́tìnnì **Fi kóòdù QR wọlé** lórí ojú-ìwò wíwọlé.";
+
+"Watch out for messages that contain a QR code. Never scan a QR code from a website or a person you don't trust." = "Ẹ ṣọ́ra fún àwọn iṣẹ́-rírán tí ó ní kóòdù QR. Ẹ má ṣe ṣe àyẹ̀wò kóòdù QR láti wẹ́bsáìtì tàbí ẹni tí ẹ kò fi ọkàn tán.";
+
+"Proton will never ask you to scan a QR code that does not come from the domain **proton.me**." = "Proton kò ní béèrè rárá pé kí ẹ ṣe àyẹ̀wò kóòdù QR tí kò ti ojú òpó **proton.me** wá.";
+
+"Scan QR code" = "Ṣe àyẹ̀wò kóòdù QR";
+
+"Authenticate to access the QR code scanner" = "Ẹ jẹ́rìí láti ní ìráàyèsí sí ẹ̀rọ àyẹ̀wò kóòdù QR";
+
+"Place QR code within the square" = "Ẹ fi kóòdù QR sínú àyà onígun mẹ́rin náà";
+
+"Verifying..." = "Ń jẹ́rìí...";
+
+"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
+
+"You're signed in" = "Ẹ ti wọlé";
+
+"Got it" = "Ó yé mi";
+
+"Code not recognized. Try again." = "A kò dá kóòdù náà mọ̀. Ẹ tún gbìyànjú.";
+
+"Tip: Never scan a QR code from a website or a person you don’t trust. Proton will never ask you to scan a QR code that doesn’t come from the domain account.proton.me." = "Ìmọ̀ràn: Ẹ má ṣe ṣe àyẹ̀wò kóòdù QR láti wẹ́bsáìtì tàbí ẹni tí ẹ kò fi ọkàn tán. Proton kò ní béèrè rárá pé kí ẹ ṣe àyẹ̀wò kóòdù QR tí kò ti ojú òpó account.proton.me wá.";
+
+"Camera Access Denied." = "A fi ìráàyèsí kámẹ́rà dù ú.";
+
+"The permission to use the Camera is off. Please enable it from the Settings." = "Ààyè láti lo kámẹ́rà ti pa. Jọ̀wọ́ ẹ fi ààyè gbà á láti Àwọn ààtò.";
+
+"Go to Settings" = "Lọ sí àwọn ààtò";
+
+"to Proton %@" = "to Proton %@";
+
+"Something went wrong" = "Àṣìṣe kan wáyé";
+
+"We couldn't sign you in. Please scan a new QR code to try again." = "A kò lè mú yín wọlé. Jọ̀wọ́ ẹ ṣe àyẹ̀wò kóòdù QR tuntun láti tún gbìyànjú.";
+
+"We couldn't sign you in. Please sign in with your password." = "A kò lè mú yín wọlé. Jọ̀wọ́ ẹ fi ọ̀rọ̀ ìgbaniwọlé yín wọlé.";
+
+"New QR code" = "Kóòdù QR tuntun";
+
+"Allow access to camera" = "Gbà á láyè fún kámẹ́rà";
+
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
+
+"You're always in control: You can change this anytime in your device settings." = "Ẹ wà ní ìṣàkóso nígbà gbogbo: Ẹ lè yí èyí padà nígbàkúgbà nínú àwọn ààtò irin iṣẹ́ yín.";
+
+"Settings" = "Àwọn ààtò";
+
+"We couldn't load the QR code" = "A kò lè gbé kóòdù QR wọlé";
+
+"Retry" = "Tún gbìyànjú";
+
+"Welcome to Proton VPN" = "Ẹ kú àbọ̀ sí Proton VPN";
+
+"Browse privately, access blocked content, and enjoy digital freedom." = "Ẹ kiri ayélujára ní àṣírí, ẹ ní ìráàyèsí sí àwọn ọ̀rọ̀ tí wọ́n dé, kí ẹ sì gbadùn òmìnira díjítál.";
+
+"Certified no-logs VPN" = "VPN tí a fọwọ́ sí tí kò ní àkọsílẹ̀";
+
+"Continue as guest" = "Tẹ̀síwájú gẹ́gẹ́ bí àlejò";
+
+"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@).";
+
+"Tap **Scan QR code**" = "Ẹ fi ọwọ́ tọ́ **Ṣe àyẹ̀wò kóòdù QR**";
+
+"Tap into **Settings**, then tap **Sign in to another device**" = "Ẹ fi ọwọ́ tọ́ **Àwọn ààtò**, lẹ́yìn náà ẹ fi ọwọ́ tọ́ **Wọlé lórí irin iṣẹ́ mìíràn**";
+
+"Password must contain:" = "Ọ̀rọ̀ ìgbaniwọlé gbọ́dọ̀ ní:";
+
+"Access shared" = "Ní ìráàyèsí sí àwọn ohun tí a pín";
+
+"Back to settings" = "Padà sí àwọn ààtò";
+
+"How to sign in using another device" = "Bí a ṣe lè wọlé pẹ̀lú irin iṣẹ́ mìíràn";
+
+"Get another device that’s signed in to your Proton Account" = "Ẹ gba irin iṣẹ́ mìíràn tí ó ti wọlé sínú àkántì Proton yín";
+
+"Using that device, open any Proton app and select **Settings**" = "Ní lílo irin iṣẹ́ yẹn, ẹ ṣí áàpù Proton èyíkéyìí kí ẹ sì yàn **Àwọn ààtò**";
+
+"Select **Sign in on another device → Scan QR code**" = "Ẹ yàn **Wọlé lórí irin iṣẹ́ mìíràn → Ṣe àyẹ̀wò kóòdù QR**";
+
+"Scan the code to sign in" = "Ẹ ṣe àyẹ̀wò kóòdù náà kí ẹ lè wọlé";
+
+"We couldn't sign you in" = "A kò lè mú yín wọlé.";
+
+"Try generating a new QR code." = "Ẹ gbìyànjú ṣẹ̀dá kóòdù QR tuntun.";
+
+"Generate QR code" = "Ṣẹ̀dá kóòdù QR";
+
+"Please try another sign in method." = "Jọ̀wọ́ ẹ gbìyànjú ọ̀nà wíwọlé mìíràn.";
+
+"Sign in on another device" = "Wọlé lórí irin iṣẹ́ mìíràn";
+
+"How to sign in with QR code" = "Bí a ṣe lè wọlé pẹ̀lú kóòdù QR";
+
+"Allow camera access" = "Gbà ìráàyèsí kámẹ́rà";
+
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
+
+"Position QR code inside the square" = "Gbé kóòdù QR sínú onígun mẹ́rin náà";
+
+"Sign in with QR code" = "Wọlé pẹ̀lú kóòdù QR";
+
+"Open any Proton app on the device you want to sign in to" = "Ṣí áàpù Proton èyíkéyìí lórí irin iṣẹ́ tí ẹ fẹ́ wọlé sí";
+
+"On the sign-in screen, select **Forgot password** or **Trouble signing in?** (on mobile apps, select **Help**)" = "Ní ojú-ewé wíwọlé, yàn **Gbàgbé ọ̀rọ̀ ìgbaniwọlé** tàbí **Ìṣòro wíwọlé?** (nínú àwọn áàpù alágbèéká, yàn **Ìrànwọ́**)";
+
+"Select **Sign in with QR code**. A QR code will appear." = "Ẹ yàn **Wọlé pẹ̀lú kóòdù QR**. Kóòdù QR kan yóò hàn.";
+
+"On this device, press **Scan QR code** and scan the code." = "Lórí irin iṣẹ́ yìí, tẹ **Ṣe àyẹ̀wò kóòdù QR** kí ẹ sì ṣe àyẹ̀wò kóòdù náà.";
+
+"Security tips" = "Àwọn àbá ààbò";
+
+"Be cautious of messages with QR codes. Only scan a code if you trust the source." = "Ẹ ṣọ́ra fún àwọn iṣẹ́-rírán tí ó ní kóòdù QR. Ẹ ṣe àyẹ̀wò kóòdù nìkan tí ẹ bá gbẹ́kẹ̀lé orísun náà.";
+
+"Proton will never contact you unexpectedly asking you to sign in with a QR code." = "Proton kò ní kàn sí yín láìròtẹ́lẹ̀ láti béèrè kí ẹ fi kóòdù QR wọlé.";
+
+"Proton will never ask you to scan a QR code that’s not from **https://proton.me** or an official Proton app." = "Proton kò ní béèrè kí ẹ ṣe àyẹ̀wò kóòdù QR tí kò ti **https://proton.me** tàbí áàpù Proton ojúlówó.";
+
+"Learn more" = "Mọ̀ síi";
+
+"**Security tips**" = "**Àwọn àbá ààbò**";
+
+"SSO configuration error" = "Àṣìṣe ìṣètò SSO";
+
+"Failed to obtain SSO response token" = "A kò lè gba àmì ìwọlé ìdáhùn SSO.";

@@ -254,7 +254,7 @@
 
 "Security Keys" = "Claves de seguridad";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "Para administrar, agregar o eliminar claves de seguridad, use la aplicación web de Proton %@.";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "Para administrar, añadir o eliminar claves de seguridad, use la aplicación web de Proton %@.";
 
 "Unexpected FIDO2 signature." = "Firma FIDO2 inesperada.";
 
@@ -262,7 +262,7 @@
 
 "Join %@" = "Unirse a %@";
 
-"%@ added you to their Proton organization." = "%@ le agregó a su organización de Proton.";
+"%@ added you to their Proton organization." = "%@ le añadió a su organización de Proton.";
 
 "Continue" = "Continuar";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "Se solicitó un inicio de sesión en otro dispositivo. ¿Ha sido usted?";
 
-"Enter the confirmation code we sent on your other device for %@." = "Ingrese el código de confirmación que le enviamos al otro dispositivo para %@.";
+"Enter the confirmation code we sent on your other device for %@." = "Ingrese el código de confirmación que le enviamos a su otro dispositivo para %@.";
 
 "Confirmation code" = "Código de confirmación";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "Permitir el acceso a la cámara";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "Para iniciar sesión con código QR, deberá permitir que Proton %@ acceda a su cámara. Puede hacerlo en los ajustes de su dispositivo.";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "Para iniciar sesión con un código QR, necesita permitir que Proton %@ acceda a su cámara. Puede hacerlo desde los ajustes del dispositivo.";
 
 "Position QR code inside the square" = "Coloque el código QR dentro del cuadro";
 

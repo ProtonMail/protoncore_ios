@@ -18,13 +18,13 @@
 
 "Search country" = "Пошук краіны";
 
-"Code sent to %@" = "Код адпраўлены на %@";
+"Code sent to %@" = "Code sent to %@";
 
 "Request new code?" = "Запытаць новы код?";
 
 "Resend" = "Выслаць паўторна";
 
-"Get a replacement code sent to %@." = "Атрымаць код замены, які быў адпраўлены на %@.";
+"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
 
 "Request new code" = "Запытаць новы код";
 
@@ -70,7 +70,7 @@
 
 "Proton address required" = "Патрабуецца адрас Proton";
 
-"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "Вам неабходны адрас электроннай пошты Proton, каб выкарыстоўваць Proton Mail і Proton Calendar.\nУ вас застанецца магчымасць і далей выкарыстоўваць адрас электроннай пошты %@ для ўваходу і аднаўлення вашага ўліковага запісу.";
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
 
 "Username" = "Імя карыстальніка";
 
@@ -174,7 +174,7 @@
 
 "Account verification" = "Праверка ўліковага запісу";
 
-"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "Для вашай бяспекі, нам неабходна пераканацца, што ўведзены адрас належыць менавіта вам. Мы адправілі праверачны код на %@. Увядзіце яго ніжэй:";
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:";
 
 "Verification code" = "Праверачны код";
 
@@ -212,7 +212,7 @@
 
 "Proton Free" = "Proton Free";
 
-"Your payment was confirmed and your %@ account successfully created." = "Ваш плацеж пацверджаны і ўліковы запіс %@ паспяхова створаны.";
+"Your payment was confirmed and your %@ account successfully created." = "Your payment was confirmed and your %@ account successfully created.";
 
 "Your Proton account was successfully created." = "Ваш уліковы запіс Proton паспяхова створаны.";
 
@@ -246,23 +246,23 @@
 
 "You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "У вашым уліковым запісе пакуль адсутнічаюць зарэгістраваныя ключы бяспекі. Наведайце раздзел налады нашага вэб-сайта, каб дадаць ключы бяспекі.";
 
-"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "Адбылася памылка пры атрыманні ключоў бяспекі. Вы таксама можаце праверыць іх на вэб-сайце Proton %@.";
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
 
 "These are the security keys registered to your account" = "Гэтыя ключы бяспекі зарэгістраваны ў вашым уліковым запісе";
 
-"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "У вашым уліковым запісе пакуль адсутнічаюць зарэгістраваныя ключы бяспекі. Скарыстайцеся вэб-праграмай Proton %@, каб дадаць ключы бяспекі.";
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
 
 "Security Keys" = "Ключы бяспекі";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "Карыстайцеся вэб-праграмай Proton %@ для кіравання, дадавання або выдалення ключоў бяспекі.";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
 
 "Unexpected FIDO2 signature." = "Нечаканы подпіс FIDO2.";
 
 "We could not initiate the Secure Password update connection. Please try again." = "Не атрымалася ініцыялізаваць абноўленае злучэнне бяспечнага пароля. Паспрабуйце яшчэ раз.";
 
-"Join %@" = "Далучыцца да групы %@";
+"Join %@" = "Join %@";
 
-"%@ added you to their Proton organization." = "%@ дадаў вас у сваю арганізацыю Proton.";
+"%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
 
 "Continue" = "Працягнуць";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "Запытаны ўваход на іншай прыладзе. Гэта былі вы?";
 
-"Enter the confirmation code we sent on your other device for %@." = "Увядзіце код пацвярджэння які быў адпраўлены на вашу іншую прыладу для %@.";
+"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
 
 "Confirmation code" = "Код пацвярджэння";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "Ухваліце ​​ўваход з іншай прылады";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Абагуліце код пацвярджэння з вашым адміністратарам %@ для таго, каб ухваліць запыт для %@. Гэта неабходна для пацвярджэння вашай асобы пры ўваходзе.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "Праверце код пацвярджэння і ўхваліце запыт ад іншай прылады. Гэта дазволіць пераканацца ў тым, што менавіта вы хочаце атрымаць доступ да ўліковага запісу.";
 
@@ -326,7 +326,7 @@
 
 "Grant access to user?" = "Даць доступ карыстальніку?";
 
-"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ просіць вашай дапамогі, каб увайсці ў свой уліковы запіс Proton з адзіным уваходам.\n\nУвядзіце код пацвярджэння, які мы адправілі гэтаму карыстальніку.";
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
 
 "Grant access" = "Даць доступ";
 
@@ -380,7 +380,7 @@
 
 "Verifying..." = "Адбываецца праверка...";
 
-"You’re signed in to %@ on the other device." = "Вы ўвайшлі ў %@ на іншай прыладзе.";
+"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
 
 "You're signed in" = "Вы ўвайшлі ў сістэму";
 
@@ -396,7 +396,7 @@
 
 "Go to Settings" = "Перайдзіце ў Налады";
 
-"to Proton %@" = "у Proton %@";
+"to Proton %@" = "to Proton %@";
 
 "Something went wrong" = "Нешта пайшло не так";
 
@@ -408,7 +408,7 @@
 
 "Allow access to camera" = "Дазволіць доступ да камеры";
 
-"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "Дайце Proton %@ доступ да сваёй камеры, каб адсканіраваць QR-код і ўвайсці на іншай прыладзе.";
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
 
 "You're always in control: You can change this anytime in your device settings." = "У вас заўсёды ўсё пад кантролем: змяніць гэта можна ў любы час у наладах прылады.";
 
@@ -426,7 +426,7 @@
 
 "Continue as guest" = "Працягнуць як госць";
 
-"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "Выкарыстоўваючы гэту праграму, вы прымаеце нашы [Умовы выкарыстання](%1$@) і пацвярджаеце нашу [Палітыку прыватнасці](%2$@).";
+"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@).";
 
 "Tap **Scan QR code**" = "Націсніце **Сканіраваць QR-код**";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "Дазволіць доступ да камеры";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "Неабходна дазволіць Proton %@ доступ да камеры на вашай прыладзе, каб увайсці з дапамогай QR-кода. Гэта можна зрабіць ў наладах прылады.";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
 
 "Position QR code inside the square" = "Памясціце QR-код у квадрат";
 

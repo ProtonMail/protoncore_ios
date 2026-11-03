@@ -22,7 +22,7 @@
 
 "Wrong payment token status. Please relaunch the app. If error persists, contact support." = "錯誤的付款權杖狀態。請重新啟動應用程式。如果錯誤持續，請聯絡客戶支援。";
 
-"Do you want to activate the purchase for %@ address?" = "是否要啟用訂購授權 %@ 的郵件位址？";
+"Do you want to activate the purchase for %@ address?" = "Do you want to activate the purchase for %@ address?";
 
 "Yes, activate it for " = "是的, 啟用它 ";
 

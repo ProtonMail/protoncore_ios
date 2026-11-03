@@ -246,7 +246,7 @@
 
 "You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "Vo svojom konte ešte nemáte zaregistrované žiadne bezpečnostné kľúče. Ak chcete pridať bezpečnostné kľúče, navštívte prosím sekciu nastavení na našej webovej lokalite.";
 
-"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "Pri načítaní vašich bezpečnostných kľúčov došlo k chybe. Môžete si ich skontrolovať aj na webovej lokalite Proton %@.";
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "Pri načítaní vašich bezpečnostných kľúčov došlo k chybe. Môžete si ich skontrolovať aj na webovej stránke Proton %@.";
 
 "These are the security keys registered to your account" = "Toto sú bezpečnostné kľúče zaregistrované k vášmu účtu";
 
@@ -254,7 +254,7 @@
 
 "Security Keys" = "Bezpečnostné kľúče";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "Ak chcete spravovať, pridávať alebo odstraňovať bezpečnostné kľúče, použite prosím webovú aplikáciu Proton %@.";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "Ak chcete spravovať, pridávať alebo odstraňovať bezpečnostné kľúče, použite webovú aplikáciu Proton %@, prosím.";
 
 "Unexpected FIDO2 signature." = "Neočakávaný podpis FIDO2.";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "Požiadavka na prihlásenie na inom zariadení. Boli ste to vy?";
 
-"Enter the confirmation code we sent on your other device for %@." = "Vložte potvrdzovací kód, ktorý sme vám poslali na vaše ďalšie zariadenie pre %@.";
+"Enter the confirmation code we sent on your other device for %@." = "Zadajte potvrdzovací kód, ktorý sme vám poslali na vaše ďalšie zariadenie pre %@.";
 
 "Confirmation code" = "Potvrdzovací kód";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "Schválenie prihlásenia z iného zariadenia";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Ak sa chcete uistiť, že sa o prihlásenie pokúšate naozaj vy, zdieľajte potvrdzovací kód so správcom %@, aby mohol schváliť žiadosť pre %@.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Aby sme si boli istí, že ste to určite vy, zdieľajte potvrdzovací kód s vašim správcom %@ aby vedel potvrdiť vašu žiadosť pre %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "Ak sa chcete uistiť, že sa do svojho konta pokúšate prihlásiť naozaj vy, skontrolujte potvrdzovací kód a potvrďte žiadosť z iného zariadenia.";
 
@@ -326,7 +326,7 @@
 
 "Grant access to user?" = "Povoliť prístup používateľovi?";
 
-"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ vás žiada o pomoc s prihlásením k účtu Proton pomocou jednotného prihlásenia.\n\nZadajte potvrdzovací kód, ktorý sme tomuto používateľovi zaslali.";
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ vás žiada o pomoc pri prihlásení sa do svojho účtu Proton prostredníctvom jednotného prihlásenia.\n\nZadajte potvrdzovací kód, ktorý sme tomuto používateľovi zaslali.";
 
 "Grant access" = "Povoliť prístup";
 
@@ -380,7 +380,7 @@
 
 "Verifying..." = "Overovanie...";
 
-"You’re signed in to %@ on the other device." = "Ste prihlásený(á) do %@ na inom zariadení.";
+"You’re signed in to %@ on the other device." = "Prihlásili ste sa do %@ na inom zariadení.";
 
 "You're signed in" = "Ste prihlásený";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "Povoľte prístup ku kamere";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "Ak sa chcete prihlásiť pomocou QR kódu, budete musieť aplikácii %@ umožniť prístup k fotoaparátu. Môžete to urobiť v nastaveniach zariadenia.";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "Ak sa chcete prihlásiť pomocou QR kódu, budete musieť Proton %@ umožniť prístup k fotoaparátu. Môžete to urobiť v nastaveniach zariadenia.";
 
 "Position QR code inside the square" = "Umiestnite QR kód do štvorca";
 

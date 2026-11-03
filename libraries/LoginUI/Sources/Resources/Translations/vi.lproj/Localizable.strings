@@ -18,13 +18,13 @@
 
 "Search country" = "Tìm quốc gia";
 
-"Code sent to %@" = "Mã đã được gửi tới %@";
+"Code sent to %@" = "Code sent to %@";
 
 "Request new code?" = "Yêu cầu mã mới?";
 
 "Resend" = "Gửi lại";
 
-"Get a replacement code sent to %@." = "Lấy mã xác thực được gửi đến %@.";
+"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
 
 "Request new code" = "Yêu cầu mã mới";
 
@@ -70,7 +70,7 @@
 
 "Proton address required" = "Cần địa chỉ Proton";
 
-"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "Bạn cần một địa chỉ email Proton để sử dụng Proton Mail và Proton Calendar.\nBạn vẫn có thể sử dụng %@ để đăng nhập, và khôi phục tài khoản của mình.";
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
 
 "Username" = "Tên người dùng";
 
@@ -174,7 +174,7 @@
 
 "Account verification" = "Xác minh tài khoản";
 
-"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "Vì lí do an toàn, chúng tôi cần phải xác thực là địa chỉ bạn đưa cho chúng tôi thật sự thuộc về bạn. Chúng tôi đã gửi một mã xác thực đến %@. Vui lòng nhập nó dưới đây:";
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:";
 
 "Verification code" = "Mã xác thực";
 
@@ -212,7 +212,7 @@
 
 "Proton Free" = "Proton miễn phí";
 
-"Your payment was confirmed and your %@ account successfully created." = "Thanh toán của bạn đã được xác nhận và tài khoản %@ của bạn đã được tạo thành công.";
+"Your payment was confirmed and your %@ account successfully created." = "Your payment was confirmed and your %@ account successfully created.";
 
 "Your Proton account was successfully created." = "Tài khoản Proton của bạn đã được tạo thành công";
 
@@ -246,23 +246,23 @@
 
 "You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "Bạn chưa có khoá bảo mật nào được đăng ký với tài khoản của bạn. Vui lòng tham khảo mục cài đặt trên trang web của chúng tôi để thêm khoá bảo mật.";
 
-"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "Đã có lỗi xảy ra khi đang truy xuất khoá bảo mật của bạn. Bạn có thể kiểm tra trên trang web của Proton %@.";
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
 
 "These are the security keys registered to your account" = "Đây là những khoá bảo mật đã đăng ký với tài khoản của bạn";
 
-"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "Bạn chưa có khoá bảo mật nào được đăng ký với tài khoản của bạn. Vui lòng sử dụng ứng dụng web %@ Proton để thêm khóa bảo mật.";
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
 
 "Security Keys" = "Khóa bảo mật";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "Để quản lý, thêm hoặc xoá khoá bảo mật, vui lòng sử dụng ứng dụng web của Proton %@.";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
 
 "Unexpected FIDO2 signature." = "Chữ kí FIDO2 không được dự báo trước.";
 
 "We could not initiate the Secure Password update connection. Please try again." = "Chúng tôi không thể bắt đầu cập nhật kết nối của mật khẩu bảo vệ. Vui lòng thử lại.";
 
-"Join %@" = "Tham gia %@";
+"Join %@" = "Join %@";
 
-"%@ added you to their Proton organization." = "%@ đã thêm bạn vào tổ chức của họ trên Proton.";
+"%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
 
 "Continue" = "Tiếp tục";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "Đã yêu cầu đăng nhập trên thiết bị khác. Có phải bạn không?";
 
-"Enter the confirmation code we sent on your other device for %@." = "Nhập mã xác thức chúng tôi đã gửi trên thiết bị khác cho %@.";
+"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
 
 "Confirmation code" = "Mã xác nhận";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "Chấp thuận đăng nhập từ thiết bị khác";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Để chắc chắn rằng bạn đang là người đăng nhập, hãy chia sẻ mã xác nhận với quản trị viên của bạn %@ để họ có thể chấp thuận yêu cầu %@.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "Để chắc chắn rằng bạn đang đăng nhập vào tài khoản của mình, hãy xem lại mã xác nhận và chấp thuận yêu cầu từ một thiết bị khác.";
 
@@ -326,7 +326,7 @@
 
 "Grant access to user?" = "Cấp quyền truy cập cho người dùng?";
 
-"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "soso%@ đang yêu cầu bạn giúp họ đăng nhập vào tài khoản Proton bằng cách đăng nhập một lần (Sso).\n\nĐiền mã xác nhận chúng tôi đã gửi cho người dùng này.";
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
 
 "Grant access" = "Cấp quyền";
 
@@ -380,7 +380,7 @@
 
 "Verifying..." = "Đang xác minh...";
 
-"You’re signed in to %@ on the other device." = "Bạn đã đăng nhập vào %@ trên một thiết bị khác.";
+"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
 
 "You're signed in" = "Bạn đã đăng nhập";
 
@@ -396,7 +396,7 @@
 
 "Go to Settings" = "Vào Cài đặt";
 
-"to Proton %@" = "đến Proton%@";
+"to Proton %@" = "to Proton %@";
 
 "Something went wrong" = "Có lỗi sảy ra";
 
@@ -408,7 +408,7 @@
 
 "Allow access to camera" = "Cho phép truy cập vào máy ảnh";
 
-"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "Để quét mã QR và đăng nhập vào một thiết thiết bị khác, hãy cấp quyền truy cập máy ảnh của bạn cho Proton%@";
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
 
 "You're always in control: You can change this anytime in your device settings." = "Bạn luôn nắm quyền kiểm soát: Bạn có thể thay đổi điều này bất kỳ lúc nào trong phần cài đặt thiết bị.";
 
@@ -426,7 +426,7 @@
 
 "Continue as guest" = "Tiếp tục dưới tư cách khách";
 
-"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "Bằng việc sử dụng ứng dụng này, bạn đồng ý với [Điều khoản và Điều kiện](%1$@) và xác nhận [Chính sách quyền riêng tư](%2$@) của chúng tôi.";
+"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@).";
 
 "Tap **Scan QR code**" = "Chạm vào **Quét mã QR**";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "Cho phép truy cập máy ảnh";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "Để đăng nhập bằng mã QR, cần cho phép Proton %@ truy cập máy ảnh. Bạn có thể thực hiện việc này trong cài đặt thiết bị.";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
 
 "Position QR code inside the square" = "Đặt mã QR vào trong hình vuông";
 

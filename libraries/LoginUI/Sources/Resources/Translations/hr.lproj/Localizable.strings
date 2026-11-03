@@ -18,7 +18,7 @@
 
 "Search country" = "Traži državu";
 
-"Code sent to %@" = "Kôd je poslan na %@";
+"Code sent to %@" = "Code sent to %@";
 
 "Request new code?" = "Zatraži novi kȏd?";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "Zatražena je prijava na drugom uređaju. Jeste li to Vi?";
 
-"Enter the confirmation code we sent on your other device for %@." = "Unesite kôd za potvrdu koji smo poslali na Vaš drugi uređaj za %@.";
+"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
 
 "Confirmation code" = "Kôd za potvrdu";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "Potvrdi prijavu s drugog uređaja";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Da bismo bili sigurni da se Vi pokušavate prijaviti, podijelite kôd za potvrdu s Vašim administratorom %@ koji će potvrditi zahtjev za %@.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "Da bismo bili sigurni da ste to Vi, provjerite kôd za potvrdu i odobrite prijavu s drugog uređaja.";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "Dopusti pristup kameri";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "Da biste se prijavili QR kodom, aplikaciji Proton %@ trebate dati pristup kameri. Ovo možete učiniti u postavkama uređaja.";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
 
 "Position QR code inside the square" = "Postavite QR kod unutar kvadrata";
 

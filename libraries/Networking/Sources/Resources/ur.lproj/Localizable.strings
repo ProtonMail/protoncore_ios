@@ -1,0 +1,3 @@
+"Network connection error" = "نیٹ ورک کنکشن کا نقص";
+
+"The TLS certificate validation failed when trying to connect to the Proton API. Your current Internet connection may be monitored. To keep your data secure, we are preventing the app from accessing the Proton API.\nTo log in or access your account, switch to a new network and try to connect again." = "Proton API سے کنیکٹ کرنے کی کوشش کے دوران TLS سرٹیفکیٹ کی توثیق نہیں ہو سکی۔ آپ کا موجودہ انٹرنیٹ کنکشن مانٹر کیا جا رہا ہو سکتا ہے۔ آپ کا ڈیٹا محفوظ رکھنے کے لیے ہم ایپ کو Proton API تک رسائی حاصل کرنے سے روک رہے ہیں۔\nسائن ان کرنے یا اپنے اکاؤنٹ تک رسائی حاصل کرنے کے لیے کسی نئے نیٹ ورک پر جائیں اور دوبارہ کنیکٹ کرنے کی کوشش کریں۔";

@@ -18,13 +18,13 @@
 
 "Search country" = "国を検索";
 
-"Code sent to %@" = "コードを %@ に送信しました";
+"Code sent to %@" = "Code sent to %@";
 
 "Request new code?" = "新しいコードをリクエスト?";
 
 "Resend" = "再送信";
 
-"Get a replacement code sent to %@." = "代わりのコードを %@ に送信しました。";
+"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
 
 "Request new code" = "新しいコードをリクエスト";
 
@@ -70,7 +70,7 @@
 
 "Proton address required" = "Proton アドレスが必要です";
 
-"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "Proton Mail および Proton Calendar を使用するには Proton メールアドレスが必要です。\n%@ を使用してログインし、アカウントを回復することが可能です。";
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
 
 "Username" = "ユーザー名";
 
@@ -174,7 +174,7 @@
 
 "Account verification" = "アカウント認証";
 
-"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "セキュリティのため、入力したアドレスがあなたのアドレスであるか確認する必要があります。検証コードを %@ に送信しました。下記にコードを入力してください:";
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:";
 
 "Verification code" = "認証コード";
 
@@ -212,7 +212,7 @@
 
 "Proton Free" = "Proton Free";
 
-"Your payment was confirmed and your %@ account successfully created." = "支払いが承認され %@ アカウントが正常に作成されました。";
+"Your payment was confirmed and your %@ account successfully created." = "Your payment was confirmed and your %@ account successfully created.";
 
 "Your Proton account was successfully created." = "Proton アカウントは正常に作成されました。";
 
@@ -246,23 +246,23 @@
 
 "You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "あなたのアカウントにはまだセキュリティキーが登録されていません。セキュリティキーを追加するには、当社のウェブサイトの設定セクションにアクセスしてください。";
 
-"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "セキュリティキーの取得でエラーが発生しました。Proton %@ のウェブサイトでも確認いただけます。";
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
 
 "These are the security keys registered to your account" = "これらはあなたのアカウントに登録されているセキュリティキーです";
 
-"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "あなたのアカウントには、まだセキュリティキーが登録されていません。Proton %@ のウェブアプリケーションを使用してセキュリティキーを追加してください。";
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
 
 "Security Keys" = "セキュリティキー";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "セキュリティキーの管理・追加・削除はProton %@ Webアプリを使用してください。";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
 
 "Unexpected FIDO2 signature." = "予期しないFIDO2署名です。";
 
 "We could not initiate the Secure Password update connection. Please try again." = "セキュアパスワードの更新接続を開始できませんでした。もう一度お試しください。";
 
-"Join %@" = "%@ に参加";
+"Join %@" = "Join %@";
 
-"%@ added you to their Proton organization." = "%@があなたをProton組織に追加しました。";
+"%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
 
 "Continue" = "続行";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "別の端末でログインが要求されました。あなたがログインしましたか？";
 
-"Enter the confirmation code we sent on your other device for %@." = "他のデバイスに送信した確認コードを%@に入力してください。";
+"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
 
 "Confirmation code" = "確認コード";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "別のデバイスからのサインインを承認する";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "サインインしようとしているのが本当にあなたか確認するために、確認コードを管理者 %@ と共有し、管理者が %@のリクエストを承認できるようにします。";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "ログインしようとしているのが、本当にあなたか確認するために、確認コードを確認し、別のデバイスからのリクエストを承認してください。";
 
@@ -326,7 +326,7 @@
 
 "Grant access to user?" = "ユーザーにアクセス権を付与しますか？";
 
-"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@がシングルサインオンでProtonアカウントにサインインするための支援を要請しています。\n\nこのユーザーに送信した確認コードを入力してください。";
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
 
 "Grant access" = "アクセスを承認";
 
@@ -380,7 +380,7 @@
 
 "Verifying..." = "認証中...";
 
-"You’re signed in to %@ on the other device." = "別のデバイスで%@にサインインしています。";
+"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
 
 "You're signed in" = "サインインしました";
 
@@ -396,7 +396,7 @@
 
 "Go to Settings" = "設定に移動";
 
-"to Proton %@" = "Proton %@ に";
+"to Proton %@" = "to Proton %@";
 
 "Something went wrong" = "何か問題が発生しました";
 
@@ -408,7 +408,7 @@
 
 "Allow access to camera" = "カメラへのアクセスを許可";
 
-"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "QRコードをスキャンして別のデバイスにサインインするには、Proton %@にカメラへのアクセスを許可してください。";
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
 
 "You're always in control: You can change this anytime in your device settings." = "いつでもコントロールできます: デバイスの設定でいつでも変更できます。";
 
@@ -426,7 +426,7 @@
 
 "Continue as guest" = "ゲストとして続ける";
 
-"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "このアプリを使用することにより、私たちの「[利用規約](%1$@)」に同意し、「[プライバシーポリシー](%2$@)」を確認したものとみなされます。";
+"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@).";
 
 "Tap **Scan QR code**" = "**QRコードをスキャン**をタップ";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "カメラへのアクセスを許可";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "QRコードでサインインするには、Proton %@にカメラへのアクセスを許可する必要があります。これは端末の設定で行うことができます。";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
 
 "Position QR code inside the square" = "正方形内に QR コードを配置する";
 

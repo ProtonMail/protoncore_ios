@@ -6,9 +6,9 @@
 
 "Grace_View_Title" = "Pag-reset ng password";
 
-"We received a password reset request for **%@**." = "Nakatanggap kami ng request para sa pag-reset ng password para sa **%@**.";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
 
-"We received a password reset request for %@." = "Nakatanggap kami ng request para sa pag-reset ng password para sa %@.";
+"We received a password reset request for %@." = "We received a password reset request for %@";
 
 "If you didn't ask to reset your password, **cancel this request now**." = "Kung hindi mo ni-request na i-reset ang password mo, **kanselahin ang request na ito ngayon**.";
 
@@ -18,7 +18,7 @@
 
 "Insecure_View_line1" = "Maaari mo nang palitan ang password mo para sa account. ";
 
-"You can change your password in %@." = "Maaari mong palitan ang password mo sa %@.";
+"You can change your password in %@." = "You can change your password in %@.";
 
 "To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "Para matiyak na ikaw talaga ang sumusubok na i-reset ang password mo, naghihintay kami ng 72 oras bago aprubahan ang mga request.";
 
@@ -44,9 +44,9 @@
 
 "If you didn't ask to reset your password, cancel this request now." = "Kung hindi mo ni-request na i-reset ang password mo, kanselahin ang request na ito ngayon.";
 
-"We received a password reset request for **%@**." = "Nakatanggap kami ng request para sa pag-reset ng password para sa **%@**.";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
 
-"We received a password reset request for %@." = "Nakatanggap kami ng request para sa pag-reset ng password para sa %@.";
+"We received a password reset request for %@." = "We received a password reset request for %@.";
 
 "Password reset cancelled" = "Kinansela ang pag-reset ng password";
 
@@ -70,7 +70,7 @@
 
 "You can now reset your password" = "Maaari mo nang i-reset ang password mo.";
 
-"Reset available until %@." = "Available ang pag-reset hanggang %@.";
+"Reset available until %@." = "Reset available until %@.";
 
 "Change device to continue" = "Magpalit ng device upang magpatuloy.";
 
@@ -78,4 +78,4 @@
 
 "To reset your password, go back to your active session on the originating device." = "Para i-reset ang password mo, bumalik sa aktibong session mo sa pinagmulang device.";
 
-"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "Mayroon kang %@ para i-reset ang password mo.\nKailangan mo itong gawin sa device at browser kung saan mo ginawa ang request ng pag-reset ng password.\nKung hindi mo ni-request na i-reset ang password mo, kanselahin ang request ngayon.";
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";

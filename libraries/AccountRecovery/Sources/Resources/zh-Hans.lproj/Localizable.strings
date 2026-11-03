@@ -6,9 +6,9 @@
 
 "Grace_View_Title" = "重置密码";
 
-"We received a password reset request for **%@**." = "我们收到了 **%@** 的密码重置请求";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
 
-"We received a password reset request for %@." = "我们收到了 %@ 的密码重置请求";
+"We received a password reset request for %@." = "We received a password reset request for %@";
 
 "If you didn't ask to reset your password, **cancel this request now**." = "如果您没有要求重置密码，请**立即取消此申请**。";
 
@@ -18,7 +18,7 @@
 
 "Insecure_View_line1" = "现在您可以修改账户密码 ";
 
-"You can change your password in %@." = "您可以在 %@ 内重置您的密码。";
+"You can change your password in %@." = "You can change your password in %@.";
 
 "To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "为确保真的是您在重置密码，我们会在 72 小时后才批准申请。";
 
@@ -44,9 +44,9 @@
 
 "If you didn't ask to reset your password, cancel this request now." = "如果您没有要求重置密码，请立即取消此申请。";
 
-"We received a password reset request for **%@**." = "我们收到来自 **%@** 的密码重置申请。";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
 
-"We received a password reset request for %@." = "我们收到来自 %@ 的密码重置申请。";
+"We received a password reset request for %@." = "We received a password reset request for %@.";
 
 "Password reset cancelled" = "密码重置已取消";
 
@@ -70,7 +70,7 @@
 
 "You can now reset your password" = "您现在可以重置您的密码";
 
-"Reset available until %@." = "请在 %@ 之前进行重置。";
+"Reset available until %@." = "Reset available until %@.";
 
 "Change device to continue" = "更改设备以继续";
 
@@ -78,4 +78,4 @@
 
 "To reset your password, go back to your active session on the originating device." = "若要重置您的密码，请返回主设备进行操作。";
 
-"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "您有 %@ 的时间来重置密码。\n您需要在提出密码重置请求的设备和浏览器上执行此操作。\n如果您没有申请重置密码，请立即取消申请。";
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";

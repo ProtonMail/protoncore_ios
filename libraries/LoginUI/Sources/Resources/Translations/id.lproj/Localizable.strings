@@ -18,13 +18,13 @@
 
 "Search country" = "Cari negara";
 
-"Code sent to %@" = "Kode terkirim ke %@";
+"Code sent to %@" = "Code sent to %@";
 
 "Request new code?" = "Minta kode baru?";
 
 "Resend" = "Kirim ulang";
 
-"Get a replacement code sent to %@." = "Dapatkan kode pengganti yang akan dikirim ke %@.";
+"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
 
 "Request new code" = "Minta kode baru";
 
@@ -70,7 +70,7 @@
 
 "Proton address required" = "Alamat Proton dibutuhkan";
 
-"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "Anda butuh alamat email Proton untuk menggunakan Proton Mail dan Proton Calendar.\nAnda akan tetap dapat menggunakan %@ untuk masuk dan memulihkan akun Anda.";
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
 
 "Username" = "Nama pengguna";
 
@@ -174,7 +174,7 @@
 
 "Account verification" = "Verifikasi akun";
 
-"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "Demi keamanan Anda, kami perlu untuk memverifikasi apakah alamat yang Anda masukkan adalah benar milik Anda. Kami telah mengirimkan kode verifikasi ke %@. Silakan masukkan kode tersebut pada kolom di bawah ini:";
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:";
 
 "Verification code" = "Kode verifikasi";
 
@@ -212,7 +212,7 @@
 
 "Proton Free" = "Proton Free";
 
-"Your payment was confirmed and your %@ account successfully created." = "Pembayaran Anda telah terkonfirmasi dan akun %@ Anda berhasil dibuat.";
+"Your payment was confirmed and your %@ account successfully created." = "Your payment was confirmed and your %@ account successfully created.";
 
 "Your Proton account was successfully created." = "Akun Proton Anda berhasil dibuat.";
 
@@ -246,23 +246,23 @@
 
 "You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "Anda belum memiliki kunci keamanan yang terpasang pada akun Anda. Silakan kunjungi bagian pengaturan pada situs web kami untuk menambahkan kunci keamanan.";
 
-"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "Terdapat kesalahan dalam mengambil kunci keamanan Anda. Anda juga dapat memeriksa kunci ini pada situs web Proton %@.";
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
 
 "These are the security keys registered to your account" = "Ini adalah kunci keamanan yang terdaftar ke akun Anda";
 
-"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "Anda belum memiliki kunci keamanan yang terpasang pada akun Anda. Silakan gunakan aplikasi web Proton %@ untuk menambahkan kunci keamanan.";
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
 
 "Security Keys" = "Kunci Keamanan";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "Untuk mengelola, menambahkan, atau menghapus kunci keamanan, silakan gunakan aplikasi web Proton %@.";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
 
 "Unexpected FIDO2 signature." = "Tanda tangan FIDO2 tidak terduga.";
 
 "We could not initiate the Secure Password update connection. Please try again." = "Kami tidak dapat memulai koneksi pembaruan Secure Password. Silakan coba lagi.";
 
-"Join %@" = "Gabung ke %@";
+"Join %@" = "Join %@";
 
-"%@ added you to their Proton organization." = "%@ telah menambahkan Anda ke organisasi Proton mereka.";
+"%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
 
 "Continue" = "Lanjutkan";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "Terdapat permintaan entri masuk pada perangkat lainnya. Apakah ini Anda?";
 
-"Enter the confirmation code we sent on your other device for %@." = "Masukkan kode konfirmasi yang kami kirim di perangkat Anda yang lain untuk %@.";
+"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
 
 "Confirmation code" = "Kode konfirmasi";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "Setujui entri masuk dari perangkat lainnya";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Untuk memastikan bahwa entri masuk ini benar-benar berasal dari Anda, bagikan kode konfirmasi ini dengan administrator %@ Anda agar mereka dapat menerima permintaan untuk %@.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "Untuk memastikan bahwa entri masuk ke akun ini benar-benar berasal dari Anda, tinjau kode konfirmasi yang tertera dan terima permintaan ini dari perangkat lainnya.";
 
@@ -326,7 +326,7 @@
 
 "Grant access to user?" = "Berikan akses kepada pengguna?";
 
-"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ meminta bantuan Anda untuk masuk ke Akun Proton mereka melalui single sign-on.\n\nMasukkan kode konfirmasi yang kami kirim kepada pengguna yang bersangkutan.";
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
 
 "Grant access" = "Beri akses";
 
@@ -380,7 +380,7 @@
 
 "Verifying..." = "Memverifikasi…";
 
-"You’re signed in to %@ on the other device." = "Anda terhubung masuk ke %@ pada perangkat lainnya.";
+"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
 
 "You're signed in" = "Anda terhubung masuk";
 
@@ -396,7 +396,7 @@
 
 "Go to Settings" = "Tuju Pengaturan";
 
-"to Proton %@" = "ke Proton %@";
+"to Proton %@" = "to Proton %@";
 
 "Something went wrong" = "Terdapat suatu kesalahan";
 
@@ -408,7 +408,7 @@
 
 "Allow access to camera" = "Izinkan akses ke kamera";
 
-"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "Untuk memindai kode QR dan masuk ke perangkat lain, berikan %@ izin akses ke kamera Anda.";
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
 
 "You're always in control: You can change this anytime in your device settings." = "Kendali selalu ada di tangan Anda: Anda dapat mengubahnya kapan saja di pengaturan perangkat Anda.";
 
@@ -426,7 +426,7 @@
 
 "Continue as guest" = "Lanjut sebagai tamu";
 
-"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "Dengan menggunakan aplikasi ini, Anda menyetujui [Syarat dan Ketentuan](%1$@) serta mengakui [Kebijakan Privasi](%2$@) kami.";
+"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@).";
 
 "Tap **Scan QR code**" = "Ketuk **Pindai kode QR**";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "Izinkan akses kamera";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "Untuk masuk dengan kode QR, Anda perlu mengizinkan Proton %@ mengakses kamera Anda. Anda dapat melakukannya di pengaturan perangkat Anda.";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
 
 "Position QR code inside the square" = "Posisikan kode QR di dalam kotak";
 

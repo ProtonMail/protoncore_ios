@@ -22,7 +22,7 @@
 
 "Wrong payment token status. Please relaunch the app. If error persists, contact support." = "Väärä maksutunnisteen tila. Käynnistä sovellus uudelleen. Jos virhe jatkuu, ota yhteyttä tukeen.";
 
-"Do you want to activate the purchase for %@ address?" = "Haluatko ottaa lston käyttöön %@-osoitteelle?";
+"Do you want to activate the purchase for %@ address?" = "Do you want to activate the purchase for %@ address?";
 
 "Yes, activate it for " = "Kyllä, aktivoi tilille ";
 

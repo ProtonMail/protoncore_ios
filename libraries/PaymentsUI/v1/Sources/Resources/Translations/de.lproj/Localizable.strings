@@ -16,9 +16,9 @@
 
 "You cannot manage subscriptions inside the mobile application." = "Abonnements können nicht innerhalb der mobilen App verwaltet werden.";
 
-"Your plan will automatically renew on %@" = "Dein Abonnement wird am %@ automatisch verlängert.";
+"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
 
-"Current plan will expire on %@" = "Das aktuelle Abonnement ist nur noch bis zum %@ gültig";
+"Current plan will expire on %@" = "Current plan will expire on %@";
 
 "Contact an administrator to make changes to your Proton subscription." = "Wende dich an einen Administrator, um Änderungen an deinem Proton-Abonnement vorzunehmen.";
 
@@ -80,7 +80,7 @@
 
 "Unlimited folders, labels, and filters" = "Unbegrenzte Anzahl an Ordnern, Kategorien und Filtern.";
 
-"Up to %@ storage" = "Bis zu %@ Speicherplatz";
+"Up to %@ storage" = "Bis zu %@ Speicher";
 
 "Free VPN on a single device" = "Kostenloses VPN auf einem einzigen Gerät";
 
@@ -96,7 +96,7 @@
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "%@ kaufen";
+"Get %@" = "Get %@";
 
 "Get Proton for free" = "Proton kostenlos erhalten";
 

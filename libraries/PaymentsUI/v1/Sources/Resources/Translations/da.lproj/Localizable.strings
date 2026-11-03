@@ -16,7 +16,7 @@
 
 "You cannot manage subscriptions inside the mobile application." = "Du kan ikke administrere abonnementer i mobilapplikationen.";
 
-"Your plan will automatically renew on %@" = "Dit abonnement fornyes automatisk %@";
+"Your plan will automatically renew on %@" = "Abonnementet bliver automatisk fornyet %@";
 
 "Current plan will expire on %@" = "Nuværende abonnement udløber %@";
 
@@ -26,7 +26,7 @@
 
 "%@ storage" = "%@ lagerplads";
 
-"%@ storage / user" = "%@ lagerplads/bruger";
+"%@ storage / user" = "%@ lagerplads / bruger";
 
 "for %@" = "for %@";
 

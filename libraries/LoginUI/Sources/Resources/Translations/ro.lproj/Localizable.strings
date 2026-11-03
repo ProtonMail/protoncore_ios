@@ -260,9 +260,9 @@
 
 "We could not initiate the Secure Password update connection. Please try again." = "Nu s-a putut iniția conexiunea de actualizare a Secure Password. Mai încercați.";
 
-"Join %@" = "Alăturați-vă la %@";
+"Join %@" = "Participare la %@";
 
-"%@ added you to their Proton organization." = "%@ v-a adăugat la organizația sa din Proton.";
+"%@ added you to their Proton organization." = "%@ v-a adăugat la organizația sa Proton.";
 
 "Continue" = "Continuare";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "Aprobare conectare de pe alt dispozitiv";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Pentru a ne dovedi că dețineți contul la care încercați să vă conectați, partajați codul de confirmare administratorului %@, astfel încât acesta să poată aproba cererea pentru %@.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Pentru a ne dovedi că dețineți contul la care încercați să vă conectați, partajați codul de confirmare administratorului %@ astfel încât acesta să poată aproba cererea pentru %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "Pentru a ne dovedi că dețineți contul la care încercați să vă conectați, revizuiți codul de confirmare și aprobați solicitarea de pe alt dispozitiv.";
 

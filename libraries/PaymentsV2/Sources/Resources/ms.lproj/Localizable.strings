@@ -1,0 +1,33 @@
+"APIs_malformed_url_request" = "Sesuatu yang tidak kena telah berlaku, dan kami tidak dapat memenuhi permintaan anda. Jika masalah ini berterusan, sila hubungi sokongan pelanggan.";
+
+"Plans_Manager_impossible_to_get_user_uuid" = "UUID pengguna untuk transaksi ini tidak dapat diperoleh";
+
+"Plans_Manager_impossible_to_match_plan" = "Pelan Proton tidak dapat dipadankan dengan pelan Apple Store";
+
+"Plans_Manager_impossible_to_restore_transactions" = "Transaksi tidak dapat dikembalikan, sila hubungi sokongan pelanggan";
+
+"Plans_Manager_Transaction_cancelled_by_user" = "Transaksi telah dibatalkan oleh pengguna";
+
+"Plans_Manager_Transaction_unknown_error" = "Ralat tidak dijangka telah berlaku, jika masalah ini berterusan, sila hubungi sokongan pelanggan";
+
+"Plans_Manager_peding_transaction_received" = "Transaksi belum selesai yang tidak dijangka telah diterima";
+
+"PlansComposer_unable_to_fetch_currentSub" = "Langganan semasa tidak dapat diambil";
+
+"Remote_manager_error" = "Sesuatu yang tidak kena telah berlaku dan kami tidak dapat memenuhi permintaan anda. Jika masalah ini berterusan, sila hubungi sokongan pelanggan.";
+
+"SK_Receipt_impossible_to_get_receipt" = "Data penerimaan transaksi tidak dapat diperoleh daripada Apple";
+
+"SK_Receipt_task_not_found" = "Transaksi tidak dapat diproses disebabkan ralat tidak dijangka, sila cuba lagi.";
+
+"Transaction_Handler_plan_not_found" = "Nama pelan yang anda cuba beli tidak dapat ditemukan. Jika masalah ini berterusan, sila hubungi sokongan pelanggan";
+
+"Transaction_Handler_repeated_purchase" = "Pelan yang dipilih tidak boleh diperbaharu beberapa kali. Jika anda fikir ini merupakan ralat atau jika masalah ini berterusan, sila hubungi sokongan pelanggan kami";
+
+"Transaction_Handler_receipt_update_failed" = "Ralat berlaku semasa meminta penerimaan transaksi daripada Apple. Jika masalah ini berterusan, sila hubungi sokongan pelanggan";
+
+"PayUpFront_offer_description" = "Membolehkan pelanggan baharu membayar harga pengenalan sekali sahaja untuk tempoh tertentu, selepas itu mereka membayar harga langganan biasa.";
+
+"PayAsYouGo_offer_description" = "Membolehkan pelanggan baharu membayar harga pengenalan untuk bilangan tempoh pengebilan tertentu sebelum beralih kepada harga langganan biasa.";
+
+"FreeTrial_offer_description" = "Membolehkan pelanggan baharu mendapat akses kepada langganan untuk bilangan kitaran pengebilan tertentu. Setelah luput, pengguna membayar harga penuh.";

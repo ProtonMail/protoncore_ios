@@ -18,13 +18,13 @@
 
 "Search country" = "Hanapin ang bansa";
 
-"Code sent to %@" = "Ipinadala ang code sa %@";
+"Code sent to %@" = "Code sent to %@";
 
 "Request new code?" = "Mag-request ng bagong code?";
 
 "Resend" = "Ipadala muli";
 
-"Get a replacement code sent to %@." = "Magpadala ng kapalit na code sa %@.";
+"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
 
 "Request new code" = "Mag-request ng bagong code";
 
@@ -70,7 +70,7 @@
 
 "Proton address required" = "Kailangan ng Proton address";
 
-"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "Kailangan mo ng Proton email address para magamit ang Proton Mail at Proton Calendar.\nMagagamit mo pa rin ang %@ upang mag-sign in at para ma-recover ang account mo.";
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
 
 "Username" = "Username";
 
@@ -174,7 +174,7 @@
 
 "Account verification" = "Pag-verify ng account";
 
-"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "Para sa seguridad mo, kailangan naming i-verify na sa iyo talaga ang inilagay mong address. Nagpadala kami ng verification code sa %@. Pakilagay ang code sa ibaba:";
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:";
 
 "Verification code" = "Verification code";
 
@@ -212,7 +212,7 @@
 
 "Proton Free" = "Proton Free";
 
-"Your payment was confirmed and your %@ account successfully created." = "Nakumpirma ang pagbabayad mo at matagumpay na nagawa ang %@ account mo.";
+"Your payment was confirmed and your %@ account successfully created." = "Your payment was confirmed and your %@ account successfully created.";
 
 "Your Proton account was successfully created." = "Matagumpay na nagawa ang Proton account mo.";
 
@@ -246,23 +246,23 @@
 
 "You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "Wala ka pang anumang security key na naka-enroll sa account mo. Mangyaring bisitahin ang seksyon ng mga setting sa website namin para magdagdag ng mga security key.";
 
-"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "Nagkaroon ng error sa pagkuha ng mga security key mo. Maaari mo ring tingnan ang mga ito sa Proton %@ website.";
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
 
 "These are the security keys registered to your account" = "Ito ang mga security key na nakarehistro sa account mo.";
 
-"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "Wala ka pang anumang security key na naka-enroll sa account mo. Mangyaring gamitin ang Proton %@ web application para magdagdag ng mga security key.";
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
 
 "Security Keys" = "Mga Security Key";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "Para pamahalaan, magdagdag o mag-alis ng mga security key, mangyaring gamitin ang Proton %@ web application.";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
 
 "Unexpected FIDO2 signature." = "Hindi inaasahang FIDO2 signature";
 
 "We could not initiate the Secure Password update connection. Please try again." = "Hindi namin masimulan ang koneksyon sa pag-update ng Secure Password. Pakisubukang muli.";
 
-"Join %@" = "Sumali sa %@";
+"Join %@" = "Join %@";
 
-"%@ added you to their Proton organization." = "Idinagdag ka ni %@ sa kanilang organisasyon sa Proton.";
+"%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
 
 "Continue" = "Magpatuloy";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "Nire-request ang pag-sign in sa ibang device. Ikaw ba iyon?";
 
-"Enter the confirmation code we sent on your other device for %@." = "Ilagay ang confirmation code na ipinadala namin sa ibang device mo para sa %@.";
+"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
 
 "Confirmation code" = "Confirmation code";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "Aprubahan ang pag-sign in mula sa ibang device";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Para matiyak na ikaw talaga ang sumusubok na mag-sign in, i-share ang confirmation code sa administrator mo %@ para maaprubahan nila ang request para sa %@.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "Para matiyak na ikaw talaga ang sumusubok na mag-sign in sa account mo, suriin ang confirmation code at aprubahan ang request mula sa ibang device.";
 
@@ -326,7 +326,7 @@
 
 "Grant access to user?" = "Bigyan ng access ang user?";
 
-"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "Humihingi ng tulong si %@ para mag-sign in sa kanilang Proton Account gamit ang single sign-on.\n\nIlagay ang confirmation code na ipinadala namin sa user na ito.";
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
 
 "Grant access" = "Bigyan ng access";
 
@@ -380,7 +380,7 @@
 
 "Verifying..." = "Bini-verify...";
 
-"You’re signed in to %@ on the other device." = "Naka-sign in ka sa %@ sa kabilang device.";
+"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
 
 "You're signed in" = "Naka-sign in ka na.";
 
@@ -396,7 +396,7 @@
 
 "Go to Settings" = "Pumunta sa Mga Setting";
 
-"to Proton %@" = "sa Proton %@";
+"to Proton %@" = "to Proton %@";
 
 "Something went wrong" = "May nangyaring mali.";
 
@@ -408,7 +408,7 @@
 
 "Allow access to camera" = "Pahintulutan ang access sa camera";
 
-"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "Para makapag-scan ng QR code at makapag-sign in sa ibang device, bigyan ang Proton %@ ng access sa camera mo.";
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
 
 "You're always in control: You can change this anytime in your device settings." = "Lagi kang may kontrol: Maaari itong baguhin anumang oras sa mga setting ng device mo.";
 
@@ -426,7 +426,7 @@
 
 "Continue as guest" = "Magpatuloy bilang guest";
 
-"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "Sa paggamit ng app na ito, tinatanggap mo ang [Mga Tuntunin at Kondisyon](%1$@) at kinikilala ang [Patakaran sa Privacy](%2$@).";
+"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@).";
 
 "Tap **Scan QR code**" = "I-tap ang **I-scan ang QR code**.";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "Pahintulutan ang access sa camera";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "Para mag-sign in gamit ang QR code, kailangang hayaan mo ang Proton %@ na i-access ang camera mo. Magagawa mo ito sa mga setting ng device mo.";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
 
 "Position QR code inside the square" = "Iposisyon ang QR code sa loob ng parisukat.";
 

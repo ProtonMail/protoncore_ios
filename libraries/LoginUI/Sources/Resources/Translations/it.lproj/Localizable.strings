@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "Accesso richiesto su un altro dispositivo. Eri tu?";
 
-"Enter the confirmation code we sent on your other device for %@." = "Inserisci il codice di conferma inviato all'altro dispositivo per %@.";
+"Enter the confirmation code we sent on your other device for %@." = "Inserisci il codice di conferma che abbiamo inviato sul tuo altro dispositivo per %@.";
 
 "Confirmation code" = "Codice di conferma";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "Approva l'accesso da un altro dispositivo";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Per assicurarti che sia davvero tu a voler effettuare l'accesso, condividi il codice di conferma con l'amministratore %@ in modo che possa approvare la richiesta per %@.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Per garantire che solo il proprietario dell'account possa accedere, condividi il codice di verifica con l'amministratore %@ così che possa approvare la richiesta per %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "Per assicurarti che sia davvero tu a tentare di accedere al tuo account, controlla il codice di conferma e approva la richiesta da un altro dispositivo.";
 

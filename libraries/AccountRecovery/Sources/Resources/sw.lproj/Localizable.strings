@@ -1,0 +1,81 @@
+"Settings_Item" = "Weka upya nenosiri";
+
+"Insecure_View_Title" = "Kuweka upya nenosiri";
+
+"Cancelled_View_Title" = "Kuweka upya nenosiri";
+
+"Grace_View_Title" = "Kuweka upya nenosiri";
+
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
+
+"We received a password reset request for %@." = "We received a password reset request for %@";
+
+"If you didn't ask to reset your password, **cancel this request now**." = "Ikiwa hukuomba kuweka upya nenosiri lako, **ghairi ombi hili sasa**.";
+
+"If you didn't ask to reset your password, cancel this request now." = "Ikiwa hukuomba kuweka upya nenosiri lako, ghairi ombi hili sasa.";
+
+"Password reset requested" = "Kuweka upya nenosiri kumeombwa";
+
+"Insecure_View_line1" = "Sasa unaweza kubadilisha nenosiri lako kwa akaunti ";
+
+"You can change your password in %@." = "You can change your password in %@.";
+
+"To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "Ili kuhakikisha ni wewe kweli unayejaribu kuweka upya nenosiri lako, tunasubiri saa 72 kabla ya kuidhinisha maombi.";
+
+"Insecure_View_line2" = " kwa uhuru wakati wa ";
+
+"Insecure_View_line3" = "Tafadhali nenda kwenye kifaa ulichoingia, katika kipindi ambacho ombi lilianzishwa, ili kubadilisha nenosiri lako.";
+
+"Grace_View_Cancel_Button_CTA" = "Ghairi ombi";
+
+"Grace_View_Undefined_Time_Left" = "saa chache";
+
+"Settings_Item_Value_Grace" = "Inasubiri";
+
+"Settings_Item_Value_Expired" = "Iliyoisha muda";
+
+"Settings_Item_Value_Cancelled" = "Imeghairiwa";
+
+"Settings_Item_Value_Insecure" = "Inapatikana";
+
+"Insecure_View_Cancel_Button_CTA" = "Ghairi kuweka upya";
+
+"If you didn't ask to reset your password, **cancel this request now**." = "Ikiwa hukuomba kuweka upya nenosiri lako, **ghairi ombi hili sasa**.";
+
+"If you didn't ask to reset your password, cancel this request now." = "Ikiwa hukuomba kuweka upya nenosiri lako, ghairi ombi hili sasa.";
+
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
+
+"We received a password reset request for %@." = "We received a password reset request for %@.";
+
+"Password reset cancelled" = "Kuweka upya nenosiri kumeghairiwa";
+
+"Cancelled by the user" = "Imeghairiwa na mtumiaji";
+
+"Authenticated in another session" = "Ilithibitishwa katika kipindi kingine";
+
+"none" = "hakuna";
+
+"The account recovery process expired due to inaction" = "Mchakato wa kurejesha akaunti uliisha muda kwa sababu ya kutochukua hatua";
+
+"If you never made a password reset request, someone else could have access to your account. **Change your password now**" = "Ikiwa hukuomba kuweka upya nenosiri, mtu mwingine anaweza kufikia akaunti yako. **Badilisha nenosiri lako sasa**";
+
+"If you never made a password reset request, someone else could have access to your account. Change your password now" = "Ikiwa hukuomba kuweka upya nenosiri, mtu mwingine anaweza kufikia akaunti yako. Badilisha nenosiri lako sasa";
+
+"The account recovery process expired due to inaction" = "Mchakato wa kurejesha akaunti uliisha muda kwa sababu ya kutochukua hatua";
+
+"Recovery process not started" = "Mchakato wa kurejesha haujaanza";
+
+"Currently there is no account recovery in process. Please go to a session on the web application to recover your password." = "Kwa sasa hakuna mchakato wa kurejesha akaunti unaoendelea. Tafadhali nenda kwenye kipindi katika programu tumizi ya wavuti ili kurejesha nenosiri lako.";
+
+"You can now reset your password" = "Sasa unaweza kuweka upya nenosiri lako";
+
+"Reset available until %@." = "Reset available until %@.";
+
+"Change device to continue" = "Badilisha kifaa ili uendelee";
+
+"To reset your password, go back to your active session on **the originating device**." = "Ili kuweka upya nenosiri lako, rudi kwenye kipindi chako kinachoendelea kwenye **kifaa kilichoanzisha ombi**.";
+
+"To reset your password, go back to your active session on the originating device." = "Ili kuweka upya nenosiri lako, rudi kwenye kipindi chako kinachoendelea kwenye kifaa kilichoanzisha ombi.";
+
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";

@@ -1,0 +1,493 @@
+"Privacy by default" = "Faragha kwa chaguo-msingi";
+
+"Proton address required" = "Anwani ya Proton inahitajika";
+
+"Update required" = "Usasishaji unahitajika";
+
+"Please enter your Proton Account password." = "Tafadhali weka nenosiri la Akaunti yako ya Proton.";
+
+"OK" = "Sawa";
+
+"Help" = "Usaidizi";
+
+"Continue" = "Endelea";
+
+"Password" = "Nenosiri";
+
+"The Proton servers are unreachable. It might be caused by wrong network configuration, Proton servers not working or Proton servers being blocked" = "Seva za Proton hazipatikani. Huenda sababu ni mpangilio mbovu wa mtandao, seva za Proton kutofanya kazi au seva za Proton kuzuiwa.";
+
+"Search country" = "Tafuta nchi";
+
+"Code sent to %@" = "Code sent to %@";
+
+"Request new code?" = "Omba msimbo mpya?";
+
+"Resend" = "Tuma tena";
+
+"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
+
+"Request new code" = "Omba msimbo mpya";
+
+"Enter your Proton Account details." = "Weka maelezo ya Akaunti yako ya Proton.";
+
+"Email or username" = "Barua pepe au jina la mtumiaji";
+
+"Sign in" = "Ingia";
+
+"Sign in with password" = "Ingia kwa nenosiri";
+
+"Sign in with SSO" = "Ingia kwa SSO";
+
+"Sign in with a QR code" = "Ingia kwa msimbo wa QR";
+
+"Sign in to your organization" = "Ingia kwenye shirika lako";
+
+"Create an account" = "Fungua akaunti";
+
+"How can we help?" = "Tunaweza kukusaidia vipi?";
+
+"Forgot username" = "Umesahau jina la mtumiaji";
+
+"Forgot password" = "Umesahau nenosiri";
+
+"Other sign-in issues" = "Matatizo mengine ya kuingia";
+
+"Customer support" = "Huduma kwa wateja";
+
+"Still need help? Contact us directly." = "Bado unahitaji usaidizi? Wasiliana nasi moja kwa moja.";
+
+"Please enter your Proton Account email or username." = "Tafadhali weka barua pepe ya Akaunti yako ya Proton au jina la mtumiaji.";
+
+"Complete Setup" = "Kamilisha usanidi";
+
+"Your account is missing keys, please sign in on web to automatically generate required keys. Once you have signed in on web, please return to the app and sign in." = "Akaunti yako haina funguo. Tafadhali ingia kwenye wavuti ili funguo zinazohitajika zitengenezwe kiotomatiki. Baada ya kuingia kwenye wavuti, tafadhali rudi kwenye programu na uingie.";
+
+"Account setup required" = "Usanidi wa akaunti unahitajika";
+
+"Incorrect mailbox password" = "Nenosiri la kisanduku cha barua si sahihi";
+
+"Your session has expired. Please log in again." = "Kipindi chako kimeisha muda. Tafadhali ingia tena.";
+
+"Proton address required" = "Anwani ya Proton inahitajika";
+
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
+
+"Username" = "Jina la mtumiaji";
+
+"Please enter a username." = "Tafadhali weka jina la mtumiaji.";
+
+"Unlock your mailbox" = "Fungua kisanduku chako cha barua";
+
+"Mailbox password" = "Nenosiri la kisanduku cha barua";
+
+"Unlock" = "Fungua";
+
+"Forgot password" = "Umesahau nenosiri";
+
+"Two-factor authentication" = "Uthibitishaji wa vipengele viwili";
+
+"Authenticate" = "Thibitisha";
+
+"Two-factor code" = "Msimbo wa vipengele viwili";
+
+"Recovery code" = "Msimbo wa urejeshaji";
+
+"Use recovery code" = "Tumia msimbo wa urejeshaji";
+
+"Use two-factor code" = "Tumia msimbo wa vipengele viwili";
+
+"Enter the 6-digit code." = "Weka msimbo wa tarakimu 6.";
+
+"Enter an 8-character recovery code." = "Weka msimbo wa urejeshaji wa herufi 8.";
+
+"Learn more" = "Pata maelezo zaidi";
+
+"Change your password" = "Badilisha nenosiri lako";
+
+"Change password" = "Badilisha nenosiri";
+
+"To use the Proton app as a member of an organization, you first need to change your password by signing into Proton through a browser." = "Ili kutumia programu ya Proton kama mwanachama wa shirika, unahitaji kwanza kubadilisha nenosiri lako kwa kuingia Proton kupitia kivinjari.";
+
+"Error occured" = "Hitilafu imetokea.";
+
+"Create your Proton Account" = "Unda akaunti yako ya Proton";
+
+"One account for all Proton services." = "Akaunti moja kwa huduma zote za Proton.";
+
+"Next" = "Ifuatayo";
+
+"Use your current email instead" = "Tumia barua pepe yako ya sasa badala yake";
+
+"Create a secure Proton Mail address instead" = "Unda anwani salama ya Proton Mail badala yake";
+
+"Email" = "Barua pepe";
+
+"Create your password" = "Unda nenosiri lako";
+
+"Password must contain at least 8 characters" = "Nenosiri lazima liwe na angalau herufi 8.";
+
+"Repeat password" = "Rudia nenosiri";
+
+"Domain" = "Kikoa";
+
+"Set recovery method" = "Weka njia ya urejeshaji";
+
+"Set recovery method (optional)" = "Weka njia ya urejeshaji (hiari)";
+
+"We will send recovery instructions to this email or phone number if you get locked out of your account." = "Tutatuma maagizo ya urejeshaji kwenye barua pepe hii au namba ya simu ikiwa hutoweza kuingia kwenye akaunti yako.";
+
+"Email" = "Barua pepe";
+
+"Phone" = "Simu";
+
+"Recovery email" = "Barua pepe ya urejeshaji";
+
+"Recovery phone number" = "Namba ya simu ya urejeshaji";
+
+"By clicking Next, you agree with Proton's Terms and Conditions" = "Kwa kubofya Ifuatayo, unakubali Sheria na Masharti ya Proton.";
+
+"By clicking Next, you agree with Proton's Terms and Conditions and Privacy Policy" = "Kwa kubofya Ifuatayo, unakubali Sheria na Masharti ya Proton na Sera ya Faragha.";
+
+"Terms and Conditions" = "Sheria na Masharti";
+
+"Privacy Policy" = "Sera ya Faragha";
+
+"Skip" = "Ruka";
+
+"Skip recovery method?" = "Ruka njia ya urejeshaji?";
+
+"A recovery method will help you access your account in case you forget your password or get locked out of your account." = "Njia ya urejeshaji itakusaidia kufikia akaunti yako ikiwa utasahau nenosiri lako au hutoweza kuingia kwenye akaunti yako.";
+
+"Set recovery method" = "Weka njia ya urejeshaji";
+
+"Your account is being created" = "Akaunti yako inaundwa.";
+
+"This should take no more than a minute." = "Hii inapaswa kuchukua si zaidi ya dakika moja.";
+
+"Creating your account" = "Inaunda akaunti yako";
+
+"Generating your address" = "Inatengeneza anwani yako";
+
+"Securing your account" = "Inalinda akaunti yako";
+
+"Verifying your payment" = "Inathibitisha malipo yako";
+
+"Account verification" = "Uthibitishaji wa akaunti";
+
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:";
+
+"Verification code" = "Msimbo wa uthibitishaji";
+
+"Enter the 6-digit code." = "Weka msimbo wa tarakimu 6.";
+
+"Did not receive a code?" = "Hukupokea msimbo?";
+
+"Terms and Conditions" = "Sheria na Masharti";
+
+"Privacy Policy" = "Sera ya Faragha";
+
+"Invalid token request" = "Ombi la tokeni batili";
+
+"Invalid token error" = "Hitilafu ya tokeni batili";
+
+"Create user failed" = "Mtumiaji hakuweza kuundwa.";
+
+"Invalid hashed password" = "Nenosiri lililoheshiwa batili";
+
+"Password can not be empty.\nPlease try again." = "Nenosiri haliwezi kuwa tupu.\nTafadhali jaribu tena.";
+
+"Passwords do not match.\nPlease try again." = "Manenosiri hayafanani.\nTafadhali jaribu tena.";
+
+"Email address already used." = "Anwani ya barua pepe tayari inatumika.";
+
+"Please ask your admin to configure your sub-user." = "Tafadhali mwombe msimamizi wako amsanidi mtumiaji mdogo wako.";
+
+"Would you like to receive a new verification code or use an alternate email address?" = "Je, ungependa kupokea msimbo mpya wa uthibitishaji au kutumia anwani nyingine ya barua pepe?";
+
+"Change email address" = "Badilisha anwani ya barua pepe";
+
+"Congratulations" = "Hongera";
+
+"Your Proton Free account was successfully created." = "Akaunti yako ya Proton Free imeundwa.";
+
+"Proton Free" = "Proton Free";
+
+"Your payment was confirmed and your %@ account successfully created." = "Your payment was confirmed and your %@ account successfully created.";
+
+"Your Proton account was successfully created." = "Akaunti yako ya Proton imeundwa.";
+
+"Enjoy the world of privacy." = "Furahia ulimwengu wa faragha.";
+
+"Cancel" = "Ghairi";
+
+"Sign in" = "Ingia";
+
+"Troubleshoot" = "Tatua matatizo";
+
+"Please choose how you want to confirm your identity." = "Tafadhali chagua jinsi unavyotaka kuthibitisha utambulisho wako.";
+
+"One-time code" = "Msimbo wa mara moja";
+
+"Security key" = "Funguo ya usalama";
+
+"Two-Factor Authentication" = "Uthibitishaji wa vipengele viwili";
+
+"Present a security key linked to your Proton Account." = "Wasilisha funguo ya usalama iliyounganishwa na akaunti yako ya Proton.";
+
+"Learn more" = "Pata maelezo zaidi";
+
+"Invalid state. Please quit the app and try again in a few minutes." = "Hali batili. Tafadhali toka kwenye programu na ujaribu tena baada ya dakika chache.";
+
+"There was a problem reading your security key." = "Kulikuwa na tatizo wakati wa kusoma funguo yako ya usalama.";
+
+"We received an authorization from a type we don't support yet." = "Tumepokea idhini kutoka kwa aina ambayo hatuiunga mkono bado.";
+
+"Fetching your security keys details" = "Inaleta maelezo ya funguo zako za usalama";
+
+"You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "Bado huna funguo za usalama zilizosajiliwa katika akaunti yako. Tafadhali tembelea sehemu ya mipangilio kwenye tovuti yetu ili kuongeza funguo za usalama.";
+
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
+
+"These are the security keys registered to your account" = "Hizi ni funguo za usalama zilizosajiliwa katika akaunti yako";
+
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
+
+"Security Keys" = "Funguo za usalama";
+
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
+
+"Unexpected FIDO2 signature." = "Saini ya FIDO2 isiyotarajiwa.";
+
+"We could not initiate the Secure Password update connection. Please try again." = "Hatukuweza kuanzisha muunganisho wa kusasisha nenosiri salama. Tafadhali jaribu tena.";
+
+"Join %@" = "Join %@";
+
+"%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
+
+"Continue" = "Endelea";
+
+"Set a backup password to continue. This password will allow you to sign in and recover your data if you get locked out of your Proton Account, so make sure to keep it somewhere safe." = "Weka nenosiri mbadala ili kuendelea. Nenosiri hili litakuwezesha kuingia na kurejesha data yako ikiwa utafungiwa nje ya akaunti yako ya Proton, kwa hivyo hakikisha unaliweka mahali salama.";
+
+"Backup password" = "Nenosiri mbadala";
+
+"Repeat backup password" = "Rudia nenosiri mbadala";
+
+"Password cannot be empty" = "Nenosiri haliwezi kuwa tupu";
+
+"Password must contain at least 8 characters" = "Nenosiri lazima liwe na angalau herufi 8.";
+
+"Password doesn't match" = "Nenosiri halilingani";
+
+"Sign-in requested on another device. Was it you?" = "Kuingia kumeombwa kwenye kifaa kingine. Ni wewe?";
+
+"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
+
+"Confirmation code" = "Msimbo wa uthibitisho";
+
+"If you didn't make this request, cancel it now." = "Ikiwa hukuomba ombi hili, lighairi sasa.";
+
+"Yes, it was me" = "Ndiyo, ni mimi";
+
+"No, it wasn't me" = "Hapana, si mimi";
+
+"Share the confirmation code with your administrator" = "Shiriki msimbo wa uthibitisho na msimamizi wako";
+
+"Approve the sign-in from another device" = "Idhinisha kuingia kutoka kwenye kifaa kingine";
+
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
+
+"To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "Ili kuhakikisha kwamba ni wewe kweli unajaribu kuingia katika akaunti yako, angalia msimbo wa uthibitisho na uidhinishe ombi hilo kutoka kwenye kifaa kingine.";
+
+"Use backup password instead" = "Tumia nenosiri mbadala";
+
+"Ask administrator for help" = "Omba msaada kwa msimamizi";
+
+"Devices available:" = "Vifaa vinavyopatikana:";
+
+"Operation couldn't be completed. Please try again." = "Operesheni haikuweza kukamilika. Tafadhali jaribu tena.";
+
+"Enter your backup password" = "Weka nenosiri lako mbadala";
+
+"To make sure it’s really you trying to sign-in, please enter your backup password." = "Ili kuhakikisha kwamba ni wewe kweli unajaribu kuingia, tafadhali weka nenosiri lako mbadala.";
+
+"Access granted" = "Ufikiaji umeruhusiwa";
+
+"Access denied" = "Ufikiaji umekataliwa";
+
+"For your security, you have been signed out of all your other active devices. Before accessing your account, you’ll need to enter a new backup password." = "Kwa usalama wako, umetolewa kwenye vifaa vyako vingine vyote vinavyotumika. Kabla ya kufikia akaunti yako, utahitaji kuweka nenosiri jipya mbadala.";
+
+"Contact your administrator if the problem persists." = "Wasiliana na msimamizi wako ikiwa tatizo litaendelea.";
+
+"Back to sign-in" = "Rudi kwenye kuingia";
+
+"Ask your administrator for access?" = "Omba ufikiaji kwa msimamizi wako?";
+
+"This will sign you out of your other devices and you will have to create a new backup password." = "Hii itakutolea kwenye vifaa vyako vingine na utalazimika kuunda nenosiri jipya mbadala.";
+
+"Grant access to user?" = "Mpe mtumiaji ufikiaji?";
+
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
+
+"Grant access" = "Ruhusu ufikiaji";
+
+"Deny access" = "Nyima ufikiaji";
+
+"Signing you in" = "Inakuingiza";
+
+"to your organization" = "katika shirika lako";
+
+"Sign in with single sign-on" = "Ingia kwa mfumo mmoja wa kuingia (SSO)";
+
+"Your organization uses SSO. Continue to sign in with your third-party SSO provider." = "Shirika lako linatumia SSO. Endelea kuingia kwa mtoa huduma wa SSO wa mhusika mwingine.";
+
+"Unknown" = "Haijulikani";
+
+"Set backup password" = "Weka nenosiri mbadala";
+
+"Email is invalid" = "Barua pepe si sahihi.";
+
+"Please enter your Proton Account email." = "Tafadhali weka barua pepe ya Akaunti yako ya Proton.";
+
+"Password not valid" = "Nenosiri si sahihi.";
+
+"Passphrase not found" = "Kaulisiri haikupatikana.";
+
+"Open the Proton app on your phone" = "Fungua programu ya Proton kwenye simu yako";
+
+"Tap into Settings, then tap Sign in to another device" = "Gusa Mipangilio, kisha gusa Ingia kwenye kifaa kingine";
+
+"Tap Scan QR code" = "Gusa Changanua msimbo wa QR";
+
+"Scan this code with your phone camera to sign in instantly." = "Changanua msimbo huu kwa kamera ya simu yako ili uingie mara moja.";
+
+"Sign in to another device" = "Ingia kwenye kifaa kingine";
+
+"Sign in with your QR code" = "Ingia kwa msimbo wako wa QR";
+
+"Use this device to scan the QR code displayed on the device you want to sign in to. Both devices will stay active." = "Tumia kifaa hiki kuchanganua msimbo wa QR unaoonyeshwa kwenye kifaa unachotaka kuingia. Vifaa vyote viwili vitabaki hai.";
+
+"To access the QR code, tap the **Sign in with QR code** button on the sign-in screen." = "Ili kufikia msimbo wa QR, gusa kitufe cha **Ingia kwa msimbo wa QR** kwenye skrini ya kuingia.";
+
+"Watch out for messages that contain a QR code. Never scan a QR code from a website or a person you don't trust." = "Jihadhari na jumbe zilizo na msimbo wa QR. Kamwe usichanganue msimbo wa QR kutoka kwenye tovuti au kwa mtu usiyemwamini.";
+
+"Proton will never ask you to scan a QR code that does not come from the domain **proton.me**." = "Proton haitakuomba kamwe kuchanganua msimbo wa QR usiotoka kwenye kikoa **proton.me**.";
+
+"Scan QR code" = "Changanua msimbo wa QR";
+
+"Authenticate to access the QR code scanner" = "Thibitisha ili kufikia kichanganuzi cha msimbo wa QR";
+
+"Place QR code within the square" = "Weka msimbo wa QR ndani ya mraba";
+
+"Verifying..." = "Inathibitisha...";
+
+"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
+
+"You're signed in" = "Umeingia";
+
+"Got it" = "Nimeelewa";
+
+"Code not recognized. Try again." = "Msimbo hautambuliki. Jaribu tena.";
+
+"Tip: Never scan a QR code from a website or a person you don’t trust. Proton will never ask you to scan a QR code that doesn’t come from the domain account.proton.me." = "Kidokezo: Kamwe usichanganue msimbo wa QR kutoka kwenye tovuti au kwa mtu usiyemwamini. Proton haitakuomba kamwe kuchanganua msimbo wa QR usiotoka kwenye kikoa account.proton.me.";
+
+"Camera Access Denied." = "Ufikiaji wa kamera umenyimwa.";
+
+"The permission to use the Camera is off. Please enable it from the Settings." = "Ruhusa ya kutumia kamera imezimwa. Tafadhali iwashe kutoka kwenye Mipangilio.";
+
+"Go to Settings" = "Nenda kwenye Mipangilio";
+
+"to Proton %@" = "to Proton %@";
+
+"Something went wrong" = "Hitilafu fulani imetokea";
+
+"We couldn't sign you in. Please scan a new QR code to try again." = "Hatukuweza kukuingiza. Tafadhali changanua msimbo mpya wa QR ili ujaribu tena.";
+
+"We couldn't sign you in. Please sign in with your password." = "Hatukuweza kukuingiza. Tafadhali ingia kwa nenosiri lako.";
+
+"New QR code" = "Msimbo mpya wa QR";
+
+"Allow access to camera" = "Ruhusu ufikiaji wa kamera";
+
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
+
+"You're always in control: You can change this anytime in your device settings." = "Una udhibiti kila wakati: Unaweza kubadilisha hili wakati wowote katika mipangilio ya kifaa chako.";
+
+"Settings" = "Mipangilio";
+
+"We couldn't load the QR code" = "Hatukuweza kupakia msimbo wa QR";
+
+"Retry" = "Jaribu tena";
+
+"Welcome to Proton VPN" = "Karibu Proton VPN";
+
+"Browse privately, access blocked content, and enjoy digital freedom." = "Vinjari kwa faragha, fikia maudhui yaliyozuiliwa, na ufurahie uhuru wa kidijitali.";
+
+"Certified no-logs VPN" = "VPN iliyothibitishwa isiyohifadhi kumbukumbu";
+
+"Continue as guest" = "Endelea kama mgeni";
+
+"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@).";
+
+"Tap **Scan QR code**" = "Gusa **Changanua msimbo wa QR**";
+
+"Tap into **Settings**, then tap **Sign in to another device**" = "Gusa **Mipangilio**, kisha gusa **Ingia kwenye kifaa kingine**";
+
+"Password must contain:" = "Nenosiri lazima liwe na:";
+
+"Access shared" = "Fikia vilivyoshirikiwa";
+
+"Back to settings" = "Rudi kwenye mipangilio";
+
+"How to sign in using another device" = "Jinsi ya kuingia kwa kutumia kifaa kingine";
+
+"Get another device that’s signed in to your Proton Account" = "Pata kifaa kingine kilichoingia kwenye akaunti yako ya Proton";
+
+"Using that device, open any Proton app and select **Settings**" = "Kwa kutumia kifaa hicho, fungua programu yoyote ya Proton na uteue **Mipangilio**";
+
+"Select **Sign in on another device → Scan QR code**" = "Teua **Ingia kwenye kifaa kingine → Changanua msimbo wa QR**";
+
+"Scan the code to sign in" = "Changanua msimbo ili uingie";
+
+"We couldn't sign you in" = "Hatukuweza kukuingiza";
+
+"Try generating a new QR code." = "Jaribu kutengeneza msimbo mpya wa QR.";
+
+"Generate QR code" = "Tengeneza msimbo wa QR";
+
+"Please try another sign in method." = "Tafadhali jaribu njia nyingine ya kuingia.";
+
+"Sign in on another device" = "Ingia kwenye kifaa kingine";
+
+"How to sign in with QR code" = "Jinsi ya kuingia kwa msimbo wa QR";
+
+"Allow camera access" = "Ruhusu ufikiaji wa kamera";
+
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
+
+"Position QR code inside the square" = "Weka msimbo wa QR ndani ya mraba";
+
+"Sign in with QR code" = "Ingia kwa msimbo wa QR";
+
+"Open any Proton app on the device you want to sign in to" = "Fungua programu yoyote ya Proton kwenye kifaa unachotaka kuingia";
+
+"On the sign-in screen, select **Forgot password** or **Trouble signing in?** (on mobile apps, select **Help**)" = "Kwenye skrini ya kuingia, teua **Umesahau nenosiri** au **Una shida kuingia?** (kwenye programu za simu, teua **Usaidizi**)";
+
+"Select **Sign in with QR code**. A QR code will appear." = "Teua **Ingia kwa msimbo wa QR**. Msimbo wa QR utaonekana.";
+
+"On this device, press **Scan QR code** and scan the code." = "Kwenye kifaa hiki, gusa **Changanua msimbo wa QR** na uchanganue msimbo.";
+
+"Security tips" = "Vidokezo vya usalama";
+
+"Be cautious of messages with QR codes. Only scan a code if you trust the source." = "Kuwa mwangalifu na jumbe zilizo na misimbo ya QR. Changanua msimbo tu ikiwa chanzo kinachoaminiwa.";
+
+"Proton will never contact you unexpectedly asking you to sign in with a QR code." = "Proton haitawasiliana nawe bila kutarajia kukuuliza uingie kwa msimbo wa QR.";
+
+"Proton will never ask you to scan a QR code that’s not from **https://proton.me** or an official Proton app." = "Proton haitakuuliza kamwe uchanganue msimbo wa QR usiotoka kwenye **https://proton.me** au programu rasmi ya Proton.";
+
+"Learn more" = "Pata maelezo zaidi";
+
+"**Security tips**" = "**Vidokezo vya usalama**";
+
+"SSO configuration error" = "Hitilafu ya mpangilio wa SSO";
+
+"Failed to obtain SSO response token" = "Haikuweza kupata tokeni ya majibu ya SSO";

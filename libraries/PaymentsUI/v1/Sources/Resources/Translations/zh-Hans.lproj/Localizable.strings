@@ -16,19 +16,19 @@
 
 "You cannot manage subscriptions inside the mobile application." = "您无法在移动应用内管理订阅。";
 
-"Your plan will automatically renew on %@" = "您的套餐将于 %@ 自动更新。";
+"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
 
-"Current plan will expire on %@" = "当前套餐将于 %@ 到期";
+"Current plan will expire on %@" = "Current plan will expire on %@";
 
 "Contact an administrator to make changes to your Proton subscription." = "请联系管理员更改您的 Proton 订阅。";
 
-"%1$@ of %2$@" = "已使用 %1$@，共 %2$@";
+"%1$@ of %2$@" = "%1$@ of %2$@";
 
-"%@ storage" = "%@ 存储空间";
+"%@ storage" = "%@ storage";
 
-"%@ storage / user" = "%@ 存储空间/用户";
+"%@ storage / user" = "%@ storage / user";
 
-"for %@" = "适用于 %@";
+"for %@" = "for %@";
 
 "Custom email addresses" = "自定义邮箱地址";
 
@@ -80,7 +80,7 @@
 
 "Unlimited folders, labels, and filters" = "不限量文件夹、标签和筛选规则";
 
-"Up to %@ storage" = "最高 %@ 存储空间";
+"Up to %@ storage" = "Up to %@ storage";
 
 "Free VPN on a single device" = "在单个设备上免费使用 VPN";
 
@@ -96,13 +96,13 @@
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "开通 %@";
+"Get %@" = "Get %@";
 
 "Get Proton for free" = "免费注册 Proton";
 
 "Extend subscription" = "延长订阅";
 
-"%@ of %@" = "已使用 %@，共 %@";
+"%@ of %@" = "%@ of %@";
 
 "Connection issues" = "连接失败";
 

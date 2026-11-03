@@ -16,19 +16,19 @@
 
 "You cannot manage subscriptions inside the mobile application." = "Не можна керувати передплатами в програмі для мобільних пристроїв.";
 
-"Your plan will automatically renew on %@" = "Ваш тарифний план автоматично поновиться %@";
+"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
 
-"Current plan will expire on %@" = "Поточний тарифний план завершиться %@";
+"Current plan will expire on %@" = "Current plan will expire on %@";
 
 "Contact an administrator to make changes to your Proton subscription." = "Зверніться до адміністратора для зміни вашої передплати Proton.";
 
-"%1$@ of %2$@" = "%1$@ з %2$@";
+"%1$@ of %2$@" = "%1$@ of %2$@";
 
-"%@ storage" = "%@ сховища";
+"%@ storage" = "%@ storage";
 
-"%@ storage / user" = "%@ сховища на користувача";
+"%@ storage / user" = "%@ storage / user";
 
-"for %@" = "за %@";
+"for %@" = "for %@";
 
 "Custom email addresses" = "Власні адреси е-пошти";
 
@@ -80,7 +80,7 @@
 
 "Unlimited folders, labels, and filters" = "Необмежена кількість тек, міток і фільтрів";
 
-"Up to %@ storage" = "До %@ сховища";
+"Up to %@ storage" = "Up to %@ storage";
 
 "Free VPN on a single device" = "Безплатна VPN для одного пристрою";
 
@@ -96,13 +96,13 @@
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "Отримати %@";
+"Get %@" = "Get %@";
 
 "Get Proton for free" = "Отримати Proton безплатно";
 
 "Extend subscription" = "Продовжити передплату";
 
-"%@ of %@" = "%@ з %@";
+"%@ of %@" = "%@ of %@";
 
 "Connection issues" = "Проблеми зі з'єднанням";
 

@@ -1,0 +1,47 @@
+"Contact customer support" = "Kàn sí ẹ̀ka àtìlẹ́yìn oníbàárà";
+
+"Failed to get list of available products from App Store." = "A kò lè gba àkọsílẹ̀ àwọn ọjà tí ó wà ní App Store.";
+
+"Purchase is not possible." = "Kò ṣeé ṣe láti rà á.";
+
+"Apple informed us you've upgraded the service plan, but some technical data was missing. Please fill in the bug report and our customer support team will contact you." = "Apple sọ fún wa pé ẹ ti gbé ètò iṣẹ́ yín ga, ṣùgbọ́n àwọn dátà ìmọ̀ ẹ̀rọ kan kò sí. Ẹ kún fọ́ọ̀mù ìjábọ̀ àṣìṣe, ẹ̀ka àtìlẹ́yìn oníbàárà wa yóò sì kàn sí yín.";
+
+"Apple informed us you've upgraded the service plan, but we detected you have logged out of the account since then." = "Apple sọ fún wa pé ẹ ti gbé ètò iṣẹ́ yín ga, ṣùgbọ́n a ṣàkíyèsí pé ẹ ti jáde kúrò nínú àkántì náà láti ìgbà náà.";
+
+"It wasn't possible to match your purchased App Store product to any products on our server. Please fill in the bug report and our customer support team will contact you." = "Kò ṣeé ṣe láti so ọjà App Store tí ẹ rà pọ̀ mọ́ ọjà kankan lórí sáfà wa. Ẹ kún fọ́ọ̀mù ìjábọ̀ àṣìṣe, ẹ̀ka àtìlẹ́yìn oníbàárà wa yóò sì kàn sí yín.";
+
+"Please log in to the Proton Mail account you're upgrading the service plan for so we can complete the purchase." = "Ẹ wọlé sí àkántì Proton Mail tí ẹ ń gbé ètò iṣẹ́ rẹ̀ ga kí a lè parí ìrajà náà.";
+
+"Apple informed us they could not process the purchase." = "Apple sọ fún wa pé àwọn kò lè ṣe ìrajà náà.";
+
+"We have successfully activated your subscription. Please relaunch the app to start using your new service plan." = "A ti mú ìforúkọsílẹ̀ yín ṣiṣẹ́. Ẹ tún áàpù náà ṣí láti bẹ̀rẹ̀ sí í lo ètò iṣẹ́ tuntun yín.";
+
+"Please unlock the app to proceed with your service plan activation" = "Ẹ ṣí áàpù náà láti tẹ̀síwájú pẹ̀lú ìmúṣiṣẹ́ ètò iṣẹ́ yín.";
+
+"Please log in to the Proton Mail account you're upgrading the service plan for so we can complete the service plan activation." = "Ẹ wọlé sí àkántì Proton Mail tí ẹ ń gbé ètò iṣẹ́ rẹ̀ ga kí a lè parí ìmúṣiṣẹ́ ètò iṣẹ́ náà.";
+
+"Wrong payment token status. Please relaunch the app. If error persists, contact support." = "Ipò àmì ìwọlé ìsanwó kò tọ́. Ẹ tún áàpù náà ṣí. Tí àṣìṣe náà bá ń bá a lọ, ẹ kàn sí ẹ̀ka àtìlẹ́yìn.";
+
+"Do you want to activate the purchase for %@ address?" = "Do you want to activate the purchase for %@ address?";
+
+"Yes, activate it for " = "Bẹ́ẹ̀ ni, mú un ṣiṣẹ́ fún ";
+
+"No, for another Proton Mail account" = "Rárá, fún àkántì Proton Mail mìíràn";
+
+"We were unable to upgrade your account to the plan you selected, so we added your payment as credits to your account. For more information and to complete your upgrade, please contact Support." = "A kò lè gbé àkántì yín ga sí ètò tí ẹ yàn, nítorí náà a ti fi ìsanwó yín kún àkántì yín gẹ́gẹ́ bí krẹ́díìtì. Fún àlàyé síi àti láti parí ìgbéga yín, ẹ kàn sí ẹ̀ka àtìlẹ́yìn.";
+
+"Contact Support" = "Kàn sí ẹ̀ka àtìlẹ́yìn";
+
+"Dismiss" = "Pa á tì";
+
+"Payment failed" = "A kò lè ṣe ìsanwó náà";
+
+"You have successfully registered but your payment was not processed. To resend your payment information, click Retry. You will only be charged once. If the problem persists, please contact customer support." = "Ẹ ti forúkọ sílẹ̀, ṣùgbọ́n a kò lè ṣe ìsanwó yín. Láti tún àlàyé ìsanwó yín fi ránṣẹ́, ẹ tẹ Tún gbìyànjú. Ẹ̀ẹ̀kan ṣoṣo ni a ó gba owó lọ́wọ́ yín. Tí ìṣòro náà bá ń bá a lọ, jọ̀wọ́ ẹ kàn sí ẹ̀ka àtìlẹ́yìn oníbàárà.";
+
+"Retry" = "Tún gbìyànjú";
+
+"OK" = "Ó dára";
+
+"The Proton servers are unreachable. It might be caused by wrong network configuration, Proton servers not working or Proton servers being blocked" = "A kò lè dé àwọn sáfà Proton. Ó lè jẹ́ nítorí ìṣètò nẹ́tíwọ́ọ̀kì tí kò tọ́, àwọn sáfà Proton tí kò ṣiṣẹ́, tàbí àwọn sáfà Proton tí a dínà.";
+
+"The signed-in Apple account already purchased this item." = "Àkántì Apple tí ó ti wọlé ti ra nǹkan yìí tẹ́lẹ̀.";

@@ -16,19 +16,19 @@
 
 "You cannot manage subscriptions inside the mobile application." = "Hindi mo mapamamahalaan ang mga subscription sa loob ng mobile application.";
 
-"Your plan will automatically renew on %@" = "Awtomatikong magre-renew ang plan mo sa %@.";
+"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
 
-"Current plan will expire on %@" = "Mag-e-expire ang kasalukuyang plan sa %@.";
+"Current plan will expire on %@" = "Current plan will expire on %@";
 
 "Contact an administrator to make changes to your Proton subscription." = "Makipag-ugnayan sa administrator para baguhin ang subscription mo sa Proton.";
 
-"%1$@ of %2$@" = "%1$@ ng %2$@";
+"%1$@ of %2$@" = "%1$@ of %2$@";
 
 "%@ storage" = "%@ storage";
 
 "%@ storage / user" = "%@ storage / user";
 
-"for %@" = "para sa %@";
+"for %@" = "for %@";
 
 "Custom email addresses" = "Mga custom na email address";
 
@@ -80,7 +80,7 @@
 
 "Unlimited folders, labels, and filters" = "Unlimited na folder, label at filter";
 
-"Up to %@ storage" = "Hanggang %@ na storage";
+"Up to %@ storage" = "Up to %@ storage";
 
 "Free VPN on a single device" = "Libreng VPN sa isang device";
 
@@ -96,13 +96,13 @@
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "Kunin ang %@";
+"Get %@" = "Get %@";
 
 "Get Proton for free" = "Kunin ang Proton nang libre";
 
 "Extend subscription" = "Pahabain ang subscription";
 
-"%@ of %@" = "%@ ng %@";
+"%@ of %@" = "%@ of %@";
 
 "Connection issues" = "Mga isyu sa koneksyon";
 

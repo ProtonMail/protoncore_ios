@@ -1,0 +1,135 @@
+"OK" = "ٹھیک ہے";
+
+"Cancel" = "منسوخ کریں";
+
+"Warning" = "انتباہ";
+
+"Select a plan" = "پلان منتخب کریں";
+
+"Current plan" = "موجودہ پلان";
+
+"Subscription" = "سبسکرپشن";
+
+"Upgrade your plan" = "اپنا پلان اپ گریڈ کریں";
+
+"Only annual subscriptions without auto-renewal are available inside the mobile app." = "موبائل ایپ میں صرف سالانہ سبسکرپشنز دستیاب ہیں جن کی خودکار تجدید نہیں ہوتی۔";
+
+"You cannot manage subscriptions inside the mobile application." = "موبائل ایپلیکیشن میں سبسکرپشنز کا نظم نہیں کیا جا سکتا۔";
+
+"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
+
+"Current plan will expire on %@" = "Current plan will expire on %@";
+
+"Contact an administrator to make changes to your Proton subscription." = "اپنی Proton سبسکرپشن میں تبدیلیاں کرنے کے لیے کسی منتظم سے رابطہ کریں۔";
+
+"%1$@ of %2$@" = "%1$@ of %2$@";
+
+"%@ storage" = "%@ storage";
+
+"%@ storage / user" = "%@ storage / user";
+
+"for %@" = "for %@";
+
+"Custom email addresses" = "حسب ضرورت ای میل پتے";
+
+"Priority customer support" = "ترجیحی کسٹمر سپورٹ";
+
+"Adblocker (NetShield)" = "ایڈ بلاکر (NetShield)";
+
+"Streaming service support" = "اسٹریمنگ سروس سپورٹ";
+
+"High speed" = "تیز رفتار";
+
+"Highest speed" = "انتہائی تیز رفتار";
+
+"Multi-user support" = "کثیر صارف تعاون";
+
+"The basic for private and secure communications." = "نجی اور محفوظ مواصلات کے لیے بنیادی پلان۔";
+
+"Full-featured mailbox with advanced protection." = "جدید تحفظ کے ساتھ مکمل خصوصیات والا میل باکس۔";
+
+"Limited time offer" = "محدود وقت کی پیشکش";
+
+"Complete payment?" = "ادائیگی مکمل کریں؟";
+
+"A purchase for a Proton Bundle plan has already been initiated. Press continue to complete the payment processing and create your account" = "Proton بنڈل پلان کی خریداری پہلے ہی شروع ہو چکی ہے۔ ادائیگی کا عمل مکمل کرنے اور اپنا اکاؤنٹ بنانے کے لیے جاری رکھیں دبائیں۔";
+
+"Complete payment" = "ادائیگی مکمل کریں";
+
+"The account setup process could not be finalized due to an unexpected error.\nPlease try again." = "غیر متوقع نقص کے باعث اکاؤنٹ کے سیٹ اپ کا عمل مکمل نہیں ہو سکا۔\nدوبارہ کوشش کریں۔";
+
+"The IAP purchase process has started. Please follow Apple's instructions to either complete or cancel the purchase." = "IAP خریداری کا عمل شروع ہو چکا ہے۔ خریداری مکمل کرنے یا منسوخ کرنے کے لیے براہِ کرم Apple کی ہدایات پر عمل کریں۔";
+
+"In app payments are temporarily unavailable." = "ایپ میں ادائیگیاں عارضی طور پر دستیاب نہیں ہیں۔";
+
+"One plan for all Proton services" = "تمام Proton سروسز کے لیے ایک پلان";
+
+"The no-cost starter account designed to empower everyone with privacy by default." = "بلا لاگت ابتدائی اکاؤنٹ، جو بطور ڈیفالٹ سب کو رازداری کے ساتھ بااختیار بنانے کے لیے بنایا گیا ہے۔";
+
+"The privacy-first email and calendar solution for your everyday communication needs." = "آپ کی روزمرہ مواصلاتی ضروریات کے لیے رازداری کو اولیت دینے والا ای میل اور کیلنڈر حل۔";
+
+"Your privacy and security are our priority." = "آپ کی رازداری اور سلامتی ہماری ترجیح ہے۔";
+
+"The storage-focused plan with 200 GB of cloud storage to keep your files private." = "اسٹوریج پر مبنی پلان جس میں 200 GB کلاؤڈ اسٹوریج شامل ہے تاکہ آپ کی فائلیں نجی رہیں۔";
+
+"The ultimate privacy pack with access to all premium Proton services." = "تمام پریمیم Proton سروسز تک رسائی کے ساتھ اعلیٰ ترین رازداری پیک۔";
+
+"Only non-renewing annual subscriptions are available via this app" = "اس ایپ کے ذریعے صرف ایسی سالانہ سبسکرپشنز دستیاب ہیں جن کی تجدید نہیں ہوتی۔";
+
+"Your subscription cannot be managed inside the mobile app." = "آپ کی سبسکرپشن کا نظم موبائل ایپ کے اندر نہیں کیا جا سکتا۔";
+
+"Unlimited folders, labels, and filters" = "لامحدود فولڈرز، لیبلز اور فلٹرز";
+
+"Up to %@ storage" = "Up to %@ storage";
+
+"Free VPN on a single device" = "ایک ہی ڈیوائس پر مفت VPN";
+
+"Highest VPN speed" = "VPN کی انتہائی تیز رفتار";
+
+"Built-in ad-blocker (NetShield)" = "بلٹ اِن ایڈ بلاکر (NetShield)";
+
+"Access to streaming services globally" = "دنیا بھر میں اسٹریمنگ سروسز تک رسائی";
+
+"Secure Core servers" = "Secure Core سرورز";
+
+"TOR over VPN" = "Tor over VPN";
+
+"P2P/BitTorrent" = "P2P/BitTorrent";
+
+"Get %@" = "Get %@";
+
+"Get Proton for free" = "Proton مفت حاصل کریں";
+
+"Extend subscription" = "سبسکرپشن میں توسیع کریں";
+
+"%@ of %@" = "%@ of %@";
+
+"Connection issues" = "کنکشن کے مسائل";
+
+"Check your internet connection" = "انٹرنیٹ کنکشن چیک کریں۔";
+
+"Strict no-logs policy" = "سخت نو لاگز پالیسی";
+
+"Plan successfully upgraded" = "پلان اپ گریڈ ہو گیا۔";
+
+"Integrated 2FA authenticator" = "مربوط 2FA آتھنٹیکیٹر";
+
+"Priority support" = "ترجیحی سپورٹ";
+
+"Unlimited devices" = "لامحدود ڈیوائسز";
+
+"Unlimited email aliases" = "لامحدود ای میل ایلیاس";
+
+"Unlimited logins and notes" = "لامحدود لاگ ان اور نوٹس";
+
+"Custom fields" = "حسب ضرورت فیلڈز";
+
+"For next-level password management and identity protection." = "پاس ورڈ کے نظم اور شناخت کے تحفظ کو اگلی سطح پر لے جانے کے لیے۔";
+
+"Pay monthly" = "ماہانہ ادائیگی کریں";
+
+"Pay annually" = "سالانہ ادائیگی کریں";
+
+"Pay every two years" = "ہر دو سال بعد ادائیگی کریں";
+
+"Free" = "Free";

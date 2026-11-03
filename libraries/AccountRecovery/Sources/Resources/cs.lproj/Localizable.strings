@@ -6,9 +6,9 @@
 
 "Grace_View_Title" = "Reset hesla";
 
-"We received a password reset request for **%@**." = "Obdrželi jsme žádost o reset hesla pro **%@**";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
 
-"We received a password reset request for %@." = "Obdrželi jsme žádost o reset hesla pro %@";
+"We received a password reset request for %@." = "We received a password reset request for %@";
 
 "If you didn't ask to reset your password, **cancel this request now**." = "Pokud jste o reset hesla nepožádali, **tento požadavek nyní zrušte**.";
 
@@ -18,7 +18,7 @@
 
 "Insecure_View_line1" = "Nyní můžete změnit své heslo k účtu ";
 
-"You can change your password in %@." = "Své heslo můžete změnit za %@.";
+"You can change your password in %@." = "You can change your password in %@.";
 
 "To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "Abychom měli jistotu, že se o reset hesla pokoušíte skutečně vy, počkáme před schválením požadavku 72 hodin.";
 
@@ -44,9 +44,9 @@
 
 "If you didn't ask to reset your password, cancel this request now." = "Pokud jste o reset hesla nepožádali, tento požadavek nyní zrušte.";
 
-"We received a password reset request for **%@**." = "Obdrželi jsme žádost o reset hesla pro **%@**.";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
 
-"We received a password reset request for %@." = "Obdrželi jsme žádost o reset hesla pro %@.";
+"We received a password reset request for %@." = "We received a password reset request for %@.";
 
 "Password reset cancelled" = "Reset hesla zrušen";
 
@@ -70,7 +70,7 @@
 
 "You can now reset your password" = "Nyní můžete resetovat své heslo";
 
-"Reset available until %@." = "Reset je možný do %@.";
+"Reset available until %@." = "Reset available until %@.";
 
 "Change device to continue" = "Změňte zařízení pro pokračování";
 
@@ -78,4 +78,4 @@
 
 "To reset your password, go back to your active session on the originating device." = "Chcete-li resetovat heslo, vraťte se k aktivní relaci na původním zařízení.";
 
-"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "Pro reset hesla máte %@.\nJe třeba to provést na zařízení a v prohlížeči, ze kterého jste podali požadavek o reset hesla.\nPokud jste o reset hesla nepožádali, požadavek nyní zrušte.";
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";

@@ -1,0 +1,493 @@
+"Privacy by default" = "Privasi secara lalai";
+
+"Proton address required" = "Alamat Proton diperlukan";
+
+"Update required" = "Kemas kini diperlukan";
+
+"Please enter your Proton Account password." = "Masukkan kata laluan akaun Proton anda.";
+
+"OK" = "OK";
+
+"Help" = "Bantuan";
+
+"Continue" = "Teruskan";
+
+"Password" = "Kata laluan";
+
+"The Proton servers are unreachable. It might be caused by wrong network configuration, Proton servers not working or Proton servers being blocked" = "Pelayan Proton tidak dapat dihubungi. Ini mungkin disebabkan oleh konfigurasi rangkaian yang salah, pelayan Proton tidak berfungsi atau pelayan Proton disekat";
+
+"Search country" = "Cari negara";
+
+"Code sent to %@" = "Code sent to %@";
+
+"Request new code?" = "Minta kod baharu?";
+
+"Resend" = "Hantar semula";
+
+"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
+
+"Request new code" = "Minta kod baharu";
+
+"Enter your Proton Account details." = "Masukkan butiran akaun Proton anda.";
+
+"Email or username" = "E-mel atau nama pengguna";
+
+"Sign in" = "Log masuk";
+
+"Sign in with password" = "Log masuk dengan kata laluan";
+
+"Sign in with SSO" = "Log masuk dengan SSO";
+
+"Sign in with a QR code" = "Log masuk dengan kod QR";
+
+"Sign in to your organization" = "Log masuk ke organisasi anda";
+
+"Create an account" = "Cipta akaun";
+
+"How can we help?" = "Bagaimana kami boleh membantu?";
+
+"Forgot username" = "Lupa nama pengguna";
+
+"Forgot password" = "Lupa kata laluan";
+
+"Other sign-in issues" = "Masalah log masuk lain";
+
+"Customer support" = "Sokongan pelanggan";
+
+"Still need help? Contact us directly." = "Masih memerlukan bantuan? Hubungi kami secara terus.";
+
+"Please enter your Proton Account email or username." = "Masukkan e-mel atau nama pengguna akaun Proton anda.";
+
+"Complete Setup" = "Lengkapkan persediaan";
+
+"Your account is missing keys, please sign in on web to automatically generate required keys. Once you have signed in on web, please return to the app and sign in." = "Akaun anda kekurangan kunci, sila log masuk di web untuk menjana kunci yang diperlukan secara automatik. Selepas log masuk di web, sila kembali ke apl dan log masuk.";
+
+"Account setup required" = "Persediaan akaun diperlukan";
+
+"Incorrect mailbox password" = "Kata laluan peti mel tidak betul";
+
+"Your session has expired. Please log in again." = "Sesi anda telah luput. Sila log masuk lagi.";
+
+"Proton address required" = "Alamat Proton diperlukan";
+
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
+
+"Username" = "Nama pengguna";
+
+"Please enter a username." = "Masukkan nama pengguna.";
+
+"Unlock your mailbox" = "Buka kunci peti mel";
+
+"Mailbox password" = "Kata laluan peti mel";
+
+"Unlock" = "Buka kunci";
+
+"Forgot password" = "Lupa kata laluan";
+
+"Two-factor authentication" = "Pengesahan dua faktor";
+
+"Authenticate" = "Sahkan";
+
+"Two-factor code" = "Kod dua faktor";
+
+"Recovery code" = "Kod pemulihan";
+
+"Use recovery code" = "Gunakan kod pemulihan";
+
+"Use two-factor code" = "Gunakan kod dua faktor";
+
+"Enter the 6-digit code." = "Masukkan kod 6 digit.";
+
+"Enter an 8-character recovery code." = "Masukkan kod pemulihan 8 aksara.";
+
+"Learn more" = "Ketahui lebih lanjut";
+
+"Change your password" = "Tukar kata laluan anda";
+
+"Change password" = "Tukar kata laluan";
+
+"To use the Proton app as a member of an organization, you first need to change your password by signing into Proton through a browser." = "Untuk menggunakan apl Proton sebagai ahli organisasi, anda perlu menukar kata laluan terlebih dahulu dengan log masuk ke Proton melalui pelayar.";
+
+"Error occured" = "Ralat berlaku";
+
+"Create your Proton Account" = "Cipta akaun Proton anda";
+
+"One account for all Proton services." = "Satu akaun untuk semua perkhidmatan Proton.";
+
+"Next" = "Seterusnya";
+
+"Use your current email instead" = "Guna e-mel semasa anda";
+
+"Create a secure Proton Mail address instead" = "Cipta alamat Proton Mail yang selamat";
+
+"Email" = "E-mel";
+
+"Create your password" = "Cipta kata laluan anda";
+
+"Password must contain at least 8 characters" = "Kata laluan mesti mengandungi sekurang-kurangnya 8 aksara";
+
+"Repeat password" = "Ulang kata laluan";
+
+"Domain" = "Domain";
+
+"Set recovery method" = "Tetapkan kaedah pemulihan";
+
+"Set recovery method (optional)" = "Tetapkan kaedah pemulihan (pilihan)";
+
+"We will send recovery instructions to this email or phone number if you get locked out of your account." = "Kami akan menghantar arahan pemulihan ke e-mel atau nombor telefon ini jika anda terkunci daripada akaun anda.";
+
+"Email" = "E-mel";
+
+"Phone" = "Telefon";
+
+"Recovery email" = "E-mel pemulihan";
+
+"Recovery phone number" = "Nombor telefon pemulihan";
+
+"By clicking Next, you agree with Proton's Terms and Conditions" = "Dengan mengklik Seterusnya, anda bersetuju dengan Terma dan Syarat Proton";
+
+"By clicking Next, you agree with Proton's Terms and Conditions and Privacy Policy" = "Dengan mengklik Seterusnya, anda bersetuju dengan Terma dan Syarat serta Dasar Privasi Proton";
+
+"Terms and Conditions" = "Terma dan Syarat";
+
+"Privacy Policy" = "Dasar Privasi";
+
+"Skip" = "Langkau";
+
+"Skip recovery method?" = "Langkau kaedah pemulihan?";
+
+"A recovery method will help you access your account in case you forget your password or get locked out of your account." = "Kaedah pemulihan akan membantu anda mengakses akaun anda jika anda terlupa kata laluan atau terkunci daripada akaun anda.";
+
+"Set recovery method" = "Tetapkan kaedah pemulihan";
+
+"Your account is being created" = "Akaun anda sedang dicipta";
+
+"This should take no more than a minute." = "Ini sepatutnya mengambil masa tidak lebih daripada satu minit.";
+
+"Creating your account" = "Mencipta akaun anda";
+
+"Generating your address" = "Menjana alamat anda";
+
+"Securing your account" = "Melindungi akaun anda";
+
+"Verifying your payment" = "Mengesahkan pembayaran anda";
+
+"Account verification" = "Pengesahan akaun";
+
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:";
+
+"Verification code" = "Kod pengesahan";
+
+"Enter the 6-digit code." = "Masukkan kod 6 digit.";
+
+"Did not receive a code?" = "Tidak menerima kod?";
+
+"Terms and Conditions" = "Terma dan Syarat";
+
+"Privacy Policy" = "Dasar Privasi";
+
+"Invalid token request" = "Permintaan token tidak sah";
+
+"Invalid token error" = "Ralat token tidak sah";
+
+"Create user failed" = "Pengguna tidak dapat dicipta";
+
+"Invalid hashed password" = "Kata laluan tercincang tidak sah";
+
+"Password can not be empty.\nPlease try again." = "Kata laluan tidak boleh kosong.\nCuba lagi.";
+
+"Passwords do not match.\nPlease try again." = "Kata laluan tidak sepadan.\nCuba lagi.";
+
+"Email address already used." = "Alamat e-mel sudah digunakan.";
+
+"Please ask your admin to configure your sub-user." = "Sila minta pentadbir anda mengkonfigurasi sub-pengguna anda.";
+
+"Would you like to receive a new verification code or use an alternate email address?" = "Adakah anda ingin menerima kod pengesahan baharu atau menggunakan alamat e-mel alternatif?";
+
+"Change email address" = "Tukar alamat e-mel";
+
+"Congratulations" = "Tahniah";
+
+"Your Proton Free account was successfully created." = "Akaun Proton Free anda telah dicipta.";
+
+"Proton Free" = "Proton Free";
+
+"Your payment was confirmed and your %@ account successfully created." = "Your payment was confirmed and your %@ account successfully created.";
+
+"Your Proton account was successfully created." = "Akaun Proton anda telah dicipta.";
+
+"Enjoy the world of privacy." = "Nikmati dunia privasi.";
+
+"Cancel" = "Batal";
+
+"Sign in" = "Log masuk";
+
+"Troubleshoot" = "Selesaikan masalah";
+
+"Please choose how you want to confirm your identity." = "Sila pilih cara anda ingin sahkan identiti anda.";
+
+"One-time code" = "Kod sekali guna";
+
+"Security key" = "Kunci keselamatan";
+
+"Two-Factor Authentication" = "Pengesahan Dua Faktor";
+
+"Present a security key linked to your Proton Account." = "Kemukakan kunci keselamatan yang dipautkan pada Akaun Proton anda.";
+
+"Learn more" = "Ketahui lebih lanjut";
+
+"Invalid state. Please quit the app and try again in a few minutes." = "Keadaan tidak sah. Sila keluar daripada apl dan cuba lagi dalam beberapa minit.";
+
+"There was a problem reading your security key." = "Berlaku masalah semasa membaca kunci keselamatan anda.";
+
+"We received an authorization from a type we don't support yet." = "Kami menerima kebenaran daripada jenis yang belum kami sokong.";
+
+"Fetching your security keys details" = "Sedang mengambil butiran kunci keselamatan anda";
+
+"You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "Anda belum mempunyai sebarang kunci keselamatan yang didaftarkan dalam akaun anda. Sila lawati bahagian tetapan di tapak web kami untuk menambah kunci keselamatan.";
+
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
+
+"These are the security keys registered to your account" = "Ini ialah kunci keselamatan yang didaftarkan pada akaun anda";
+
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
+
+"Security Keys" = "Kunci Keselamatan";
+
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
+
+"Unexpected FIDO2 signature." = "Tandatangan FIDO2 tidak dijangka.";
+
+"We could not initiate the Secure Password update connection. Please try again." = "Kami tidak dapat memulakan sambungan kemas kini Kata Laluan Selamat. Sila cuba lagi.";
+
+"Join %@" = "Join %@";
+
+"%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
+
+"Continue" = "Teruskan";
+
+"Set a backup password to continue. This password will allow you to sign in and recover your data if you get locked out of your Proton Account, so make sure to keep it somewhere safe." = "Tetapkan kata laluan sandaran untuk teruskan. Kata laluan ini membolehkan anda log masuk dan memulihkan data anda jika anda terkunci keluar daripada Akaun Proton, jadi pastikan anda menyimpannya di tempat yang selamat.";
+
+"Backup password" = "Kata laluan sandaran";
+
+"Repeat backup password" = "Ulang kata laluan sandaran";
+
+"Password cannot be empty" = "Kata laluan tidak boleh kosong";
+
+"Password must contain at least 8 characters" = "Kata laluan mesti mengandungi sekurang-kurangnya 8 aksara";
+
+"Password doesn't match" = "Kata laluan tidak sepadan";
+
+"Sign-in requested on another device. Was it you?" = "Log masuk diminta pada peranti lain. Adakah anda?";
+
+"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
+
+"Confirmation code" = "Kod pengesahan";
+
+"If you didn't make this request, cancel it now." = "Jika anda tidak membuat permintaan ini, batalkannya sekarang.";
+
+"Yes, it was me" = "Ya, itu saya";
+
+"No, it wasn't me" = "Tidak, bukan saya";
+
+"Share the confirmation code with your administrator" = "Kongsi kod pengesahan dengan pentadbir anda";
+
+"Approve the sign-in from another device" = "Luluskan log masuk daripada peranti lain";
+
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
+
+"To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "Untuk memastikan benar-benar anda yang cuba log masuk ke akaun anda, semak kod pengesahan dan luluskan permintaan daripada peranti lain.";
+
+"Use backup password instead" = "Guna kata laluan sandaran sebaliknya";
+
+"Ask administrator for help" = "Minta bantuan pentadbir";
+
+"Devices available:" = "Peranti tersedia:";
+
+"Operation couldn't be completed. Please try again." = "Operasi tidak dapat diselesaikan. Sila cuba lagi.";
+
+"Enter your backup password" = "Masukkan kata laluan sandaran anda";
+
+"To make sure it’s really you trying to sign-in, please enter your backup password." = "Untuk memastikan benar-benar anda yang cuba log masuk, sila masukkan kata laluan sandaran anda.";
+
+"Access granted" = "Akses diberikan";
+
+"Access denied" = "Akses dinafikan";
+
+"For your security, you have been signed out of all your other active devices. Before accessing your account, you’ll need to enter a new backup password." = "Demi keselamatan anda, anda telah dilog keluar daripada semua peranti aktif anda yang lain. Sebelum mengakses akaun anda, anda perlu memasukkan kata laluan sandaran baharu.";
+
+"Contact your administrator if the problem persists." = "Hubungi pentadbir anda jika masalah berterusan.";
+
+"Back to sign-in" = "Kembali ke log masuk";
+
+"Ask your administrator for access?" = "Minta akses daripada pentadbir anda?";
+
+"This will sign you out of your other devices and you will have to create a new backup password." = "Ini akan melog keluar anda daripada peranti anda yang lain dan anda perlu mencipta kata laluan sandaran baharu.";
+
+"Grant access to user?" = "Berikan akses kepada pengguna?";
+
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
+
+"Grant access" = "Berikan akses";
+
+"Deny access" = "Nafikan akses";
+
+"Signing you in" = "Sedang melog masuk anda";
+
+"to your organization" = "ke organisasi anda";
+
+"Sign in with single sign-on" = "Log masuk dengan log masuk tunggal";
+
+"Your organization uses SSO. Continue to sign in with your third-party SSO provider." = "Organisasi anda menggunakan SSO. Teruskan log masuk dengan penyedia SSO pihak ketiga anda.";
+
+"Unknown" = "Tidak diketahui";
+
+"Set backup password" = "Tetapkan kata laluan sandaran";
+
+"Email is invalid" = "E-mel tidak sah";
+
+"Please enter your Proton Account email." = "Masukkan e-mel Akaun Proton anda.";
+
+"Password not valid" = "Kata laluan tidak sah";
+
+"Passphrase not found" = "Frasa laluan tidak ditemui";
+
+"Open the Proton app on your phone" = "Buka apl Proton pada telefon anda";
+
+"Tap into Settings, then tap Sign in to another device" = "Ketik Tetapan, kemudian ketik Log masuk ke peranti lain";
+
+"Tap Scan QR code" = "Ketik Imbas kod QR";
+
+"Scan this code with your phone camera to sign in instantly." = "Imbas kod ini dengan kamera telefon anda untuk log masuk dengan segera.";
+
+"Sign in to another device" = "Log masuk ke peranti lain";
+
+"Sign in with your QR code" = "Log masuk dengan kod QR anda";
+
+"Use this device to scan the QR code displayed on the device you want to sign in to. Both devices will stay active." = "Gunakan peranti ini untuk mengimbas kod QR yang dipaparkan pada peranti yang anda ingin log masuk. Kedua-dua peranti akan kekal aktif.";
+
+"To access the QR code, tap the **Sign in with QR code** button on the sign-in screen." = "Untuk mengakses kod QR, ketik butang **Log masuk dengan kod QR** pada skrin log masuk.";
+
+"Watch out for messages that contain a QR code. Never scan a QR code from a website or a person you don't trust." = "Berhati-hati dengan mesej yang mengandungi kod QR. Jangan sekali-kali mengimbas kod QR daripada tapak web atau orang yang anda tidak percayai.";
+
+"Proton will never ask you to scan a QR code that does not come from the domain **proton.me**." = "Proton tidak akan sekali-kali meminta anda mengimbas kod QR yang bukan daripada domain **proton.me**.";
+
+"Scan QR code" = "Imbas kod QR";
+
+"Authenticate to access the QR code scanner" = "Sahkan identiti untuk mengakses pengimbas kod QR";
+
+"Place QR code within the square" = "Letakkan kod QR di dalam segi empat sama";
+
+"Verifying..." = "Mengesahkan...";
+
+"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
+
+"You're signed in" = "Anda telah log masuk";
+
+"Got it" = "Faham";
+
+"Code not recognized. Try again." = "Kod tidak dikenali. Cuba lagi.";
+
+"Tip: Never scan a QR code from a website or a person you don’t trust. Proton will never ask you to scan a QR code that doesn’t come from the domain account.proton.me." = "Petua: Jangan sekali-kali mengimbas kod QR daripada tapak web atau orang yang anda tidak percayai. Proton tidak akan sekali-kali meminta anda mengimbas kod QR yang bukan daripada domain account.proton.me.";
+
+"Camera Access Denied." = "Akses kamera dinafikan.";
+
+"The permission to use the Camera is off. Please enable it from the Settings." = "Kebenaran untuk menggunakan kamera dimatikan. Sila dayakannya dalam Tetapan.";
+
+"Go to Settings" = "Pergi ke Tetapan";
+
+"to Proton %@" = "to Proton %@";
+
+"Something went wrong" = "Sesuatu masalah telah berlaku";
+
+"We couldn't sign you in. Please scan a new QR code to try again." = "Kami tidak dapat melog masuk anda. Sila imbas kod QR baharu untuk cuba lagi.";
+
+"We couldn't sign you in. Please sign in with your password." = "Kami tidak dapat melog masuk anda. Sila log masuk dengan kata laluan anda.";
+
+"New QR code" = "Kod QR baharu";
+
+"Allow access to camera" = "Benarkan akses kepada kamera";
+
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
+
+"You're always in control: You can change this anytime in your device settings." = "Anda sentiasa memegang kawalan: Anda boleh mengubahnya pada bila-bila masa dalam tetapan peranti anda.";
+
+"Settings" = "Tetapan";
+
+"We couldn't load the QR code" = "Kami tidak dapat memuatkan kod QR";
+
+"Retry" = "Cuba lagi";
+
+"Welcome to Proton VPN" = "Selamat datang ke Proton VPN";
+
+"Browse privately, access blocked content, and enjoy digital freedom." = "Layari secara peribadi, akses kandungan yang disekat dan nikmati kebebasan digital.";
+
+"Certified no-logs VPN" = "VPN tanpa log yang diperakui";
+
+"Continue as guest" = "Teruskan sebagai tetamu";
+
+"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@).";
+
+"Tap **Scan QR code**" = "Ketik **Imbas kod QR**";
+
+"Tap into **Settings**, then tap **Sign in to another device**" = "Ketik **Tetapan**, kemudian ketik **Log masuk pada peranti lain**";
+
+"Password must contain:" = "Kata laluan mesti mengandungi:";
+
+"Access shared" = "Akses dikongsi";
+
+"Back to settings" = "Kembali ke tetapan";
+
+"How to sign in using another device" = "Cara log masuk menggunakan peranti lain";
+
+"Get another device that’s signed in to your Proton Account" = "Dapatkan peranti lain yang telah log masuk ke Akaun Proton anda";
+
+"Using that device, open any Proton app and select **Settings**" = "Dengan menggunakan peranti itu, buka mana-mana apl Proton dan pilih **Tetapan**";
+
+"Select **Sign in on another device → Scan QR code**" = "Pilih **Log masuk pada peranti lain → Imbas kod QR**";
+
+"Scan the code to sign in" = "Imbas kod untuk log masuk";
+
+"We couldn't sign you in" = "Kami tidak dapat melog masuk anda";
+
+"Try generating a new QR code." = "Cuba jana kod QR baharu.";
+
+"Generate QR code" = "Jana kod QR";
+
+"Please try another sign in method." = "Sila cuba kaedah log masuk yang lain.";
+
+"Sign in on another device" = "Log masuk pada peranti lain";
+
+"How to sign in with QR code" = "Cara log masuk dengan kod QR";
+
+"Allow camera access" = "Benarkan akses kamera";
+
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
+
+"Position QR code inside the square" = "Letakkan kod QR di dalam segi empat sama";
+
+"Sign in with QR code" = "Log masuk dengan kod QR";
+
+"Open any Proton app on the device you want to sign in to" = "Buka mana-mana apl Proton pada peranti yang anda ingin log masuk";
+
+"On the sign-in screen, select **Forgot password** or **Trouble signing in?** (on mobile apps, select **Help**)" = "Pada skrin log masuk, pilih **Lupa kata laluan** atau **Masalah log masuk?** (pada apl mudah alih, pilih **Bantuan**)";
+
+"Select **Sign in with QR code**. A QR code will appear." = "Pilih **Log masuk dengan kod QR**. Kod QR akan muncul.";
+
+"On this device, press **Scan QR code** and scan the code." = "Pada peranti ini, tekan **Imbas kod QR** dan imbas kod itu.";
+
+"Security tips" = "Petua keselamatan";
+
+"Be cautious of messages with QR codes. Only scan a code if you trust the source." = "Berhati-hati dengan mesej yang mengandungi kod QR. Imbas kod hanya jika anda mempercayai sumber itu.";
+
+"Proton will never contact you unexpectedly asking you to sign in with a QR code." = "Proton tidak akan menghubungi anda secara tiba-tiba untuk meminta anda log masuk dengan kod QR.";
+
+"Proton will never ask you to scan a QR code that’s not from **https://proton.me** or an official Proton app." = "Proton tidak akan meminta anda mengimbas kod QR yang bukan daripada **https://proton.me** atau apl rasmi Proton.";
+
+"Learn more" = "Ketahui lebih lanjut";
+
+"**Security tips**" = "**Petua keselamatan**";
+
+"SSO configuration error" = "Ralat konfigurasi SSO";
+
+"Failed to obtain SSO response token" = "Token respons SSO tidak dapat diperoleh";

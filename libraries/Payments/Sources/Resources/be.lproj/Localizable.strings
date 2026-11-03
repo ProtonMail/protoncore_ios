@@ -22,7 +22,7 @@
 
 "Wrong payment token status. Please relaunch the app. If error persists, contact support." = "Няправільны статус плацежнага токена. Перазапусціце праграму. Звярніцеся ў службу падтрымкі кліентаў, калі праблема застанецца.";
 
-"Do you want to activate the purchase for %@ address?" = "Вы хочаце актываваць пакупку для адраса %@?";
+"Do you want to activate the purchase for %@ address?" = "Do you want to activate the purchase for %@ address?";
 
 "Yes, activate it for " = "Так, актываваць для ";
 

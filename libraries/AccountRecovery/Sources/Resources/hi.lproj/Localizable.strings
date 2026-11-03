@@ -6,9 +6,9 @@
 
 "Grace_View_Title" = "पासवर्ड रीसेट";
 
-"We received a password reset request for **%@**." = "**%@** के लिए पासवर्ड रीसेट का अनुरोध मिला है";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
 
-"We received a password reset request for %@." = "%@ के लिए पासवर्ड रीसेट का अनुरोध मिला है";
+"We received a password reset request for %@." = "We received a password reset request for %@";
 
 "If you didn't ask to reset your password, **cancel this request now**." = "अगर पासवर्ड रीसेट का अनुरोध आपने नहीं किया था, तो **ये अनुरोध अभी रद्द करें**।";
 
@@ -18,7 +18,7 @@
 
 "Insecure_View_line1" = "अब खाते का पासवर्ड बदल सकते हैं ";
 
-"You can change your password in %@." = "%@ में पासवर्ड बदला जा सकता है।";
+"You can change your password in %@." = "You can change your password in %@.";
 
 "To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "ये पक्का करने के लिए कि पासवर्ड रीसेट का अनुरोध सच में आपका ही है, हम अनुरोध मंज़ूर करने से पहले 72 घंटे इंतज़ार करते हैं।";
 
@@ -44,9 +44,9 @@
 
 "If you didn't ask to reset your password, cancel this request now." = "अगर पासवर्ड रीसेट का अनुरोध आपने नहीं किया था, तो ये अनुरोध अभी रद्द करें।";
 
-"We received a password reset request for **%@**." = "**%@** के लिए पासवर्ड रीसेट का अनुरोध मिला है।";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
 
-"We received a password reset request for %@." = "%@ के लिए पासवर्ड रीसेट का अनुरोध मिला है।";
+"We received a password reset request for %@." = "We received a password reset request for %@.";
 
 "Password reset cancelled" = "पासवर्ड रीसेट रद्द किया गया";
 
@@ -70,7 +70,7 @@
 
 "You can now reset your password" = "अब पासवर्ड रीसेट किया जा सकता है";
 
-"Reset available until %@." = "रीसेट %@ तक उपलब्ध है।";
+"Reset available until %@." = "Reset available until %@.";
 
 "Change device to continue" = "जारी रखने के लिए डिवाइस बदलें";
 
@@ -78,4 +78,4 @@
 
 "To reset your password, go back to your active session on the originating device." = "पासवर्ड रीसेट करने के लिए, जिस डिवाइस से अनुरोध किया गया था, उस पर अपने सक्रिय सत्र में वापस जाएं।";
 
-"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "पासवर्ड रीसेट करने के लिए आपके पास %@ का समय है।\nये उसी डिवाइस और ब्राउज़र पर करना होगा जिससे पासवर्ड रीसेट का अनुरोध किया गया था।\nअगर पासवर्ड रीसेट का अनुरोध आपने नहीं किया था, तो अभी अनुरोध रद्द करें।";
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";

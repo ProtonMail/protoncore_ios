@@ -16,19 +16,19 @@
 
 "You cannot manage subscriptions inside the mobile application." = "मोबाइल एप्लीकेशन में सदस्यताएं मैनेज नहीं की जा सकतीं।";
 
-"Your plan will automatically renew on %@" = "आपका प्लान %@ को अपनेआप रिन्यू हो जाएगा";
+"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
 
-"Current plan will expire on %@" = "वर्तमान प्लान %@ को एक्सपायर हो जाएगा";
+"Current plan will expire on %@" = "Current plan will expire on %@";
 
 "Contact an administrator to make changes to your Proton subscription." = "अपनी Proton सदस्यता में बदलाव करने के लिए किसी एडमिन से संपर्क करें।";
 
-"%1$@ of %2$@" = "%2$@ में से %1$@";
+"%1$@ of %2$@" = "%1$@ of %2$@";
 
-"%@ storage" = "%@ स्टोरेज";
+"%@ storage" = "%@ storage";
 
-"%@ storage / user" = "%@ स्टोरेज / यूज़र";
+"%@ storage / user" = "%@ storage / user";
 
-"for %@" = "%@ के लिए";
+"for %@" = "for %@";
 
 "Custom email addresses" = "कस्टम ईमेल पते";
 
@@ -80,7 +80,7 @@
 
 "Unlimited folders, labels, and filters" = "असीमित फोल्डर, लेबल और फिल्टर";
 
-"Up to %@ storage" = "%@ तक स्टोरेज";
+"Up to %@ storage" = "Up to %@ storage";
 
 "Free VPN on a single device" = "एक ही डिवाइस पर मुफ्त VPN";
 
@@ -96,13 +96,13 @@
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "%@ पाएं";
+"Get %@" = "Get %@";
 
 "Get Proton for free" = "Proton मुफ्त में ले";
 
 "Extend subscription" = "सदस्यता बढ़ाएं";
 
-"%@ of %@" = "%@ में से %@";
+"%@ of %@" = "%@ of %@";
 
 "Connection issues" = "कनेक्शन की समस्याएं";
 

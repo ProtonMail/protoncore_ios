@@ -6,9 +6,9 @@
 
 "Grace_View_Title" = "პაროლის ჩამოყრა";
 
-"We received a password reset request for **%@**." = "ჩვენ მივიღეთ პაროლის ჩამოყრის მოთხოვნა **%@**-ისთვის";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
 
-"We received a password reset request for %@." = "ჩვენ მივიღეთ პაროლის ჩამოყრის მოთხოვნა %@-ისთვის";
+"We received a password reset request for %@." = "We received a password reset request for %@";
 
 "If you didn't ask to reset your password, **cancel this request now**." = "თუ პაროლის ჩამოყრა არ მოგითხოვიათ, **გააუქმეთ ეს მოთხოვნა ახლავე**.";
 
@@ -18,7 +18,7 @@
 
 "Insecure_View_line1" = "ახლა შეგიძლიათ შეცვალოთ თქვენი პაროლი ანგარიშისთვის ";
 
-"You can change your password in %@." = "პაროლის შეცვლა შეგიძლიათ %@-ში.";
+"You can change your password in %@." = "You can change your password in %@.";
 
 "To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "იმისათვის, რომ დავრწმუნდეთ, რომ ნამდვილად თქვენ ცდილობთ პაროლის ჩამოყრას, ჩვენ მოთხოვნების დადასტურებამდე 72 საათს ვიცდით.";
 
@@ -44,9 +44,9 @@
 
 "If you didn't ask to reset your password, cancel this request now." = "თუ პაროლის ჩამოყრა არ მოგითხოვიათ, გააუქმეთ ეს მოთხოვნა ახლავე.";
 
-"We received a password reset request for **%@**." = "ჩვენ მივიღეთ პაროლის ჩამოყრის მოთხოვნა **%@**-ისთვის.";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
 
-"We received a password reset request for %@." = "ჩვენ მივიღეთ პაროლის ჩამოყრის მოთხოვნა %@-ისთვის.";
+"We received a password reset request for %@." = "We received a password reset request for %@.";
 
 "Password reset cancelled" = "პაროლის ჩამოყრა გაუქმდა";
 
@@ -70,7 +70,7 @@
 
 "You can now reset your password" = "ახლა შეგიძლიათ თქვენი პაროლის ჩამოყრა";
 
-"Reset available until %@." = "ჩამოყრა ხელმისაწვდომია %@-მდე.";
+"Reset available until %@." = "Reset available until %@.";
 
 "Change device to continue" = "გასაგრძელებლად შეცვალეთ მოწყობილობა";
 
@@ -78,4 +78,4 @@
 
 "To reset your password, go back to your active session on the originating device." = "პაროლის ჩამოსაყრელად დაბრუნდით უკან წყარო მოწყობილობის აქტიურ სესიაზე.";
 
-"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "გაქვთ %@, რომ ჩამოყაროთ თქვენი პაროლი.\nსაჭიროა, ეს გააკეთოთ მოწყობილობაზე, ან ბრაუზერში, რომლიდანაც პაროლის ჩამოყრის მოთხოვნა გააგზავნეთ.\nთუ პაროლის ჩამოყრა თქვენ არ მოგითხოვიათ, გააუქმეთ ეს მოთხოვნა ახლავე.";
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";

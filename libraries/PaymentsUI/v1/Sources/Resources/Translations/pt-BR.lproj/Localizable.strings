@@ -16,19 +16,19 @@
 
 "You cannot manage subscriptions inside the mobile application." = "Você não pode gerenciar assinaturas no aplicativo para dispositivos móveis.";
 
-"Your plan will automatically renew on %@" = "Seu plano será renovado automaticamente em %@";
+"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
 
-"Current plan will expire on %@" = "O plano atual irá expirar em %@";
+"Current plan will expire on %@" = "Current plan will expire on %@";
 
 "Contact an administrator to make changes to your Proton subscription." = "Contate um administrador para alterar sua assinatura da Proton.";
 
-"%1$@ of %2$@" = "%1$@ de %2$@";
+"%1$@ of %2$@" = "%1$@ of %2$@";
 
-"%@ storage" = "%@ de armazenamento";
+"%@ storage" = "%@ storage";
 
-"%@ storage / user" = "%@ de armazenamento / usuário";
+"%@ storage / user" = "%@ storage / user";
 
-"for %@" = "por %@";
+"for %@" = "for %@";
 
 "Custom email addresses" = "Endereços de e-mail personalizados";
 
@@ -80,7 +80,7 @@
 
 "Unlimited folders, labels, and filters" = "Pastas, marcadores e filtros ilimitados";
 
-"Up to %@ storage" = "Até %@ de armazenamento";
+"Up to %@ storage" = "Up to %@ storage";
 
 "Free VPN on a single device" = "VPN gratuita em um único dispositivo";
 
@@ -96,13 +96,13 @@
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "Obter %@";
+"Get %@" = "Get %@";
 
 "Get Proton for free" = "Obter Proton de graça";
 
 "Extend subscription" = "Estender assinatura";
 
-"%@ of %@" = "%@ de %@";
+"%@ of %@" = "%@ of %@";
 
 "Connection issues" = "Problemas com a conexão";
 

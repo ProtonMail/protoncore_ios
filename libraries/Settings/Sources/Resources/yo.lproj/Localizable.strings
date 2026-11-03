@@ -1,0 +1,39 @@
+"pmsettings-settings-title" = "Àwọn ààtò";
+
+"pmsettings-settings-app-settings-section" = "Àwọn ààtò áàpù";
+
+"pmsettings-settings-system-settings-section" = "Àwọn ààtò ẹ̀rọ";
+
+"pmsettings-settings-system-settings-language-title" = "Èdè";
+
+"pmsettings-settings-system-settings-language-description" = "Ẹ lè yan èdè tí ẹ fẹ́ nínú àwọn ààtò ẹ̀rọ yín.";
+
+"pmsettings-settings-system-settings-language-button" = "Ẹ ṣètò èdè nínú àwọn ààtò ẹ̀rọ";
+
+"pmsettings-settings-system-settings-notifications-title" = "Àwọn ìwífúnni";
+
+"pmsettings-settings-system-settings-notifications-description" = "Kàlẹ́ndà yìí lè jẹ́ kí ẹ mọ̀ nípa àwọn ìṣẹ̀lẹ̀ tí ń ṣẹlẹ̀ tàbí àwọn ìpè. Bí ẹ bá fẹ́ gba àwọn ìwífúnni tí ó ń ṣiṣẹ́ nígbà gbogbo, ẹ gbọ́dọ̀ yí àwọn ààtò ẹ̀rọ yín padà.";
+
+"pmsettings-settings-system-settings-notifications-button" = "Ẹ bójú tó àwọn ìyọ̀nda nínú àwọn ààtò ẹ̀rọ";
+
+"pmsettings-settings-about-section" = "Nípa";
+
+"pmsettings-settings-about-acknowledgements" = "Àwọn ìdúpẹ́";
+
+"pmsettings-settings-about-privacy" = "Ìlànà àṣírí";
+
+"pmsettings-settings-about-terms" = "Àwọn àdéhùn lílò";
+
+"pmsettings-settings-footer" = "App Version: %@";
+
+"Bug report" = "Ìjábọ̀ àṣìṣe";
+
+"Send report" = "Fi ìjábọ̀ ránṣẹ́";
+
+"Title" = "Àkọlé";
+
+"What went wrong" = "Kí ni ó ṣẹlẹ̀";
+
+"Please describe the problem in as much detail as you can. If there was an error message, let us know what it said. Minimum 10 characters." = "Jọ̀wọ́ ṣàpèjúwe ìṣòro náà pẹ̀lú àwọn àlàyé tí ó pọ̀ tó bí ẹ bá lè ṣe. Bí iṣẹ́-rírán àṣìṣe kan bá wà, sọ fún wa ohun tí ó sọ. Lẹ́tà 10 ni ó kéré tán.";
+
+"Your report was sent successfully" = "A ti fi ìjábọ̀ yín ránṣẹ́.";

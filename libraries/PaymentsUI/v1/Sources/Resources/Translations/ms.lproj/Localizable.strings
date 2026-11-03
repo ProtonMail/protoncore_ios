@@ -1,0 +1,135 @@
+"OK" = "OK";
+
+"Cancel" = "Batal";
+
+"Warning" = "Amaran";
+
+"Select a plan" = "Pilih pelan";
+
+"Current plan" = "Pelan semasa";
+
+"Subscription" = "Langganan";
+
+"Upgrade your plan" = "Naik taraf pelan anda";
+
+"Only annual subscriptions without auto-renewal are available inside the mobile app." = "Hanya langganan tahunan tanpa pembaharuan automatik tersedia dalam apl mudah alih.";
+
+"You cannot manage subscriptions inside the mobile application." = "Anda tidak boleh mengurus langganan dalam aplikasi mudah alih.";
+
+"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
+
+"Current plan will expire on %@" = "Current plan will expire on %@";
+
+"Contact an administrator to make changes to your Proton subscription." = "Hubungi pentadbir untuk membuat perubahan pada langganan Proton anda.";
+
+"%1$@ of %2$@" = "%1$@ of %2$@";
+
+"%@ storage" = "%@ storage";
+
+"%@ storage / user" = "%@ storage / user";
+
+"for %@" = "for %@";
+
+"Custom email addresses" = "Alamat e-mel tersuai";
+
+"Priority customer support" = "Sokongan pelanggan keutamaan";
+
+"Adblocker (NetShield)" = "Penyekat iklan (NetShield)";
+
+"Streaming service support" = "Sokongan perkhidmatan penstriman";
+
+"High speed" = "Kelajuan tinggi";
+
+"Highest speed" = "Kelajuan tertinggi";
+
+"Multi-user support" = "Sokongan berbilang pengguna";
+
+"The basic for private and secure communications." = "Asas untuk komunikasi peribadi dan selamat.";
+
+"Full-featured mailbox with advanced protection." = "Peti mel serba lengkap dengan perlindungan lanjutan.";
+
+"Limited time offer" = "Tawaran masa terhad";
+
+"Complete payment?" = "Lengkapkan pembayaran?";
+
+"A purchase for a Proton Bundle plan has already been initiated. Press continue to complete the payment processing and create your account" = "Pembelian untuk pelan pakej gabungan Proton telah dimulakan. Tekan teruskan untuk melengkapkan pemprosesan pembayaran dan mencipta akaun anda";
+
+"Complete payment" = "Lengkapkan pembayaran";
+
+"The account setup process could not be finalized due to an unexpected error.\nPlease try again." = "Proses persediaan akaun tidak dapat diselesaikan kerana ralat yang tidak dijangka.\nCuba lagi.";
+
+"The IAP purchase process has started. Please follow Apple's instructions to either complete or cancel the purchase." = "Proses pembelian IAP telah dimulakan. Sila ikut arahan Apple untuk melengkapkan atau membatalkan pembelian.";
+
+"In app payments are temporarily unavailable." = "Pembayaran dalam apl tidak tersedia buat sementara waktu.";
+
+"One plan for all Proton services" = "Satu pelan untuk semua perkhidmatan Proton";
+
+"The no-cost starter account designed to empower everyone with privacy by default." = "Akaun permulaan tanpa kos yang direka untuk memberi semua orang privasi secara lalai.";
+
+"The privacy-first email and calendar solution for your everyday communication needs." = "Penyelesaian e-mel dan kalendar yang mengutamakan privasi untuk keperluan komunikasi harian anda.";
+
+"Your privacy and security are our priority." = "Privasi dan keselamatan anda ialah keutamaan kami.";
+
+"The storage-focused plan with 200 GB of cloud storage to keep your files private." = "Pelan yang memfokuskan storan dengan 200 GB storan awan untuk memastikan fail anda kekal peribadi.";
+
+"The ultimate privacy pack with access to all premium Proton services." = "Pakej privasi terbaik dengan akses kepada semua perkhidmatan premium Proton.";
+
+"Only non-renewing annual subscriptions are available via this app" = "Hanya langganan tahunan yang tidak diperbaharu tersedia melalui apl ini";
+
+"Your subscription cannot be managed inside the mobile app." = "Langganan anda tidak boleh diurus dalam apl mudah alih.";
+
+"Unlimited folders, labels, and filters" = "Folder, label dan penapis tanpa had";
+
+"Up to %@ storage" = "Up to %@ storage";
+
+"Free VPN on a single device" = "VPN percuma pada satu peranti";
+
+"Highest VPN speed" = "Kelajuan VPN tertinggi";
+
+"Built-in ad-blocker (NetShield)" = "Penyekat iklan terbina dalam (NetShield)";
+
+"Access to streaming services globally" = "Akses kepada perkhidmatan penstriman di seluruh dunia";
+
+"Secure Core servers" = "Pelayan Secure Core";
+
+"TOR over VPN" = "Tor melalui VPN";
+
+"P2P/BitTorrent" = "P2P/BitTorrent";
+
+"Get %@" = "Get %@";
+
+"Get Proton for free" = "Dapatkan Proton secara percuma";
+
+"Extend subscription" = "Panjangkan langganan";
+
+"%@ of %@" = "%@ of %@";
+
+"Connection issues" = "Masalah sambungan";
+
+"Check your internet connection" = "Semak sambungan internet anda";
+
+"Strict no-logs policy" = "Dasar tanpa log yang ketat";
+
+"Plan successfully upgraded" = "Pelan telah dinaik taraf";
+
+"Integrated 2FA authenticator" = "Pengesah 2FA bersepadu";
+
+"Priority support" = "Sokongan keutamaan";
+
+"Unlimited devices" = "Peranti tanpa had";
+
+"Unlimited email aliases" = "Alias e-mel tanpa had";
+
+"Unlimited logins and notes" = "Log masuk dan nota tanpa had";
+
+"Custom fields" = "Medan tersuai";
+
+"For next-level password management and identity protection." = "Untuk pengurusan kata laluan dan perlindungan identiti peringkat seterusnya.";
+
+"Pay monthly" = "Bayar setiap bulan";
+
+"Pay annually" = "Bayar setiap tahun";
+
+"Pay every two years" = "Bayar setiap dua tahun";
+
+"Free" = "Free";

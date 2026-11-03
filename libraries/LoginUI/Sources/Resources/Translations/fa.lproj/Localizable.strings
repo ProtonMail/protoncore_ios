@@ -18,13 +18,13 @@
 
 "Search country" = "جستجوی کشور";
 
-"Code sent to %@" = "کد به %@ ارسال شد";
+"Code sent to %@" = "Code sent to %@";
 
 "Request new code?" = "درخواست کد جدید؟";
 
 "Resend" = "ارسال مجدد";
 
-"Get a replacement code sent to %@." = "کد جایگزین به %@ ارسال شود.";
+"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
 
 "Request new code" = "درخواست کد جدید";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "تایید ورود از دستگاهی دیگر";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "برای اینکه مطمئن شویم این خود شما هستید که وارد می‌شوید، کد اعتبارسنجی را با مدیر %@ در میان بگذارید تا ایشان درخواست مذکور را برای %@ تایید کند.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "برای اینکه مطمئن شویم این خود شما هستید که وارد اکانت‌تان می‌شوید، کد اعتبارسنجی را بررسی کرده و از طریق دستگاه دیگر این درخواست را تایید نمایید.";
 

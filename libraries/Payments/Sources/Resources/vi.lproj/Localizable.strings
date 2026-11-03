@@ -22,7 +22,7 @@
 
 "Wrong payment token status. Please relaunch the app. If error persists, contact support." = "Sai trạng thái mã thông báo thanh toán. Vui lòng khởi động lại ứng dụng. Nếu lỗi vẫn tiếp diễn, hãy liên hệ với bộ phận hỗ trợ.";
 
-"Do you want to activate the purchase for %@ address?" = "Bạn muốn thực hiện giao dịch cho địa chỉ %@?";
+"Do you want to activate the purchase for %@ address?" = "Do you want to activate the purchase for %@ address?";
 
 "Yes, activate it for " = "Có, hãy thực hiện cho ";
 

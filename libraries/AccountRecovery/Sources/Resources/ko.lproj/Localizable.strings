@@ -6,9 +6,9 @@
 
 "Grace_View_Title" = "비밀번호 재설정";
 
-"We received a password reset request for **%@**." = "**%@**에 대한 비밀번호 재설정을 요청받았습니다.";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
 
-"We received a password reset request for %@." = "%@에 대한 비밀번호 재설정을 요청받았습니다.";
+"We received a password reset request for %@." = "We received a password reset request for %@";
 
 "If you didn't ask to reset your password, **cancel this request now**." = "비밀번호 재설정을 요청하지 않으셨다면, **이 요청을 지금 취소하십시오**.";
 
@@ -18,7 +18,7 @@
 
 "Insecure_View_line1" = "해당 계정의 비밀번호를 이제 변경할 수 있습니다: ";
 
-"You can change your password in %@." = "%@ 후에 비밀번호 재설정이 가능합니다.";
+"You can change your password in %@." = "You can change your password in %@.";
 
 "To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "비밀번호를 재설정이 본인 요청인지 여부를 확인하기 위해 승인까지 72시간을 대기해야 합니다.";
 
@@ -44,9 +44,9 @@
 
 "If you didn't ask to reset your password, cancel this request now." = "비밀번호 재설정을 요청하지 않으셨다면, 이 요청을 지금 취소하십시오.";
 
-"We received a password reset request for **%@**." = "**%@**에 대한 비밀번호 재설정을 요청받았습니다.";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
 
-"We received a password reset request for %@." = "%@에 대한 비밀번호 재설정을 요청받았습니다.";
+"We received a password reset request for %@." = "We received a password reset request for %@.";
 
 "Password reset cancelled" = "비밀번호 재설정이 취소되었습니다";
 
@@ -70,7 +70,7 @@
 
 "You can now reset your password" = "이제 비밀번호 재설정이 가능합니다";
 
-"Reset available until %@." = "%@까지 재설정 가능.";
+"Reset available until %@." = "Reset available until %@.";
 
 "Change device to continue" = "계속하려면 기기 변경하기";
 
@@ -78,4 +78,4 @@
 
 "To reset your password, go back to your active session on the originating device." = "비밀번호를 재설정하려면, 원래 장치의 활성 세션으로 돌아가세요.";
 
-"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "비밀번호 재설정까지 %@ 남았습니다.\n비밀번호 재설정을 요청한 기기 및 브라우저에서 재설정해야 합니다.\n비밀번호 재설정을 요청하지 않은 경우 즉시 요청을 취소하십시오.";
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";

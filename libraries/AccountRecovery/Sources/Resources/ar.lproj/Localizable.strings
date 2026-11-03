@@ -6,9 +6,9 @@
 
 "Grace_View_Title" = "إعادة تعيين كلمة المرور";
 
-"We received a password reset request for **%@**." = "لقد تلقينا طلب إعادة تعيين كلمة مرور لـ **%@**";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
 
-"We received a password reset request for %@." = "لقد تلقينا طلب إعادة تعيين كلمة المرور لـ %@";
+"We received a password reset request for %@." = "We received a password reset request for %@";
 
 "If you didn't ask to reset your password, **cancel this request now**." = "إذا لم تطلب إعادة تعيين كلمة المرور الخاصة بك، ** يُرجى إلغاء هذا الطلب الآن**.";
 
@@ -18,7 +18,7 @@
 
 "Insecure_View_line1" = "يمكنك الآن تغيير كلمة المرور الخاصة بحسابك ";
 
-"You can change your password in %@." = "يمكنك تغيير كلمة المرور الخاصة بك في %@.";
+"You can change your password in %@." = "You can change your password in %@.";
 
 "To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "للتأكد من أن صاحب الحساب هو من يريد إعادة تعيين كلمة المرور، سنستغرق 72 ساعة قبل الموافقة على الطلب.";
 
@@ -44,9 +44,9 @@
 
 "If you didn't ask to reset your password, cancel this request now." = "إذا لم تطلب إعادة تعيين كلمة المرور الخاصة بك،  يُرجى إلغاء هذا الطلب الآن.";
 
-"We received a password reset request for **%@**." = "لقد تلقينا طلب إعادة تعيين كلمة مرور لـ **%@**.";
+"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
 
-"We received a password reset request for %@." = "لقد تلقينا طلب إعادة تعيين كلمة المرور لـ %@.";
+"We received a password reset request for %@." = "We received a password reset request for %@.";
 
 "Password reset cancelled" = "تم إلغاء إعادة تعيين كلمة المرور";
 
@@ -70,7 +70,7 @@
 
 "You can now reset your password" = "يمكنك الآن إعادة تعيين كلمة مرورك.";
 
-"Reset available until %@." = "إعادة التعيين متاحة حتى %@.";
+"Reset available until %@." = "Reset available until %@.";
 
 "Change device to continue" = "يُرجَى تغيير الجهاز للمتابعة";
 
@@ -78,4 +78,4 @@
 
 "To reset your password, go back to your active session on the originating device." = "لإعادة تعيين كلمة المرور، ارجع إلى جلستك النشطة على الجهاز الأصلي.";
 
-"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "أمامك %@ لإعادة تعيين كلمة مرورك.\n يُرجَى تغيير كلمة المرور من الجهاز والمتصفح الذي أرسَلت منه طلب إعادة تعيين كلمة المرور.\nإذا لم تَطلب إعادة تعيين كلمة مرورك، فيُرجى إلغاء الطلب الآن.";
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";

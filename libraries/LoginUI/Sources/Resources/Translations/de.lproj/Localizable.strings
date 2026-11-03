@@ -18,13 +18,13 @@
 
 "Search country" = "Land suchen";
 
-"Code sent to %@" = "Code gesendet an „%@“";
+"Code sent to %@" = "Code gesendet an %@";
 
 "Request new code?" = "Neuen Code anfordern?";
 
 "Resend" = "Erneut senden";
 
-"Get a replacement code sent to %@." = "Lass dir einen Ersatzcode an „%@“ senden.";
+"Get a replacement code sent to %@." = "Lass dir einen Ersatzcode an %@ senden.";
 
 "Request new code" = "Neuen Code anfordern";
 
@@ -174,7 +174,7 @@
 
 "Account verification" = "Kontoüberprüfung";
 
-"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "Zu deiner Sicherheit musst du bestätigen, dass die von dir eingegebene Adresse zu dir gehört. Wir haben einen Bestätigungscode an „%@“ gesendet. Bitte gib diesen Code unten ein:";
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "Zu deiner Sicherheit musst du bestätigen, dass die von dir eingegebene Adresse zu dir gehört. Wir haben einen Bestätigungscode an %@ gesendet. Bitte gib diesen Code unten ein:";
 
 "Verification code" = "Bestätigungsschlüssel";
 
@@ -250,11 +250,11 @@
 
 "These are the security keys registered to your account" = "Dies sind die für dein Konto registrierten Sicherheitsschlüssel";
 
-"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "Du hast noch keine Sicherheitsschlüssel in deinem Konto registriert. Bitte verwende die Proton %@-Webanwendung, um Sicherheitsschlüssel hinzuzufügen.";
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "Du hast noch keine Sicherheitsschlüssel in deinem Konto hinterlegt. Bitte verwende die Proton %@ Web-Anwendung, um Sicherheitsschlüssel hinzuzufügen.";
 
 "Security Keys" = "Sicherheitsschlüssel";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "Um Sicherheitsschlüssel zu verwalten, hinzuzufügen oder zu entfernen, verwende bitte die Proton %@-Webanwendung.";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "Um Sicherheitsschlüssel verwalten, hinzufügen oder entfernen zu können, verwende bitte die Proton %@-Web-Anwendung.";
 
 "Unexpected FIDO2 signature." = "Unerwartete FIDO2-Signatur.";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "Anmeldung auf einem anderen Gerät angefragt. Warst du das?";
 
-"Enter the confirmation code we sent on your other device for %@." = "Gib den Bestätigungscode ein, den wir auf dein anderes Gerät für %@ gesendet haben.";
+"Enter the confirmation code we sent on your other device for %@." = "Gib den Bestätigungscode ein, der an dein anderes Gerät für %@ gesendet wurde.";
 
 "Confirmation code" = "Bestätigungscode";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "Genehmige die Anmeldung von einem anderen Gerät aus";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Um sicherzugehen, dass es wirklich du bist, der versucht, sich bei deinem Konto anzumelden, gib den Bestätigungscode an deinen Administrator %@ weiter, damit er die Anfrage für %@ genehmigen kann.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "Um sicherzugehen, dass es wirklich du bist, der versucht, sich bei deinem Konto anzumelden, überprüfe den Bestätigungscode und bestätige die Anfrage von einem anderen Gerät aus.";
 
@@ -326,7 +326,7 @@
 
 "Grant access to user?" = "Dem Benutzer Zugriff gewähren?";
 
-"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ bittet um deine Hilfe bei der Anmeldung in sein Proton-Konto mit Single-Sign-On.\n\n Gib den Bestätigungscode ein, den wir diesem Benutzer gesendet haben.";
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
 
 "Grant access" = "Zugriff erlauben";
 
@@ -380,7 +380,7 @@
 
 "Verifying..." = "Wird überprüft...";
 
-"You’re signed in to %@ on the other device." = "Du bist bei %@ auf einem anderen Gerät angemeldet.";
+"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
 
 "You're signed in" = "Du bist angemeldet";
 
@@ -396,7 +396,7 @@
 
 "Go to Settings" = "Einstellungen öffnen";
 
-"to Proton %@" = "Zu Proton %@";
+"to Proton %@" = "to Proton %@";
 
 "Something went wrong" = "Ein Fehler ist aufgetreten";
 
@@ -408,7 +408,7 @@
 
 "Allow access to camera" = "Kamerazugriff erlauben";
 
-"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "Um einen QR-Code einzulesen und sich auf einem anderen Gerät anzumelden, gewähre Proton %@ Zugriff auf Ihre Kamera.";
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
 
 "You're always in control: You can change this anytime in your device settings." = "Du hast stets die Kontrolle: Dies kann jederzeit in den Einstellungen Ihres Geräts geändert werden.";
 
@@ -426,7 +426,7 @@
 
 "Continue as guest" = "Als Gast fortfahren";
 
-"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "Durch die Nutzung dieser App akzeptierst du unsere [Allgemeinen Geschäftsbedingungen](%1$@) und erklärst dich mit unserer [Datenschutzerklärung](%2$@) einverstanden.";
+"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@).";
 
 "Tap **Scan QR code**" = "Tippe auf **QR-Code scannen**";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "Kamerazugriff erlauben";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "Um sich mit einem QR-Code anzumelden, muss Proton %@ auf Ihre Kamera zugreifen können. Dies kann in den Einstellungen Ihres Geräts erfolgen.";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
 
 "Position QR code inside the square" = "QR-Code innerhalb des Quadrats positionieren";
 
