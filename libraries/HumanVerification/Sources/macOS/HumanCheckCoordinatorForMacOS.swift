@@ -36,8 +36,14 @@ final class HumanCheckCoordinator {
     private var destination: String = ""
     private var title: String?
 
+    /// The view controller to show the challenge over, or nil if the app can't show one right now.
+    private let presenter: @MainActor () -> NSViewController?
+    /// Sends the solved token. Kept until the window has closed.
+    private var pendingTokenSubmission: (() -> Void)?
+    /// Run loop modes used to report the result once the window has closed.
+    private var reportModes: [RunLoop.Mode] = [.default]
+
     /// View controllers
-    private let rootViewController: NSViewController?
     private var initialViewController: HumanVerifyViewController?
     private var initialHelpViewController: HVHelpViewController?
 
@@ -50,19 +56,22 @@ final class HumanCheckCoordinator {
 
     // MARK: - Public methods
 
-    init(rootViewController: NSViewController?,
-         apiService: APIService,
+    init(apiService: APIService,
          parameters: HumanVerifyParameters,
-         clientApp: ClientApp) {
-        self.rootViewController = rootViewController
+         clientApp: ClientApp,
+         presenter: @escaping @MainActor () -> NSViewController?) {
+        self.presenter = presenter
         self.apiService = apiService
         self.clientApp = clientApp
         self.title = parameters.title
 
         self.humanVerifyViewModel = HumanVerifyViewModel(api: apiService, startToken: parameters.startToken, methods: parameters.methods, clientApp: clientApp)
         self.humanVerifyViewModel.onVerificationCodeBlock = { [weak self] verificationCodeBlock in
-            guard let self = self else { return }
-            self.delegate?.verificationCode(tokenType: self.humanVerifyViewModel.getToken(), verificationCodeBlock: verificationCodeBlock)
+            // Solved, but the window is still open. The token goes out once it has closed.
+            self?.pendingTokenSubmission = { [weak self] in
+                guard let self = self else { return }
+                self.delegate?.verificationCode(tokenType: self.humanVerifyViewModel.getToken(), verificationCodeBlock: verificationCodeBlock)
+            }
         }
 
         if NSClassFromString("XCTest") == nil {
@@ -74,8 +83,16 @@ final class HumanCheckCoordinator {
         }
     }
 
-    func start() {
-        showHumanVerification()
+    /// Opens the challenge window. Returns false if there is nowhere to show it.
+    func start() -> Bool {
+        guard let presenter = MainActor.assumeIsolated(presenter) else { return false }
+        // The run loop only goes back to its default mode once AppKit has fully closed our window, so we report
+        // there. If another modal window was already open, that never happens, so we can't wait for it.
+        reportModes = NSApplication.shared.modalWindow == nil ? [.default] : [.default, .modalPanel]
+        if let viewController = initialHelpViewController ?? initialViewController {
+            presenter.presentAsModalWindow(viewController)
+        }
+        return true
     }
 
     // MARK: - Private methods
@@ -88,13 +105,15 @@ final class HumanCheckCoordinator {
         self.initialViewController?.viewTitle = title
     }
 
-    private func showHumanVerification() {
-        guard let viewController = self.initialHelpViewController ?? self.initialViewController else { return }
-        if let rootViewController = rootViewController {
-            rootViewController.presentAsModalWindow(viewController)
-        } else {
-            NSApplication.shared.keyWindow?.contentViewController?.presentAsModalWindow(viewController)
-        }
+    private func closeWindow() {
+        guard let viewController = initialHelpViewController ?? initialViewController else { return }
+        viewController.presentingViewController?.dismiss(viewController)
+    }
+
+    /// Runs `report` once AppKit has fully closed the window. If the app opens another modal window before that,
+    /// for example an error alert, AppKit can get stuck with every menu item disabled.
+    private func afterWindowCloses(_ report: @escaping () -> Void) {
+        RunLoop.main.perform(inModes: reportModes, block: report)
     }
 
     private func showHelp() {
@@ -119,16 +138,26 @@ final class HumanCheckCoordinator {
 
 extension HumanCheckCoordinator: HumanVerifyViewControllerDelegate {
     func willReopenViewController() {
-        if let initialViewController = initialViewController,
-            let presentingVC = initialViewController.presentingViewController {
-            presentingVC.dismiss(initialViewController)
-        }
+        // The token was rejected as invalid, so show the challenge again. The first window is already closed.
         instantiateViewController()
-        showHumanVerification()
+        if !start() {
+            delegate?.close()
+        }
     }
 
     func didDismissViewController() {
-        delegate?.close()
+        // Closing the window after solving the challenge doesn't cancel it.
+        guard pendingTokenSubmission == nil else {
+            didFinishViewController()
+            return
+        }
+        afterWindowCloses { [weak delegate] in delegate?.close() }
+    }
+
+    func didFinishViewController() {
+        guard let submitToken = pendingTokenSubmission else { return }
+        pendingTokenSubmission = nil
+        afterWindowCloses(submitToken)
     }
 
     func didShowHelpViewController() {
@@ -136,11 +165,12 @@ extension HumanCheckCoordinator: HumanVerifyViewControllerDelegate {
     }
 
     func didDismissWithError(code: Int, description: String) {
-        // TODO: Missing implmenetation
+        closeWindow()
+        afterWindowCloses { [weak delegate] in delegate?.closeWithError(code: code, description: description) }
     }
 
     func emailAddressAlreadyTakenWithError(code: Int, description: String) {
-        // TODO: Missing implmenetation
+        didDismissWithError(code: code, description: description)
     }
 }
 
@@ -148,9 +178,9 @@ extension HumanCheckCoordinator: HumanVerifyViewControllerDelegate {
 
 extension HumanCheckCoordinator: HVHelpViewControllerDelegate {
     func didDismissHelpViewController() {
-        if let initialHelpViewController = self.initialHelpViewController {
-            initialHelpViewController.dismiss(initialHelpViewController)
-        }
+        // The help window is the whole challenge when the API offers no methods, so closing it ends the challenge.
+        guard initialHelpViewController != nil else { return }
+        afterWindowCloses { [weak delegate] in delegate?.close() }
     }
 }
 

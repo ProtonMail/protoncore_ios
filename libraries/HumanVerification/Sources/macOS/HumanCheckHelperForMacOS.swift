@@ -28,7 +28,7 @@ import ProtonCoreServices
 import enum ProtonCoreDataModel.ClientApp
 
 public class HumanCheckHelper: HumanVerifyDelegate {
-    private let rootViewController: NSViewController?
+    private let presenter: @MainActor () -> NSViewController?
     public weak var responseDelegateForLoginAndSignup: HumanVerifyResponseDelegate?
     public weak var paymentDelegateForLoginAndSignup: HumanVerifyPaymentDelegate?
     private let apiService: APIService
@@ -37,14 +37,26 @@ public class HumanCheckHelper: HumanVerifyDelegate {
     private var humanCheckCoordinator: HumanCheckCoordinator?
     private let clientApp: ClientApp
 
+    /// `presenter` returns the view controller to show the challenge over. If it returns nil, the challenge ends as
+    /// if the user had closed it, so the request fails instead of waiting. It is called on the main thread.
     public init(apiService: APIService,
                 supportURL: URL? = nil,
-                viewController: NSViewController? = nil,
-                clientApp: ClientApp) {
+                clientApp: ClientApp,
+                presenter: @escaping @MainActor () -> NSViewController?) {
         self.apiService = apiService
         self.supportURL = supportURL ?? HVCommon.defaultSupportURL(clientApp: clientApp)
-        self.rootViewController = viewController
         self.clientApp = clientApp
+        self.presenter = presenter
+    }
+
+    /// Shows the challenge over `viewController`, or over the key window if it is nil.
+    public convenience init(apiService: APIService,
+                            supportURL: URL? = nil,
+                            viewController: NSViewController? = nil,
+                            clientApp: ClientApp) {
+        self.init(apiService: apiService, supportURL: supportURL, clientApp: clientApp) {
+            viewController ?? NSApplication.shared.keyWindow?.contentViewController
+        }
     }
 
     public func onHumanVerify(parameters: HumanVerifyParameters, currentURL: URL?, completion: (@escaping (HumanVerifyFinishReason) -> Void)) {
@@ -70,15 +82,16 @@ public class HumanCheckHelper: HumanVerifyDelegate {
     }
 
     private func startMenuCoordinator(parameters: HumanVerifyParameters, completion: (@escaping (HumanVerifyFinishReason) -> Void)) {
-        prepareCoordinator(parameters: parameters)
+        let coordinator = HumanCheckCoordinator(apiService: apiService, parameters: parameters, clientApp: clientApp, presenter: presenter)
+        coordinator.delegate = self
+        guard coordinator.start() else {
+            // Nowhere to show the challenge, so end it instead of waiting forever.
+            completion(.close)
+            return
+        }
+        humanCheckCoordinator = coordinator
         responseDelegateForLoginAndSignup?.onHumanVerifyStart()
         verificationCompletion = completion
-    }
-
-    private func prepareCoordinator(parameters: HumanVerifyParameters) {
-        humanCheckCoordinator = HumanCheckCoordinator(rootViewController: rootViewController, apiService: apiService, parameters: parameters, clientApp: clientApp)
-        humanCheckCoordinator?.delegate = self
-        humanCheckCoordinator?.start()
     }
 
     public func getSupportURL() -> URL {
