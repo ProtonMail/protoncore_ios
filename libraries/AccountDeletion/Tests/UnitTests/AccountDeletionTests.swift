@@ -50,6 +50,15 @@ final class AccountDeletionTests: XCTestCase {
     var viewModelMock: AccountDeletionViewModelMock!
     var webViewDelegateMock: AccountDeletionWebViewDelegateMock!
 
+    override class func setUp() {
+        super.setUp()
+        initializeWebKitBeforeReleasingScriptMessageMocks()
+    }
+
+    private static func initializeWebKitBeforeReleasingScriptMessageMocks() {
+        _ = WKWebView()
+    }
+
     override func setUp() {
         super.setUp()
         apiMock = APIServiceMock()
