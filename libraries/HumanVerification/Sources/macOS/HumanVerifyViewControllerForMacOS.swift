@@ -31,7 +31,10 @@ import ProtonCoreServices
 import ProtonCoreUtilities
 
 protocol HumanVerifyViewControllerDelegate: AnyObject {
+    /// The user closed the window.
     func didDismissViewController()
+    /// The window closed by itself after the user solved the challenge.
+    func didFinishViewController()
     func didShowHelpViewController()
     func willReopenViewController()
     func didDismissWithError(code: Int, description: String)
@@ -280,6 +283,7 @@ extension HumanVerifyViewController: WKScriptMessageHandler {
             // for captcha method there is an additional artificial delay to see verification animation
             DispatchQueue.main.asyncAfter(deadline: .now() + delay) { [weak self] in
                 self?.dismiss(self)
+                self?.delegate?.didFinishViewController()
             }
         }
     }
