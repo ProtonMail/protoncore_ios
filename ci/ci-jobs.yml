@@ -37,7 +37,7 @@ include:
       - if: $CI_PIPELINE_SOURCE == "schedule"
 
 .tart_runner:
-  image: base:26.4.0
+  image: harbor.protontech.ch/pig/macos/account/base:27.1.0
   tags:
     - shared-macos
 

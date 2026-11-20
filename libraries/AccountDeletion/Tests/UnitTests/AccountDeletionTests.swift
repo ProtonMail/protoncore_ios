@@ -28,6 +28,7 @@ import UIKit
 
 import ProtonCoreAuthentication
 import ProtonCoreNetworking
+import ProtonCoreServices
 #if canImport(ProtonCoreTestingToolkitUnitTestsCore)
 import ProtonCoreTestingToolkitUnitTestsCore
 import ProtonCoreTestingToolkitUnitTestsAccountDeletion
@@ -49,6 +50,22 @@ final class AccountDeletionTests: XCTestCase {
     var dohMock: DohMock!
     var viewModelMock: AccountDeletionViewModelMock!
     var webViewDelegateMock: AccountDeletionWebViewDelegateMock!
+
+    override class func setUp() {
+        super.setUp()
+        initializeWebKitBeforeReleasingScriptMessageMocks()
+    }
+
+    private static func initializeWebKitBeforeReleasingScriptMessageMocks() {
+        _ = WKWebView()
+    }
+
+    override func invokeTest() {
+        let noTrustKit = PMAPIService.noTrustKit
+        PMAPIService.noTrustKit = true
+        super.invokeTest()
+        PMAPIService.noTrustKit = noTrustKit
+    }
 
     override func setUp() {
         super.setUp()
