@@ -6,9 +6,9 @@
 
 "Grace_View_Title" = "Salasanan nollaus";
 
-"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
+"We received a password reset request for **%@**." = "Saimme salasanan nollauspyynnön käyttäjälle **%@**";
 
-"We received a password reset request for %@." = "We received a password reset request for %@";
+"We received a password reset request for %@." = "Saimme salasanan nollauspyynnön käyttäjälle %@";
 
 "If you didn't ask to reset your password, **cancel this request now**." = "Jos et pyytänyt salasanasi nollaamista, **peruuta tämä pyyntö nyt**.";
 
@@ -18,7 +18,7 @@
 
 "Insecure_View_line1" = "Voit nyt vaihtaa salasanasi tilille ";
 
-"You can change your password in %@." = "You can change your password in %@.";
+"You can change your password in %@." = "Voit vaihtaa salasanasi kohdassa %@.";
 
 "To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "Odotamme 72 tuntia ennen pyyntöjen hyväksyntää varmistaaksemme juuri sinun pyytäneen salasanasi nollausta.";
 
@@ -44,9 +44,9 @@
 
 "If you didn't ask to reset your password, cancel this request now." = "Jos et pyytänyt salasanasi nollaamista, peruuta tämä pyyntö nyt.";
 
-"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
+"We received a password reset request for **%@**." = "Saimme salasanan nollauspyynnön käyttäjälle **%@**.";
 
-"We received a password reset request for %@." = "We received a password reset request for %@.";
+"We received a password reset request for %@." = "Saimme salasanan nollauspyynnön käyttäjälle %@.";
 
 "Password reset cancelled" = "Salasanan nollaus peruttiin";
 

@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "Genehmige die Anmeldung von einem anderen Gerät aus";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Um sicherzustellen, dass wirklich du es bist, der versucht sich anzumelden, teile den Bestätigungscode deinem Administrator %@ mit, damit dieser die Anfrage für %@ genehmigen kann.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "Um sicherzugehen, dass es wirklich du bist, der versucht, sich bei deinem Konto anzumelden, überprüfe den Bestätigungscode und bestätige die Anfrage von einem anderen Gerät aus.";
 
@@ -326,7 +326,7 @@
 
 "Grant access to user?" = "Dem Benutzer Zugriff gewähren?";
 
-"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ bittet dich um Hilfe bei der Anmeldung bei seinem Proton-Konto über Single Sign-On.\n\nGib den Bestätigungscode ein, der an diesen Nutzer gesendet wurde.";
 
 "Grant access" = "Zugriff erlauben";
 
@@ -380,7 +380,7 @@
 
 "Verifying..." = "Wird überprüft...";
 
-"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
+"You’re signed in to %@ on the other device." = "Du bist auf einem anderen Gerät bei %@ angemeldet.";
 
 "You're signed in" = "Du bist angemeldet";
 
@@ -396,7 +396,7 @@
 
 "Go to Settings" = "Einstellungen öffnen";
 
-"to Proton %@" = "to Proton %@";
+"to Proton %@" = "zu Proton %@";
 
 "Something went wrong" = "Ein Fehler ist aufgetreten";
 
@@ -408,7 +408,7 @@
 
 "Allow access to camera" = "Kamerazugriff erlauben";
 
-"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "Um einen QR-Code einzulesen und sich auf einem anderen Gerät anzumelden, gewähre Proton %@ Zugriff auf deine Kamera.";
 
 "You're always in control: You can change this anytime in your device settings." = "Du hast stets die Kontrolle: Dies kann jederzeit in den Einstellungen Ihres Geräts geändert werden.";
 
@@ -426,7 +426,7 @@
 
 "Continue as guest" = "Als Gast fortfahren";
 
-"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@).";
+"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "Durch das Nutzen dieser App akzeptierst du die [Allgemeinen Geschäftsbedingungen](%1$@) und bestätigst, dass du unsere [Datenschutzerklärung](%2$@) zur Kenntnis genommen hast.";
 
 "Tap **Scan QR code**" = "Tippe auf **QR-Code scannen**";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "Kamerazugriff erlauben";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "Um sich mit dem QR-Code anzumelden, muss Proton %@ Zugriff auf die Kamera Ihres Geräts erhalten. Dies kann in den Geräteeinstellungen vorgenommen werden.";
 
 "Position QR code inside the square" = "QR-Code innerhalb des Quadrats positionieren";
 

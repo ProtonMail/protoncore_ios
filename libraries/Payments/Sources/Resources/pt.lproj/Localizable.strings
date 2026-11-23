@@ -22,7 +22,7 @@
 
 "Wrong payment token status. Please relaunch the app. If error persists, contact support." = "Estado do símbolo de pagamento errado. Reinicie a aplicação. Se o erro persistir, contacte o suporte.";
 
-"Do you want to activate the purchase for %@ address?" = "Do you want to activate the purchase for %@ address?";
+"Do you want to activate the purchase for %@ address?" = "Pretende ativar a compra para o endereço %@?";
 
 "Yes, activate it for " = "Sim, ativar para ";
 

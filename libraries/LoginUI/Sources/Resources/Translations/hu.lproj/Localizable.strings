@@ -18,13 +18,13 @@
 
 "Search country" = "Ország keresése";
 
-"Code sent to %@" = "Code sent to %@";
+"Code sent to %@" = "Kód elküldve %@ részére";
 
 "Request new code?" = "Új kód kérése?";
 
 "Resend" = "Újraküldés";
 
-"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
+"Get a replacement code sent to %@." = "Kérjen pótkódot %@ részére";
 
 "Request new code" = "Új kód kérése";
 
@@ -70,7 +70,7 @@
 
 "Proton address required" = "Proton e-mail cím szükséges";
 
-"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "Szüksége van egy Proton e-mail címre a Proton Mail és Proton Naptár használatához.\nTovábbra is használhatja a %@-t a bejelentkezéshez és a fiókja helyreállításához.";
 
 "Username" = "Felhasználói név";
 
@@ -174,7 +174,7 @@
 
 "Account verification" = "Fiók ellenőrzése";
 
-"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:";
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "A biztonsága érdekében ellenőriznünk kell, hogy a megadott cím Önhöz tartozik. Egy ellenőrző kódot küldtünk a(z) %@ címre. Kérjük írja be a kódot:";
 
 "Verification code" = "Ellenőrző kód";
 

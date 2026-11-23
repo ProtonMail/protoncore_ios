@@ -18,7 +18,7 @@
 
 "SK_Receipt_impossible_to_get_receipt" = "Không thể lấy dữ liệu biên nhận giao dịch từ Apple";
 
-"SK_Receipt_task_not_found" = "Unable to process transaction due to an unexpected error, please try again.";
+"SK_Receipt_task_not_found" = "Có lỗi xảy ra khi xử lý giao dịch, vui lòng thử lại.";
 
 "Transaction_Handler_plan_not_found" = "Không thể tìm thấy tên gói bạn đang mua. Nếu sự cố vẫn tiếp diễn, vui lòng liên hệ với bộ phận hỗ trợ khách hàng";
 

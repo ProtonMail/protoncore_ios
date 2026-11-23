@@ -1,15 +1,15 @@
 "Please enter your Proton Account password." = "Unesite lozinku Vašeg Proton računa.";
 
-"Enter your password" = "Unesite lozinku";
+"Enter your password" = "Unesite Vašu lozinku";
 
-"Continue" = "Nastavite";
+"Continue" = "Nastavi";
 
 "Password" = "Lozinka";
 
-"Enter your current password to cancel the password reset process. No other changes will take effect." = "Unesite svoju trenutnu lozinku da biste otkazali postupak ponovno postavljanja lozinke. Nijedna druga promjene neće stupiti na snagu.";
+"Enter your current password to cancel the password reset process. No other changes will take effect." = "Unesite svoju trenutnu lozinku kako biste otkazali postupak ponovnog postavljanja lozinke. Nijedna druga promjene neće stupiti na snagu.";
 
 "Current password" = "Trenutna lozinka";
 
 "Cancel password reset" = "Poništi ponovno postavljanje lozinke";
 
-"Cancel password reset?" = "Poništiti ponovno postavljanje lozinke?";
+"Cancel password reset?" = "Poništi ponovno postavljanje lozinke?";

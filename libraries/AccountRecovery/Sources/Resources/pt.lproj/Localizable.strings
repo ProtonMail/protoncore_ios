@@ -6,9 +6,9 @@
 
 "Grace_View_Title" = "Reposição da palavra-passe";
 
-"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
+"We received a password reset request for **%@**." = "Recebemos um pedido para repor a palavra-passe de **%@**.";
 
-"We received a password reset request for %@." = "We received a password reset request for %@";
+"We received a password reset request for %@." = "Recebemos um pedido para repor a palavra-passe de %@.";
 
 "If you didn't ask to reset your password, **cancel this request now**." = "Se não pediu para repor a sua palavra-passe, **cancele este pedido agora**.";
 
@@ -18,7 +18,7 @@
 
 "Insecure_View_line1" = "Agora pode mudar a sua palavra-passe para a conta ";
 
-"You can change your password in %@." = "You can change your password in %@.";
+"You can change your password in %@." = "Pode alterar a sua palavra-passe em %@.";
 
 "To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "Para garantir que é mesmo você a tentar repor a sua palavra-passe, aguardamos 72 horas antes de aprovar os pedidos.";
 
@@ -44,9 +44,9 @@
 
 "If you didn't ask to reset your password, cancel this request now." = "Se não pediu para repor a sua palavra-passe, cancele este pedido agora.";
 
-"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
+"We received a password reset request for **%@**." = "Recebemos um pedido para repor a palavra-passe de **%@**.";
 
-"We received a password reset request for %@." = "We received a password reset request for %@.";
+"We received a password reset request for %@." = "Recebemos um pedido de reposição da palavra-passe para %@.";
 
 "Password reset cancelled" = "Reposição da palavra-passe cancelada";
 
@@ -70,7 +70,7 @@
 
 "You can now reset your password" = "Agora pode repor a sua palavra-passe";
 
-"Reset available until %@." = "Reset available until %@.";
+"Reset available until %@." = "Reposição disponível até %@.";
 
 "Change device to continue" = "Altere o dispositivo para continuar";
 
@@ -78,4 +78,4 @@
 
 "To reset your password, go back to your active session on the originating device." = "Para repor a sua palavra-passe, volte à sua sessão ativa no dispositivo original.";
 
-"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "Tem %@ para repor a sua palavra-passe.\nTerá que fazer isto no dispositivo e no navegador em que fez o seu pedido de reposição de palavra-passe.\nSe não pediu para repor a sua palavra-passe, cancele o pedido agora.";

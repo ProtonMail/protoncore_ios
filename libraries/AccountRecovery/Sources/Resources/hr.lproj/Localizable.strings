@@ -1,4 +1,4 @@
-"Settings_Item" = "Poništavanje lozinke";
+"Settings_Item" = "Ponovno postavljanje lozinke";
 
 "Insecure_View_Title" = "Ponovno postavljanje lozinke";
 
@@ -6,9 +6,9 @@
 
 "Grace_View_Title" = "Ponovno postavljanje lozinke";
 
-"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
+"We received a password reset request for **%@**." = "Primili smo zahtjev za ponovnim postavljanjem lozinke za **%@**";
 
-"We received a password reset request for %@." = "We received a password reset request for %@";
+"We received a password reset request for %@." = "Primili smo zahtjev za ponovnim postavljanjem lozinke za %@";
 
 "If you didn't ask to reset your password, **cancel this request now**." = "Ako niste zatražili ponovno postavljanje lozinke, **odmah otkažite ovaj zahtjev**.";
 
@@ -18,7 +18,7 @@
 
 "Insecure_View_line1" = "Sada možete promijeniti svoju lozinku za račun ";
 
-"You can change your password in %@." = "You can change your password in %@.";
+"You can change your password in %@." = "Svoju lozinku možete promijeniti u %@.";
 
 "To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "Da bismo bili sigurni da zaista Vi želite ponovno postaviti svoju lozinku, čekamo 72 sata prije odobravanja zahtjeva.";
 

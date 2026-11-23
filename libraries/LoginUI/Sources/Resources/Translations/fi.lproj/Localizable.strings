@@ -262,7 +262,7 @@
 
 "Join %@" = "Join %@";
 
-"%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
+"%@ added you to their Proton organization." = "%@ lisäsi sinut Proton-organisaatioonsa.";
 
 "Continue" = "Jatka";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "Kirjautumista pyydettiin toisella laitteella. Olitko se sinä?";
 
-"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
+"Enter the confirmation code we sent on your other device for %@." = "Syötä vahvistuskoodi, jonka lähetimme toiseen laitteeseesi %@.";
 
 "Confirmation code" = "Vahvistuskoodi";
 

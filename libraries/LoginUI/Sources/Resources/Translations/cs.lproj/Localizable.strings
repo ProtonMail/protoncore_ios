@@ -18,13 +18,13 @@
 
 "Search country" = "Vyhledat zemi";
 
-"Code sent to %@" = "Code sent to %@";
+"Code sent to %@" = "Kód odeslán na %@";
 
 "Request new code?" = "Požádat o nový kód?";
 
 "Resend" = "Poslat znovu";
 
-"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
+"Get a replacement code sent to %@." = "Požádat o zaslání náhradního kódu na %@";
 
 "Request new code" = "Požádat o nový kód";
 
@@ -70,7 +70,7 @@
 
 "Proton address required" = "Vyžadována Proton adresa";
 
-"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "Abyste mohli používat Proton Mail a Proton Calendar, potřebujete e-mailovou adresu Proton.\nStále můžete používat %@ k přihlášení a obnovení svého účtu.";
 
 "Username" = "Uživatelské jméno";
 
@@ -174,7 +174,7 @@
 
 "Account verification" = "Ověření účtu";
 
-"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:";
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "Z důvodu vaší bezpečnosti musíme ověřit, zda zadaná adresa patří vám. Poslali jsme ověřovací kód na adresu %@. Prosím zadejte kód níže:";
 
 "Verification code" = "Ověřovací kód";
 
@@ -212,7 +212,7 @@
 
 "Proton Free" = "Proton Free";
 
-"Your payment was confirmed and your %@ account successfully created." = "Your payment was confirmed and your %@ account successfully created.";
+"Your payment was confirmed and your %@ account successfully created." = "Vaše platba byla potvrzena a váš účet %@ byl úspěšně vytvořen.";
 
 "Your Proton account was successfully created." = "Váš účet Proton byl úspěšně vytvořen.";
 
@@ -246,23 +246,23 @@
 
 "You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "Ve svém účtu zatím nemáte zapsány žádné bezpečnostní klíče. Chcete-li přidat bezpečnostní klíče, navštivte sekci nastavení na našich webových stránkách.";
 
-"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "Nastala chyba při načítání vašich bezpečnostních klíčů. Můžete si je také zkontrolovat na webové stránce Proton %@.";
 
 "These are the security keys registered to your account" = "Toto jsou bezpečnostní klíče registrované k vašemu účtu";
 
-"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "Ve svém účtu zatím nemáte zaregistrované žádné bezpečnostní klíče. Pro jejich přidání prosím použijte webovou aplikaci Proton %@.";
 
 "Security Keys" = "Bezpečnostní klíče";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "Pro správu, přidání nebo odebrání bezpečnostních klíčů použijte webovou aplikaci Proton %@.";
 
 "Unexpected FIDO2 signature." = "Neočekávaný podpis FIDO2.";
 
 "We could not initiate the Secure Password update connection. Please try again." = "Nepodařilo se nám zahájit spojení pro bezpečnou aktualizaci hesla. Zkuste to prosím znovu.";
 
-"Join %@" = "Join %@";
+"Join %@" = "Připojit se k %@";
 
-"%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
+"%@ added you to their Proton organization." = "%@ vás přidal(a) do své organizace Proton.";
 
 "Continue" = "Pokračovat";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "Požadavek na přihlášení na jiném zařízení. Byli jste to vy?";
 
-"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
+"Enter the confirmation code we sent on your other device for %@." = "Zadejte potvrzovací kód pro %@, který jsme vám poslali na vaše druhé zařízení.";
 
 "Confirmation code" = "Potvrzovací kód";
 
