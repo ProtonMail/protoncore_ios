@@ -47,7 +47,7 @@ public final class GrantAccessViewController: UIHostingController<GrantAccessVie
     override public func viewDidLoad() {
         super.viewDidLoad()
         view.backgroundColor = ColorProvider.BackgroundNorm
-        navigationItem.leftBarButtonItem = .button(on: self, action: #selector(dismissViewController), image: IconProvider.crossBig)
+        setUpCloseButton(showCloseButton: true, action: #selector(dismissViewController))
         navigationController?.navigationBar.tintColor = ColorProvider.TextNorm
     }
 
