@@ -264,6 +264,25 @@ class LoginServiceTests: XCTestCase {
         XCTAssertNil(headers?["Accept"])
     }
 
+    func test_getSSORequest_usesLoginSessionCredentialWhenAvailable() async {
+        // Given
+        setupSUT()
+        api.fetchAuthCredentialsStub.bodyIs { _, completion in
+            completion(.found(credentials: .init(Credential(UID: "storedUID", accessToken: "storedAccessToken", refreshToken: "", userName: "", userID: "", scopes: .empty))))
+        }
+        let authenticator = AuthenticatorWithKeyGenerationMock()
+        authenticator.loginSessionCredentialStub.fixture = .init(Credential(UID: "loginSessionUID", accessToken: "loginSessionAccessToken", refreshToken: "", userName: "", userID: "", scopes: .empty))
+        sut = LoginService(api: api, clientApp: .vpn, minimumAccountType: .external, authenticator: authenticator, featureFlagsRepository: featureFlagsRepositoryMock)
+
+        // When
+        let ssoResult = await sut.getSSORequest(challenge: .init(ssoChallengeToken: "ssoChallengeToken"))
+
+        // Then
+        let headers = ssoResult.request?.allHTTPHeaderFields
+        XCTAssertEqual(headers?["Authorization"], "Bearer loginSessionAccessToken")
+        XCTAssertEqual(headers?["x-pm-uid"], "loginSessionUID")
+    }
+
     // MARK: - Login
 
     func testLoginWithWrongPassword_failsWithInvalidCredentialsError() {

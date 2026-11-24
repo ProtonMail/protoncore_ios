@@ -38,6 +38,9 @@ public struct AuthenticatorWithKeyGenerationMock: AuthenticatorInterface, Authen
 
     public init() {}
 
+    @PropertyStub(\AuthenticatorWithKeyGenerationMock.loginSessionCredential, initialGet: nil) public var loginSessionCredentialStub
+    public var loginSessionCredential: AuthCredential? { loginSessionCredentialStub() }
+
     @AsyncFuncStub(AuthenticatorInterface.authenticateWithCredentialLessSession, initialReturn: .crash) public var authenticateWithCredentialLessSessionStub
     public func authenticateWithCredentialLessSession() async -> Result<ProtonCoreAuthentication.Authenticator.Status, ProtonCoreNetworking.ResponseError> {
         await authenticateWithCredentialLessSessionStub()

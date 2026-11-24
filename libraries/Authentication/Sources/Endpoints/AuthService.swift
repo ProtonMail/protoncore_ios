@@ -38,8 +38,12 @@ public class AuthService: Client {
         self.featureFlagsRepository = featureFlagsRepository
     }
 
-    func ssoAuthentication(ssoResponseToken: SSOResponseToken, complete: @escaping (_ response: Result<AuthService.AuthRouteResponse, ResponseError>) -> Void) {
-        let endpoint = SSOEndpoint(ssoResponseToken: ssoResponseToken)
+    func ssoAuthentication(ssoResponseToken: SSOResponseToken,
+                           sessionCredential: AuthCredential? = nil,
+                           complete: @escaping (_ response: Result<AuthService.AuthRouteResponse, ResponseError>) -> Void) {
+        var endpoint = SSOEndpoint(ssoResponseToken: ssoResponseToken)
+        endpoint.authCredential = sessionCredential
+        endpoint.authRetry = sessionCredential == nil
         apiService.perform(request: endpoint) { (_, result: Result<AuthService.AuthRouteResponse, ResponseError>) in
             switch result {
             case .success(let authRouteResponse):
@@ -52,13 +56,17 @@ public class AuthService: Client {
         }
     }
 
-    public func info(username: String? = nil, intent: Intent? = nil, complete: @escaping (_ response: Result<Either<AuthInfoResponse, SSOChallengeResponse>, ResponseError>) -> Void) {
-        var endpoint: InfoEndpoint
+    public func info(username: String? = nil,
+                     intent: Intent? = nil,
+                     sessionCredential: AuthCredential? = nil,
+                     complete: @escaping (_ response: Result<Either<AuthInfoResponse, SSOChallengeResponse>, ResponseError>) -> Void) {
+        var endpoint = InfoEndpoint(username: username, intent: intent)
+        endpoint.authCredential = sessionCredential
+        endpoint.authRetry = sessionCredential == nil
 
         if let intent = intent {
             switch intent {
             case .sso:
-                endpoint = InfoEndpoint(username: username, intent: .sso)
                 apiService.perform(request: endpoint) { (_, result: Result<SSOChallengeResponse, ResponseError>) in
                     switch result {
                     case .success(let response):
@@ -70,7 +78,6 @@ public class AuthService: Client {
                     }
                 }
             case .proton:
-                endpoint = InfoEndpoint(username: username, intent: .proton)
                 apiService.perform(request: endpoint) { (_, result: Result<AuthInfoResponse, ResponseError>) in
                     switch result {
                     case .success(let response):
@@ -80,7 +87,6 @@ public class AuthService: Client {
                     }
                 }
             case .auto:
-                endpoint = InfoEndpoint(username: username, intent: .auto)
                 apiService.perform(request: endpoint, jsonDictionaryCompletion: { _, result in
                     switch result {
                     case .success(let response):
@@ -102,7 +108,6 @@ public class AuthService: Client {
                 })
             }
         } else {
-            endpoint = InfoEndpoint(username: username)
             apiService.perform(request: endpoint) { (_, result: Result<AuthInfoResponse, ResponseError>) in
                 switch result {
                 case .success(let response):
@@ -119,16 +124,23 @@ public class AuthService: Client {
               proof: Data,
               srpSession: String,
               challenge: ChallengeProperties?,
+              sessionCredential: AuthCredential?,
               complete: @escaping (_ response: Result<AuthService.AuthRouteResponse, ResponseError>) -> Void) {
         var route = AuthEndpoint(data: .left(.init(username: username, ephemeral: ephemeral, proof: proof, srpSession: srpSession, challenge: challenge)))
 
         let service = self.apiService
+        if let sessionCredential {
+            route.authCredential = sessionCredential
+            route.authRetry = false
+            service.perform(request: route, decodableCompletion: { _, result in complete(result) })
+            return
+        }
         service.fetchAuthCredentials { result in
             switch result {
             case .found(let credential) where !credential.isCredentialLess:
-                // We want to be able to perform a sign in during a credential-less session (aka guest mode) in VPN.
-                // So when doing so, we skip fetching the credentials to acquire a new unauthenticated session and
-                // be able to perform the sign in with this new session successfully.
+                // A credential-less (guest mode in VPN) credential belongs to the guest user, so it must not reach the
+                // different-user check below, which would invalidate the guest's session. Sign-in during a guest
+                // session runs on a fresh unauthenticated session that the Authenticator passes as `sessionCredential`.
                 route.authCredential = credential
 
                 // We are authenticating the user. If the current credentials are not for unauth session,

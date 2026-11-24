@@ -27,6 +27,7 @@ import ProtonCoreFeatureFlags
 import ProtonCoreNetworking
 import ProtonCoreObservability
 import ProtonCoreServices
+import ProtonCoreUtilities
 
 public class Authenticator: NSObject, AuthenticatorInterface, AuthenticationObservability {
 
@@ -59,6 +60,12 @@ public class Authenticator: NSObject, AuthenticatorInterface, AuthenticationObse
 
     private let srpBuilder = SRPBuilder()
 
+    private let loginSessionCredentialStorage = Atomic<AuthCredential?>(nil)
+
+    public var loginSessionCredential: AuthCredential? {
+        loginSessionCredentialStorage.value
+    }
+
     /// login as a "credential-less" user
     public func authenticateWithCredentialLessSession() async -> Result<Status, ResponseError> {
         switch await apiService.fetchCredentialForCredentialLessSession() {
@@ -77,7 +84,9 @@ public class Authenticator: NSObject, AuthenticatorInterface, AuthenticationObse
                              completion: @escaping Completion) {
         // 1. auth info request
         let authClient = AuthService(api: self.apiService)
-        authClient.ssoAuthentication(ssoResponseToken: responseToken) { [weak self] response in
+        let sessionCredential = loginSessionCredential
+        authClient.ssoAuthentication(ssoResponseToken: responseToken, sessionCredential: sessionCredential) { [weak self] response in
+            self?.releaseLoginSessionCredential(sessionCredential)
             switch response {
             case .success(let authResponse):
                 let credential = Credential(res: authResponse, userName: idpEmail, userID: authResponse.userID)
@@ -94,7 +103,9 @@ public class Authenticator: NSObject, AuthenticatorInterface, AuthenticationObse
         try await withCheckedThrowingContinuation { continuation in
             // 1. auth info request
             let authClient = AuthService(api: self.apiService)
-            authClient.ssoAuthentication(ssoResponseToken: responseToken) { [weak self] response in
+            let sessionCredential = self.loginSessionCredential
+            authClient.ssoAuthentication(ssoResponseToken: responseToken, sessionCredential: sessionCredential) { [weak self] response in
+                self?.releaseLoginSessionCredential(sessionCredential)
                 switch response {
                 case .success(let authResponse):
                     let credential = Credential(res: authResponse, userName: idpEmail, userID: authResponse.userID)
@@ -114,9 +125,66 @@ public class Authenticator: NSObject, AuthenticatorInterface, AuthenticationObse
                              intent: Intent? = nil,
                              srpAuth: SrpAuth? = nil,
                              completion: @escaping Completion) {
+        loginSessionCredentialStorage.mutate { $0 = nil }
+        resolveLoginSessionCredential { result in
+            switch result {
+            case .success(let sessionCredential):
+                self.loginSessionCredentialStorage.mutate { $0 = sessionCredential }
+                self.authenticate(username: username,
+                                  password: password,
+                                  challenge: challenge,
+                                  intent: intent,
+                                  srpAuth: srpAuth,
+                                  sessionCredential: sessionCredential,
+                                  completion: self.releasingLoginSession(sessionCredential, then: completion))
+            case .failure(let error):
+                DispatchQueue.main.async { completion(.failure(.networkingError(error))) }
+            }
+        }
+    }
+
+    private func releasingLoginSession(_ sessionCredential: AuthCredential?, then completion: @escaping Completion) -> Completion {
+        { [weak self] result in
+            if case .success(.ssoChallenge) = result {
+                completion(result)
+                return
+            }
+            self?.releaseLoginSessionCredential(sessionCredential)
+            completion(result)
+        }
+    }
+
+    private func releaseLoginSessionCredential(_ sessionCredential: AuthCredential?) {
+        loginSessionCredentialStorage.mutate { storedCredential in
+            if storedCredential === sessionCredential {
+                storedCredential = nil
+            }
+        }
+    }
+
+    private func resolveLoginSessionCredential(completion: @escaping (Result<AuthCredential?, ResponseError>) -> Void) {
+        let apiService: APIService = self.apiService
+        apiService.fetchAuthCredentials { result in
+            guard case .found(let credential) = result, credential.isCredentialLess else {
+                completion(.success(nil))
+                return
+            }
+            Task {
+                completion(await apiService.acquireNewUnauthSessionWithoutStoring().map(Optional.some))
+            }
+        }
+    }
+
+    private func authenticate(username: String,
+                              password: String,
+                              challenge: ChallengeProperties?,
+                              intent: Intent?,
+                              srpAuth: SrpAuth?,
+                              sessionCredential: AuthCredential?,
+                              completion: @escaping Completion) {
         // 1. auth info request
         let authClient = AuthService(api: self.apiService)
-        authClient.info(username: username, intent: intent) { [weak self] response in
+        authClient.info(username: username, intent: intent, sessionCredential: sessionCredential) { [weak self] response in
             switch response {
             case .success(let eitherResponse):
                 switch eitherResponse {
@@ -127,6 +195,7 @@ public class Authenticator: NSObject, AuthenticatorInterface, AuthenticationObse
                                                  response: authInfoResponse,
                                                  authClient: authClient,
                                                  srpAuth: srpAuth,
+                                                 sessionCredential: sessionCredential,
                                                  completion: completion)
                 case .right(let ssoResponse):
                     completion(.success(.ssoChallenge(ssoResponse)))
@@ -143,6 +212,7 @@ public class Authenticator: NSObject, AuthenticatorInterface, AuthenticationObse
                                         response: AuthInfoResponse,
                                         authClient: AuthService,
                                         srpAuth: SrpAuth? = nil,
+                                        sessionCredential: AuthCredential?,
                                         completion: @escaping Completion) {
         if let responseError = response.error {
             completion(.failure(.from(responseError)))
@@ -169,7 +239,7 @@ public class Authenticator: NSObject, AuthenticatorInterface, AuthenticationObse
                 return completion(.failure(error))
             case .success(let srpClientInfo):
                 // 3. auth request
-                authClient.auth(username: username, ephemeral: srpClientInfo.clientEphemeral, proof: srpClientInfo.clientProof, srpSession: response.srpSession, challenge: challenge) { (result) in
+                authClient.auth(username: username, ephemeral: srpClientInfo.clientEphemeral, proof: srpClientInfo.clientProof, srpSession: response.srpSession, challenge: challenge, sessionCredential: sessionCredential) { (result) in
                     switch result {
                     case .failure(let responseError):
                         completion(.failure(.from(responseError)))
@@ -183,7 +253,9 @@ public class Authenticator: NSObject, AuthenticatorInterface, AuthenticationObse
                         }
 
                         let credential = Credential(res: authResponse, userName: username, userID: authResponse.userID)
-                        self.apiService.setSessionUID(uid: credential.UID)
+                        if sessionCredential == nil {
+                            self.apiService.setSessionUID(uid: credential.UID)
+                        }
                         var totpContext: TOTPContext?
                         var fido2Context: FIDO2Context?
                         var authenticationOptions: AuthenticationOptions?

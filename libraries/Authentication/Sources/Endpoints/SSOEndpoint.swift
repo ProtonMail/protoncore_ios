@@ -47,6 +47,10 @@ extension AuthService {
             [Key.ssoResponseToken: ssoResponseToken.token]
         }
 
+        var authCredential: AuthCredential?
+
+        var authRetry = true
+
         var isAuth: Bool {
             false
         }

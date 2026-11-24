@@ -1188,6 +1188,7 @@ add(
                         .payments,
                         .paymentsUI,
                         .testingToolkitTestData,
+                        .testingToolkitUnitTestsAuthenticationKeyGeneration,
                         .testingToolkitUnitTestsCore,
                         .testingToolkitUnitTestsFeatureFlag,
                         .testingToolkitUnitTestsLoginUI,

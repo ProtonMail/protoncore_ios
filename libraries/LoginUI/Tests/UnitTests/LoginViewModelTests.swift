@@ -32,6 +32,7 @@ import ProtonCoreLogin
 @testable import ProtonCoreObservability
 import ProtonCoreServices
 #if canImport(ProtonCoreTestingToolkitUnitTestsCore)
+import ProtonCoreTestingToolkitUnitTestsAuthenticationKeyGeneration
 import ProtonCoreTestingToolkitUnitTestsCore
 import ProtonCoreTestingToolkitUnitTestsDoh
 import ProtonCoreTestingToolkitUnitTestsLogin
@@ -161,7 +162,8 @@ final class LoginViewModelTests: XCTestCase {
     private var accountHost: String { "https://account.proton.test" }
     private var challengeURL: URL { URL(string: "\(accountHost)/api/auth/sso/\(token)")! }
 
-    private func makeSUTResolvingSSORequests(ssoCallbackScheme: String? = "protonvpn") -> LoginViewModel {
+    private func makeSUTResolvingSSORequests(ssoCallbackScheme: String? = "protonvpn",
+                                             authenticator: LoginService.AuthenticationManager? = nil) -> LoginViewModel {
         let credentials = AuthCredential(
             sessionID: "sessionID",
             accessToken: "accessToken",
@@ -186,6 +188,7 @@ final class LoginViewModelTests: XCTestCase {
         let login = LoginService(api: apiService,
                                  clientApp: .vpn,
                                  minimumAccountType: .external,
+                                 authenticator: authenticator,
                                  ssoCallbackScheme: ssoCallbackScheme)
         return LoginViewModel(api: apiService, login: login, challenge: PMChallenge(), clientApp: .other(named: "core"))
     }
@@ -459,6 +462,28 @@ final class LoginViewModelTests: XCTestCase {
         XCTAssertEqual(doHCalls.first?.host, sentRequests.first?.url?.absoluteString)
         XCTAssertEqual(doHCalls.first?.headers["Authorization"], "Bearer accessToken")
         XCTAssertEqual(doHCalls.first?.sessionID, "testSessionUID")
+    }
+
+    func test_getSSORedirect_duringLoginSession_passesTheLoginSessionUIDToDoH() async {
+        // Given
+        let authenticator = AuthenticatorWithKeyGenerationMock()
+        authenticator.loginSessionCredentialStub.fixture = AuthCredential(Credential(
+            UID: "loginSessionUID", accessToken: "loginSessionAccessToken", refreshToken: "", userName: "", userID: "", scopes: .empty, mailboxPassword: ""
+        ))
+        let sut = makeSUTResolvingSSORequests(authenticator: authenticator)
+        var doHSessionIDs: [String?] = []
+        dohMock.handleErrorResolvingProxyDomainAndSynchronizingCookiesIfNeededWithSessionIdStub.bodyIs { _, _, _, sessionID, _, _, _, completion in
+            doHSessionIDs.append(sessionID)
+            completion(false)
+        }
+        let response = challengeResponse(statusCode: 303, headerFields: ["Location": "https://idp.proton.test"])
+        sut.performSSORequest = { _ in (Data(), response) }
+
+        // When
+        _ = await sut.getSSORedirect(challenge: challenge)
+
+        // Then
+        XCTAssertEqual(doHSessionIDs, ["loginSessionUID"])
     }
 
     func test_getSSORedirect_whenSeveralAttemptsFail_tracksFailureOnce() async {
