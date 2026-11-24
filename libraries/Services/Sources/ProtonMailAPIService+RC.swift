@@ -38,7 +38,8 @@ extension APIService {
             case .failure(let responseError):
                 completion(.failure(responseError))
             case .success(let response):
-                let credential = Credential(res: response, UID: oldCredential.UID, userName: oldCredential.userName, userID: oldCredential.userID)
+                var credential = Credential(res: response, UID: oldCredential.UID, userName: oldCredential.userName, userID: oldCredential.userID)
+                credential.isCredentialLess = oldCredential.isCredentialLess
                 completion(.success(credential))
             }
         }
@@ -75,7 +76,8 @@ extension PMAPIService {
                         )
                     }
                 case .success(let response):
-                    let credential = Credential(res: response, UID: oldCredential.UID, userName: oldCredential.userName, userID: oldCredential.userID)
+                    var credential = Credential(res: response, UID: oldCredential.UID, userName: oldCredential.userName, userID: oldCredential.userID)
+                    credential.isCredentialLess = oldCredential.isCredentialLess
                     completion(.success(credential))
                 }
             }

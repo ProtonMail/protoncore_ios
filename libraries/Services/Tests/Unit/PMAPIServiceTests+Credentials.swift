@@ -654,6 +654,49 @@ final class PMAPIServiceCredentialsTests: XCTestCase {
         XCTAssertTrue(observabilityServiceMock.reportStub.wasNotCalled)
     }
 
+    func testTokenRefreshKeepsCredentialLessFlag() async {
+        // GIVEN
+        let challenge = PMChallenge()
+        let service = testService(challenge: challenge)
+        service.authDelegate = authDelegateMock
+
+        var credentialLessCredential = Credential.dummy
+            .updated(UID: "test_session_uid", accessToken: "test access token old", refreshToken: "test refresh token old",
+                     userID: "test credential-less user ID", scopes: ["full"])
+        credentialLessCredential.isCredentialLess = true
+        let rottenCredentials = AuthCredential(credentialLessCredential)
+        authDelegateMock.getTokenAuthCredentialStub.bodyIs { _, _ in rottenCredentials }
+
+        sessionMock.generateStub.bodyIs { _, method, path, parameters, timeout, retryPolicy in
+            try SessionFactory.instance.createSessionRequest(parameters: parameters, urlString: path, method: method, timeout: timeout!, retryPolicy: retryPolicy)
+        }
+        sessionMock.requestDecodableStub.bodyIs { _, request, decoder, _, completion in
+            guard let url = request.request?.url, url.absoluteString.hasSuffix("/auth/v4/refresh") else { XCTFail(); return }
+            let data =
+            """
+            {
+                "AccessToken": "test access token new",
+                "RefreshToken": "test refresh token new",
+                "TokenType": "test refresh token new",
+                "Scopes": ["full"],
+            }
+            """.utf8!
+            let response = try! decoder!.decode(RefreshResponse.self, from: data)
+            let task = URLSessionDataTaskMock(response: HTTPURLResponse(statusCode: 200))
+            completion(task, .success(response))
+        }
+
+        // WHEN
+        let result = await withCheckedContinuation { continuation in
+            service.refreshAuthCredential(credentialsCausing401: rottenCredentials, withoutSupportForUnauthenticatedSessions: false, deviceFingerprints: challengeProperties(service), completion: continuation.resume(returning:))
+        }
+
+        // THEN
+        XCTAssertEqual(authDelegateMock.onUpdateStub.lastArguments?.first.isCredentialLess, true)
+        guard case .refreshed(let returnedCredentials) = result else { XCTFail(); return }
+        XCTAssertTrue(returnedCredentials.isCredentialLess)
+    }
+
     private func ensureLogoutHappensForAuthenticatedSession(for code: Int) async {
         // GIVEN
         let challenge = PMChallenge()
