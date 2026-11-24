@@ -51,6 +51,7 @@ extension PMAPIService {
                                       parameters: responseHandlerData.parameters,
                                       headers: responseHandlerData.headers,
                                       authenticated: responseHandlerData.authenticated,
+                                      authRetry: responseHandlerData.authRetry,
                                       authRetryRemains: responseHandlerData.authRetryRemains - 1,
                                       customAuthCredential: customAuthCredential,
                                       nonDefaultTimeout: responseHandlerData.nonDefaultTimeout,

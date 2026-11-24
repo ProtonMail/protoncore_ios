@@ -79,6 +79,11 @@ public struct APIServiceMock: APIService {
         return await stub()
     }
 
+    @AsyncFuncStub(APIServiceMock.acquireNewUnauthSessionWithoutStoring, initialReturn: .crash) public var acquireNewUnauthSessionWithoutStoringStub
+    public func acquireNewUnauthSessionWithoutStoring() async -> Result<AuthCredential, ResponseError> {
+        await acquireNewUnauthSessionWithoutStoringStub()
+    }
+
     @PropertyStub(\APIServiceMock.serviceDelegate, initialGet: .crash) public var serviceDelegateStub
     public var serviceDelegate: APIServiceDelegate? { get { serviceDelegateStub() } set { serviceDelegateStub(newValue) } }
 

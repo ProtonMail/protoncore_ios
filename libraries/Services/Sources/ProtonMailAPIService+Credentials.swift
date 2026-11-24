@@ -80,6 +80,42 @@ extension PMAPIService {
         return .success(credential)
     }
 
+    public func acquireNewUnauthSessionWithoutStoring() async -> Result<AuthCredential, ResponseError> {
+        let sessionsRequest = SessionsRequest(challenge: deviceFingerprints)
+
+        let sessionsResponse: Result<SessionsRequestResponse, APIError> =
+        await performRequestHavingFetchedCredentials(method: sessionsRequest.method,
+                                                     path: sessionsRequest.path,
+                                                     parameters: sessionsRequest.calculatedParameters,
+                                                     headers: sessionsRequest.header,
+                                                     authenticated: false,
+                                                     authRetry: false,
+                                                     authRetryRemains: 0,
+                                                     fetchingCredentialsResult: .notFound,
+                                                     nonDefaultTimeout: nil,
+                                                     retryPolicy: .background,
+                                                     onDataTaskCreated: { _ in })
+
+        guard let sessionsResponse = sessionsResponse.value else {
+            let responseError = ResponseError(
+                httpCode: sessionsResponse.error?.httpCode,
+                responseCode: sessionsResponse.error?.responseCode,
+                userFacingMessage: sessionsResponse.error?.localizedFailureReason,
+                underlyingError: sessionsResponse.error
+            )
+            return .failure(responseError)
+        }
+
+        let credential = Credential(UID: sessionsResponse.UID,
+                                    accessToken: sessionsResponse.accessToken,
+                                    refreshToken: sessionsResponse.refreshToken,
+                                    userName: "",
+                                    userID: "",
+                                    scopes: sessionsResponse.scopes)
+
+        return .success(AuthCredential(credential))
+    }
+
     public func fetchAuthCredentials() async -> AuthCredentialFetchingResult {
         await withCheckedContinuation { completion in
             performSeriallyInAuthCredentialQueue { continuation in

@@ -392,6 +392,46 @@ final class PMAPIServiceCredentialsTests: XCTestCase {
         XCTAssertEqual(service.sessionUID, "new test session uid")
     }
 
+    func testAcquiringNewUnauthSessionWithoutStoringSendsNoCredentialsAndDoesNotStoreTheSession() async {
+        // GIVEN
+        let service = testService(challenge: PMChallenge())
+        authDelegateMock.getTokenAuthCredentialStub.bodyIs { _, _ in
+            AuthCredential(Credential(UID: "credentialLessUID", accessToken: "credentialLessAccessToken", refreshToken: "", userName: "", userID: "credentialLessUserID", scopes: .empty, mailboxPassword: "", isCredentialLess: true))
+        }
+        service.authDelegate = authDelegateMock
+
+        sessionMock.generateStub.bodyIs { _, method, path, parameters, timeout, retryPolicy in
+            try SessionFactory.instance.createSessionRequest(parameters: parameters, urlString: path, method: method, timeout: timeout!, retryPolicy: retryPolicy)
+        }
+        sessionMock.requestDecodableStub.bodyIs { _, _, decoder, _, completion in
+            let data = """
+            {
+                "AccessToken": "new test access token",
+                "RefreshToken": "new test refresh token",
+                "TokenType": "new test token type",
+                "Scopes": [],
+                "UID": "new test session uid"
+            }
+            """.utf8!
+            let response = try! decoder!.decode(SessionsRequestResponse.self, from: data)
+            completion(nil, .success(response))
+        }
+
+        // WHEN
+        let result = await service.acquireNewUnauthSessionWithoutStoring()
+
+        // THEN
+        XCTAssertEqual(result.value?.sessionID, "new test session uid")
+        XCTAssertEqual(result.value?.accessToken, "new test access token")
+        let request = sessionMock.requestDecodableStub.lastArguments?.a1
+        XCTAssertTrue(request?.request?.url?.absoluteString.hasSuffix("/auth/v4/sessions") ?? false)
+        XCTAssertNotNil(request?.headers["x-pm-appversion"])
+        XCTAssertNil(request?.headers["Authorization"])
+        XCTAssertNil(request?.headers["x-pm-uid"])
+        XCTAssertTrue(authDelegateMock.onSessionObtainingStub.wasNotCalled)
+        XCTAssertEqual(service.sessionUID, "test_session_uid")
+    }
+
     private func ensureSessionAcquiringErrorsOut(for code: Int) async {
         // GIVEN
         let challenge = PMChallenge()
