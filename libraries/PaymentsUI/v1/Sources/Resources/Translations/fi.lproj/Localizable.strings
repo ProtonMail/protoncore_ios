@@ -22,11 +22,11 @@
 
 "Contact an administrator to make changes to your Proton subscription." = "Ole Proton-tilauksesi muutoksista yhteydessä ylläpitoosi.";
 
-"%1$@ of %2$@" = "%1$@ of %2$@";
+"%1$@ of %2$@" = "%1$@/%2$@";
 
-"%@ storage" = "%@ storage";
+"%@ storage" = "%@ tallennustilaa";
 
-"%@ storage / user" = "%@ storage / user";
+"%@ storage / user" = "%@ tallennustilaa/käyttäjä";
 
 "for %@" = "for %@";
 
@@ -96,13 +96,13 @@
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "Get %@";
+"Get %@" = "Hanki %@";
 
 "Get Proton for free" = "Hanki Proton ilmaiseksi";
 
 "Extend subscription" = "Jatka tilausta";
 
-"%@ of %@" = "%@ of %@";
+"%@ of %@" = "%@/%@";
 
 "Connection issues" = "Yhteysongelmia";
 

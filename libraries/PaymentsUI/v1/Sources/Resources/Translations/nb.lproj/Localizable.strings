@@ -18,13 +18,13 @@
 
 "Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
 
-"Current plan will expire on %@" = "Current plan will expire on %@";
+"Current plan will expire on %@" = "Gjeldende plan utløper %@";
 
 "Contact an administrator to make changes to your Proton subscription." = "Kontakt en administrator for å gjøre endringer i ditt Proton-abonnement.";
 
-"%1$@ of %2$@" = "%1$@ of %2$@";
+"%1$@ of %2$@" = "%1$@ av %2$@";
 
-"%@ storage" = "%@ storage";
+"%@ storage" = "%@ lagring";
 
 "%@ storage / user" = "%@ storage / user";
 

@@ -12,16 +12,16 @@
 
 "Remove account" = "Ukloni račun";
 
-"You will be signed out and all the data associated with this account will be removed from this device." = "Bit ćete odjavljeni i svi podaci povezani povezani s ovim računom bit će uklonjeni s ovog uređaja.";
+"You will be signed out and all the data associated with this account will be removed from this device." = "Bit ćete odjavljeni i svi podaci povezani s ovim računom bit će uklonjeni s ovog uređaja.";
 
 "Remove" = "Ukloni";
 
-"Are you sure you want to sign out %@?" = "Are you sure you want to sign out %@?";
+"Are you sure you want to sign out %@?" = "Sigurno se želite odjaviti iz %@?";
 
-"Dismiss account switcher" = "Odbaci izbornik za prebacivanje računa";
+"Dismiss account switcher" = "Odbaci izbornik za promjenu računa";
 
-"Sign in to another account" = "Prijavi se na drugi račun";
+"Sign in to another account" = "Prijavite se na drugi račun";
 
 "Cancel" = "Odustani";
 
-"Sign in" = "Prijavi se";
+"Sign in" = "Prijava";

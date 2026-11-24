@@ -1,4 +1,4 @@
-"Privacy by default" = "Privacy by default";
+"Privacy by default" = "Privatnost se podrazumijeva";
 
 "Proton address required" = "Potrebna Proton adresa";
 
@@ -6,11 +6,11 @@
 
 "Please enter your Proton Account password." = "Unesite lozinku Vašeg Proton računa.";
 
-"OK" = "OK";
+"OK" = "U redu";
 
 "Help" = "Pomoć";
 
-"Continue" = "Nastavite";
+"Continue" = "Nastavi";
 
 "Password" = "Lozinka";
 
@@ -18,33 +18,33 @@
 
 "Search country" = "Traži državu";
 
-"Code sent to %@" = "Code sent to %@";
+"Code sent to %@" = "Kôd poslan na %@";
 
 "Request new code?" = "Zatraži novi kȏd?";
 
 "Resend" = "Ponovno pošalji";
 
-"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
+"Get a replacement code sent to %@." = "Zatraži slanje zamjenskog kôda na %@.";
 
 "Request new code" = "Zatraži novi kȏd";
 
-"Enter your Proton Account details." = "Unesite podatke svog računa za Proton.";
+"Enter your Proton Account details." = "Unesite detalje svojeg Proton računa.";
 
 "Email or username" = "Adresa e-pošte ili korisničko ime";
 
-"Sign in" = "Prijavi se";
+"Sign in" = "Prijava";
 
-"Sign in with password" = "Sign in with password";
+"Sign in with password" = "Prijavite se lozinkom";
 
 "Sign in with SSO" = "Prijavite se sa SSO";
 
-"Sign in with a QR code" = "Sign in with a QR code";
+"Sign in with a QR code" = "Prijavite se QR kôdom";
 
-"Sign in to your organization" = "Prijavite se u vašu organizaciju";
+"Sign in to your organization" = "Prijavite se u Vašu organizaciju";
 
 "Create an account" = "Stvori račun";
 
-"How can we help?" = "Kako vam možemo pomoći?";
+"How can we help?" = "Kako Vam možemo pomoći?";
 
 "Forgot username" = "Zaboravili ste korisničko ime";
 
@@ -54,59 +54,59 @@
 
 "Customer support" = "Korisnička podrška";
 
-"Still need help? Contact us directly." = "Još trebate pomoć? Javite nam se izravno.";
+"Still need help? Contact us directly." = "Još uvijek trebate pomoć? Javite nam se.";
 
-"Please enter your Proton Account email or username." = "Please enter your Proton Account email or username.";
+"Please enter your Proton Account email or username." = "Unesite e-poštu ili korisničko ime Vašeg Proton računa.";
 
 "Complete Setup" = "Dovršite postavljanje";
 
-"Your account is missing keys, please sign in on web to automatically generate required keys. Once you have signed in on web, please return to the app and sign in." = "Your account is missing keys, please sign in on web to automatically generate required keys. Once you have signed in on web, please return to the app and sign in.";
+"Your account is missing keys, please sign in on web to automatically generate required keys. Once you have signed in on web, please return to the app and sign in." = "Vašem računu nedostaju ključevi. Za automatsko generiranje ključeva, prijavite se na mreži. Nakon toga, vratite se u aplikaciju i prijavite se.";
 
-"Account setup required" = "Account setup required";
+"Account setup required" = "Potrebno je postavljanje računa";
 
-"Incorrect mailbox password" = "Incorrect mailbox password";
+"Incorrect mailbox password" = "Neispravna lozinka sandučića";
 
-"Your session has expired. Please log in again." = "Your session has expired. Please log in again.";
+"Your session has expired. Please log in again." = "Vaša sesija je istekla. Ponovno se prijavite.";
 
 "Proton address required" = "Potrebna Proton adresa";
 
-"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "Za korištenje Proton Maila i Calendara potrebna Vam je Proton adresa e-pošte\nI dalje ćete moći koristiti %@ za prijavu i oporavak Vašeg računa.";
 
 "Username" = "Korisničko ime";
 
-"Please enter a username." = "Please enter a username.";
+"Please enter a username." = "Unesite korisničko ime";
 
-"Unlock your mailbox" = "Otključajte vaš poštanski sandučić";
+"Unlock your mailbox" = "Otključajte Vaš poštanski sandučić";
 
-"Mailbox password" = "Lozinka sandučića e-pošte";
+"Mailbox password" = "Lozinka sandučića";
 
 "Unlock" = "Otključaj";
 
 "Forgot password" = "Zaboravili ste lozinku";
 
-"Two-factor authentication" = "Dvofaktorska autentikacija";
+"Two-factor authentication" = "Dvostruka autentifikacija";
 
-"Authenticate" = "Autenticiraj";
+"Authenticate" = "Autentificiraj";
 
-"Two-factor code" = "Kȏd dvofaktorske autentikacije";
+"Two-factor code" = "Kȏd dvostruke autentifikacije";
 
 "Recovery code" = "Kȏd za oporavak";
 
 "Use recovery code" = "Koristi kȏd za oporavak";
 
-"Use two-factor code" = "Koristi kȏd dvofaktorske autentikacije";
+"Use two-factor code" = "Koristi kȏd dvostruke autentifikacije";
 
-"Enter the 6-digit code." = "Unesite 6-znamenkasti kod.";
+"Enter the 6-digit code." = "Unesite 6-znamenkasti kôd.";
 
-"Enter an 8-character recovery code." = "Unesite 8-znamenkasti kod za oporavak.";
+"Enter an 8-character recovery code." = "Unesite 8-znamenkasti kôd za oporavak.";
 
 "Learn more" = "Više informacija";
 
-"Change your password" = "Promijenite vašu lozinku";
+"Change your password" = "Promijenite Vašu lozinku";
 
-"Change password" = "Promjena lozinke";
+"Change password" = "Promijeni lozinku";
 
-"To use the Proton app as a member of an organization, you first need to change your password by signing into Proton through a browser." = "Da biste koristili Proton aplikaciju kao član organizacije, prvo morate promijeniti vašu lozinku prijavom u Proton preko pretraživača.";
+"To use the Proton app as a member of an organization, you first need to change your password by signing into Proton through a browser." = "Kako biste koristili aplikaciju Proton kao član organizacije, prvo morate promijeniti lozinku prijavom u Proton putem internetskog preglednika.";
 
 "Error occured" = "Došlo je do pogreške";
 
@@ -116,7 +116,7 @@
 
 "Next" = "Sljedeće";
 
-"Use your current email instead" = "Use your current email instead";
+"Use your current email instead" = "Umjesto toga koristite svoju trenutnu e-poštu";
 
 "Create a secure Proton Mail address instead" = "Umjesto toga stvorite sigurnu Proton Mail adresu";
 
@@ -130,25 +130,25 @@
 
 "Domain" = "Domena";
 
-"Set recovery method" = "Postavite metodu oporavka";
+"Set recovery method" = "Postavite način oporavka";
 
 "Set recovery method (optional)" = "Postavite način oporavka (neobavezno)";
 
-"We will send recovery instructions to this email or phone number if you get locked out of your account." = "Na ovu adresu e-pošte ili telefonski broj poslat ćemo upute za oporavak računa, ako ne možete pristupiti svom računu.";
+"We will send recovery instructions to this email or phone number if you get locked out of your account." = "U slučaju da ne možete pristupiti svom računu, na ovu e-poštu ili telefonski broj poslati ćemo upute za oporavak.";
 
 "Email" = "E-pošta";
 
 "Phone" = "Telefon";
 
-"Recovery email" = "Adresa e-pošte za oporavak";
+"Recovery email" = "E-pošta za oporavak";
 
 "Recovery phone number" = "Broj mobitela za oporavak";
 
 "By clicking Next, you agree with Proton's Terms and Conditions" = "By clicking Next, you agree with Proton's Terms and Conditions";
 
-"By clicking Next, you agree with Proton's Terms and Conditions and Privacy Policy" = "By clicking Next, you agree with Proton's Terms and Conditions and Privacy Policy";
+"By clicking Next, you agree with Proton's Terms and Conditions and Privacy Policy" = "Klikom na „Sljedeće” prihvaćate Protonove uvjete i odredbe i pravila o privatnosti";
 
-"Terms and Conditions" = "Odredbe i uvjeti";
+"Terms and Conditions" = "Uvjeti i odredbe";
 
 "Privacy Policy" = "Pravila o privatnosti";
 
@@ -156,13 +156,13 @@
 
 "Skip recovery method?" = "Preskočiti metodu oporavka?";
 
-"A recovery method will help you access your account in case you forget your password or get locked out of your account." = "Metoda oporavka će vam pomoći pristupiti računu u slučaju da zaboravite lozinku ili vam se račun zaključa.";
+"A recovery method will help you access your account in case you forget your password or get locked out of your account." = "Metoda oporavka pomoći će Vam pristupiti računu u slučaju da zaboravite lozinku ili Vam se račun zaključa.";
 
-"Set recovery method" = "Postavite metodu oporavka";
+"Set recovery method" = "Postavite način oporavka";
 
-"Your account is being created" = "Vaš račun se stvara";
+"Your account is being created" = "Vaš se račun izrađuje";
 
-"This should take no more than a minute." = "Ovo ne bi trebalo trajati više od minute.";
+"This should take no more than a minute." = "Ovo ne bi trebalo trajati dulje od minute.";
 
 "Creating your account" = "Izrada vašeg računa";
 
@@ -170,135 +170,135 @@
 
 "Securing your account" = "Zaštita Vašeg računa";
 
-"Verifying your payment" = "Verifying your payment";
+"Verifying your payment" = "Potvrda Vašeg plaćanja";
 
-"Account verification" = "Verifikacija računa";
+"Account verification" = "Potvrda računa";
 
-"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:";
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "Iz sigurnosnih razloga moramo provjeriti da adresa koju ste unijeli pripada Vama. Poslali smo vam kôd za provjeru na %@. Unesite ga ispod:";
 
 "Verification code" = "Kȏd za provjeru";
 
-"Enter the 6-digit code." = "Unesite 6-znamenkasti kod.";
+"Enter the 6-digit code." = "Unesite 6-znamenkasti kôd.";
 
 "Did not receive a code?" = "Niste primili kôd?";
 
-"Terms and Conditions" = "Odredbe i uvjeti";
+"Terms and Conditions" = "Uvjeti i odredbe";
 
 "Privacy Policy" = "Pravila o privatnosti";
 
-"Invalid token request" = "Invalid token request";
+"Invalid token request" = "Zahtjev za tokenom nije valjan";
 
-"Invalid token error" = "Invalid token error";
+"Invalid token error" = "Greška neispravnog tokena";
 
 "Create user failed" = "Neuspješno stvaranje korisnika";
 
 "Invalid hashed password" = "Nevažeća hashirana lozinka";
 
-"Password can not be empty.\nPlease try again." = "Password can not be empty.\nPlease try again.";
+"Password can not be empty.\nPlease try again." = "Lozinka ne može biti prazna.\nPokušajte ponovno.";
 
-"Passwords do not match.\nPlease try again." = "Passwords do not match.\nPlease try again.";
+"Passwords do not match.\nPlease try again." = "Lozinke se ne podudaraju\nPokušajte ponovno.";
 
-"Email address already used." = "Adresa e-pošte je već u upotrebi.";
+"Email address already used." = "Adresa e-pošte se već koristi.";
 
-"Please ask your admin to configure your sub-user." = "Please ask your admin to configure your sub-user.";
+"Please ask your admin to configure your sub-user." = "Zatražite svog administratora da konfigurira vašeg podkorisnika.";
 
-"Would you like to receive a new verification code or use an alternate email address?" = "Would you like to receive a new verification code or use an alternate email address?";
+"Would you like to receive a new verification code or use an alternate email address?" = "Želite li novi kôd za potvrdu ili želite upotrijebiti drugu adresu e-pošte?";
 
-"Change email address" = "Change email address";
+"Change email address" = "Promijeni adresu e-pošte";
 
 "Congratulations" = "Čestitamo";
 
-"Your Proton Free account was successfully created." = "Your Proton Free account was successfully created.";
+"Your Proton Free account was successfully created." = "Vaš Proton Free račun je uspješno stvoren.";
 
 "Proton Free" = "Proton Free";
 
-"Your payment was confirmed and your %@ account successfully created." = "Your payment was confirmed and your %@ account successfully created.";
+"Your payment was confirmed and your %@ account successfully created." = "Vaša uplata je potvrđena i Vaš račun %@ je uspješno stvoren.";
 
-"Your Proton account was successfully created." = "Your Proton account was successfully created.";
+"Your Proton account was successfully created." = "Vaš Proton račun je uspješno stvoren.";
 
 "Enjoy the world of privacy." = "Uživajte u svijetu privatnosti.";
 
 "Cancel" = "Odustani";
 
-"Sign in" = "Prijavi se";
+"Sign in" = "Prijava";
 
 "Troubleshoot" = "Rješavanje problema";
 
-"Please choose how you want to confirm your identity." = "Please choose how you want to confirm your identity.";
+"Please choose how you want to confirm your identity." = "Odaberite kako želite potvrditi svoj identitet.";
 
-"One-time code" = "Jednokratni kod";
+"One-time code" = "Jednokratni kôd";
 
 "Security key" = "Sigurnosni ključ";
 
-"Two-Factor Authentication" = "Two-Factor Authentication";
+"Two-Factor Authentication" = "Dvostruka autentifikacija";
 
 "Present a security key linked to your Proton Account." = "Predočite sigurnosni ključ povezan s Vašim Proton računom.";
 
 "Learn more" = "Više informacija";
 
-"Invalid state. Please quit the app and try again in a few minutes." = "Invalid state. Please quit the app and try again in a few minutes.";
+"Invalid state. Please quit the app and try again in a few minutes." = "Neispravno stanje. Izađite iz aplikacije, pričekajte nekoliko minuta i pokušajte ponovno.";
 
-"There was a problem reading your security key." = "There was a problem reading your security key.";
+"There was a problem reading your security key." = "Došlo je do pogreške prilikom čitanja Vašeg sigurnosnog ključa.";
 
 "We received an authorization from a type we don't support yet." = "Zaprimili smo autorizaciju čiju vrstu još ne podržavamo.";
 
 "Fetching your security keys details" = "Dohvaćanje pojedinosti o Vašim sigurnosnim ključevima";
 
-"You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys.";
+"You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "Na Vaš račun još nisu dodani sigurnosni ključevi. Za dodavanje, posjetite odjeljak s postavkama na našoj web-stranici.";
 
-"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "Došlo je do pogreške pri dohvatu Vaših sigurnosnih ključeva. Također ih možete provjeriti na Proton %@ web stranici.";
 
-"These are the security keys registered to your account" = "Ovo su trenutno registrirani sigurnosni ključevi na Vašem računu";
+"These are the security keys registered to your account" = "Ovi su sigurnosni ključevi dodani na Vaš račun.";
 
-"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "Na Vaš račun još nisu dodani sigurnosni ključevi. Za dodavanje, posjetite Proton %@ web stranicu.";
 
 "Security Keys" = "Sigurnosni ključevi";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "Za upravljanje, dodavanje ili uklanjanje sigurnosnih ključeva, koristite Proton %@ web aplikaciju.";
 
-"Unexpected FIDO2 signature." = "Unexpected FIDO2 signature.";
+"Unexpected FIDO2 signature." = "Neočekivani FIDO2 potpis.";
 
-"We could not initiate the Secure Password update connection. Please try again." = "We could not initiate the Secure Password update connection. Please try again.";
+"We could not initiate the Secure Password update connection. Please try again." = "Nismo uspjeli uspostaviti vezu za ažuriranje sigurne lozinke. Pokušajte ponovno.";
 
-"Join %@" = "Join %@";
+"Join %@" = "Pridružite se %@";
 
-"%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
+"%@ added you to their Proton organization." = "%@ Vas je dodao svojoj Proton organizaciji";
 
-"Continue" = "Nastavite";
+"Continue" = "Nastavi";
 
-"Set a backup password to continue. This password will allow you to sign in and recover your data if you get locked out of your Proton Account, so make sure to keep it somewhere safe." = "Set a backup password to continue. This password will allow you to sign in and recover your data if you get locked out of your Proton Account, so make sure to keep it somewhere safe.";
+"Set a backup password to continue. This password will allow you to sign in and recover your data if you get locked out of your Proton Account, so make sure to keep it somewhere safe." = "Za nastavak, postavite pričuvnu lozinku. Ona će Vam omogućiti prijavu i oporavak podataka ako izgubite pristup svojem Proton računu, stoga ju čuvajte na sigurnom.";
 
-"Backup password" = "Rezervna lozinka";
+"Backup password" = "Pričuvna lozinka";
 
-"Repeat backup password" = "Ponovite rezervnu lozinku";
+"Repeat backup password" = "Ponovi pričuvnu lozinku";
 
 "Password cannot be empty" = "Lozinka ne može biti prazna";
 
 "Password must contain at least 8 characters" = "Lozinka mora sadržavati najmanje 8 znakova";
 
-"Password doesn't match" = "Password doesn't match";
+"Password doesn't match" = "Lozinke se ne podudaraju";
 
 "Sign-in requested on another device. Was it you?" = "Zatražena je prijava na drugom uređaju. Jeste li to Vi?";
 
-"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
+"Enter the confirmation code we sent on your other device for %@." = "Unesite kôd za potvrdu %@ koji smo poslali na Vaš drugi uređaj.";
 
 "Confirmation code" = "Kôd za potvrdu";
 
 "If you didn't make this request, cancel it now." = "Ako niste poslali ovaj zahtjev, otkažite ga sada.";
 
-"Yes, it was me" = "Da, to sam ja";
+"Yes, it was me" = "Da, to sam bio ja";
 
-"No, it wasn't me" = "Ne, to nisam ja";
+"No, it wasn't me" = "Ne, to nisam bio ja";
 
 "Share the confirmation code with your administrator" = "Podijelite kôd za potvrdu s Vašim administratorom";
 
 "Approve the sign-in from another device" = "Potvrdi prijavu s drugog uređaja";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Kako bismo bili sigurni da se zaista Vi pokušavate prijaviti, podijelite kôd za potvrdu s Vašim administratorom %@ kako bi mogli odobriti Vaš zahtjev za %@.";
 
-"To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "Da bismo bili sigurni da ste to Vi, provjerite kôd za potvrdu i odobrite prijavu s drugog uređaja.";
+"To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "Kako bismo bili sigurni da se zaista Vi pokušavate prijaviti, provjerite kôd za potvrdu i odobrite prijavu s drugog uređaja.";
 
-"Use backup password instead" = "Use backup password instead";
+"Use backup password instead" = "Umjesto toga koristite pričuvnu lozinku";
 
 "Ask administrator for help" = "Pitaj administratora za pomoć";
 
@@ -306,175 +306,175 @@
 
 "Operation couldn't be completed. Please try again." = "Radnju nije bilo moguće dovršiti. Pokušajte ponovno.";
 
-"Enter your backup password" = "Unesite rezervnu lozinku";
+"Enter your backup password" = "Unesite Vašu pričuvnu lozinku";
 
-"To make sure it’s really you trying to sign-in, please enter your backup password." = "Da bismo bili sigurni da ste to Vi, unesite Vašu rezervnu lozinku.";
+"To make sure it’s really you trying to sign-in, please enter your backup password." = "Kako bismo bili sigurni da se zaista Vi pokušavate prijaviti, unesite Vašu pričuvnu lozinku.";
 
-"Access granted" = "Access granted";
+"Access granted" = "Pristup je odobren";
 
-"Access denied" = "Pristup odbijen";
+"Access denied" = "Pristup je odbijen";
 
-"For your security, you have been signed out of all your other active devices. Before accessing your account, you’ll need to enter a new backup password." = "For your security, you have been signed out of all your other active devices. Before accessing your account, you’ll need to enter a new backup password.";
+"For your security, you have been signed out of all your other active devices. Before accessing your account, you’ll need to enter a new backup password." = "Radi Vaše sigurnosti, odjavljeni ste iz svih ostalih aktivnih uređaja. Prije pristupa svom računu, morat ćete unijeti novu pričuvnu lozinku.";
 
-"Contact your administrator if the problem persists." = "Contact your administrator if the problem persists.";
+"Contact your administrator if the problem persists." = "Ako se problem nastavi, kontaktirajte svog administratora";
 
 "Back to sign-in" = "Natrag na prijavu";
 
-"Ask your administrator for access?" = "Ask your administrator for access?";
+"Ask your administrator for access?" = "Zatražiti administratora pristup?";
 
-"This will sign you out of your other devices and you will have to create a new backup password." = "This will sign you out of your other devices and you will have to create a new backup password.";
+"This will sign you out of your other devices and you will have to create a new backup password." = "Ovo će Vas odjaviti iz Vaših drugih uređaja i morati ćete stvoriti novu pričuvnu lozinku.";
 
-"Grant access to user?" = "Grant access to user?";
+"Grant access to user?" = "Odobriti korisniku pristup?";
 
-"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ traži Vašu pomoć za prijavu u njihov Proton račun pomoću jedinstvene prijave.\n\n Unesite kôd za potvrdu koji smo poslali korisniku.";
 
-"Grant access" = "Grant access";
+"Grant access" = "Odobri pristup";
 
-"Deny access" = "Deny access";
+"Deny access" = "Odbij pristup";
 
-"Signing you in" = "Prijavljujemo vas";
+"Signing you in" = "Prijavljujemo Vas";
 
-"to your organization" = "to your organization";
+"to your organization" = "u Vašu organizaciju";
 
-"Sign in with single sign-on" = "Sign in with single sign-on";
+"Sign in with single sign-on" = "Prijava jedinstvenom prijavom";
 
-"Your organization uses SSO. Continue to sign in with your third-party SSO provider." = "Your organization uses SSO. Continue to sign in with your third-party SSO provider.";
+"Your organization uses SSO. Continue to sign in with your third-party SSO provider." = "Vaša organizacija koristi jedinstvenu prijavu (SSO). Nastavite s prijavom koristeći SSO pružatelja usluga treće strane.";
 
 "Unknown" = "Nepoznato";
 
-"Set backup password" = "Set backup password";
+"Set backup password" = "Postavi pričuvnu lozinku";
 
-"Email is invalid" = "Email is invalid";
+"Email is invalid" = "e-pošta nije ispravna";
 
-"Please enter your Proton Account email." = "Please enter your Proton Account email.";
+"Please enter your Proton Account email." = "Unesite e-poštu Vašeg Proton računa";
 
-"Password not valid" = "Password not valid";
+"Password not valid" = "Lozinka nije ispravna";
 
 "Passphrase not found" = "Frazna lozinka nije pronađena";
 
-"Open the Proton app on your phone" = "Open the Proton app on your phone";
+"Open the Proton app on your phone" = "Otvorite Proton aplikaciju na Vašem telefonu";
 
-"Tap into Settings, then tap Sign in to another device" = "Tap into Settings, then tap Sign in to another device";
+"Tap into Settings, then tap Sign in to another device" = "Dodirnite Postavke, zatim Prijava na drugom uređaju";
 
-"Tap Scan QR code" = "Tap Scan QR code";
+"Tap Scan QR code" = "Dodirnite skeniranje QR kôda";
 
-"Scan this code with your phone camera to sign in instantly." = "Scan this code with your phone camera to sign in instantly.";
+"Scan this code with your phone camera to sign in instantly." = "Za trenutačnu prijavu, skenirajte ovaj kôd kamerom svojeg telefona.";
 
-"Sign in to another device" = "Sign in to another device";
+"Sign in to another device" = "Prijava na drugom uređaju";
 
-"Sign in with your QR code" = "Sign in with your QR code";
+"Sign in with your QR code" = "Prijava QR kôdom";
 
-"Use this device to scan the QR code displayed on the device you want to sign in to. Both devices will stay active." = "Use this device to scan the QR code displayed on the device you want to sign in to. Both devices will stay active.";
+"Use this device to scan the QR code displayed on the device you want to sign in to. Both devices will stay active." = "Ovim uređajem skenirajte QR kôd prikazan na uređaju kojim se želite prijaviti. Oba će uređaja ostati aktivna.";
 
-"To access the QR code, tap the **Sign in with QR code** button on the sign-in screen." = "To access the QR code, tap the **Sign in with QR code** button on the sign-in screen.";
+"To access the QR code, tap the **Sign in with QR code** button on the sign-in screen." = "Za pristup QR kôdu, dodirnite tipku **Prijava s QR kodom** na ekranu za prijavu.";
 
 "Watch out for messages that contain a QR code. Never scan a QR code from a website or a person you don't trust." = "Watch out for messages that contain a QR code. Never scan a QR code from a website or a person you don't trust.";
 
-"Proton will never ask you to scan a QR code that does not come from the domain **proton.me**." = "Proton will never ask you to scan a QR code that does not come from the domain **proton.me**.";
+"Proton will never ask you to scan a QR code that does not come from the domain **proton.me**." = "Proton Vas nikada neće tražiti da skenirate QR kôd koji ne dolazi s domene **proton.me**.";
 
-"Scan QR code" = "Skeniraj QR kod";
+"Scan QR code" = "Skeniraj QR kôd";
 
 "Authenticate to access the QR code scanner" = "Autentificirajte se za pristup skeneru QR koda";
 
-"Place QR code within the square" = "Place QR code within the square";
+"Place QR code within the square" = "Postavite QR kôd unutar okvira";
 
-"Verifying..." = "Potvrđivanje...";
+"Verifying..." = "Potvrđivanje…";
 
-"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
+"You’re signed in to %@ on the other device." = "Prijavljeni ste na %@ na drugom uređaju.";
 
-"You're signed in" = "You're signed in";
+"You're signed in" = "Prijavljeni ste";
 
-"Got it" = "Got it";
+"Got it" = "Shvaćam";
 
-"Code not recognized. Try again." = "Kod nije prepoznat. Pokušajte ponovno.";
+"Code not recognized. Try again." = "Kôd nije prepoznat. Pokušajte ponovno.";
 
-"Tip: Never scan a QR code from a website or a person you don’t trust. Proton will never ask you to scan a QR code that doesn’t come from the domain account.proton.me." = "Savjet: nikada ne skenirajte QR kod s web-stranice ili od osobe kojoj ne vjerujete. Proton Vas nikad neće tražiti da skenirate QR kod koji ne potječe s domene account.proton.me.";
+"Tip: Never scan a QR code from a website or a person you don’t trust. Proton will never ask you to scan a QR code that doesn’t come from the domain account.proton.me." = "Savjet: nikada ne skenirajte QR kôd na web stranici ili od osobe kojoj ne vjerujete. Proton Vas nikad neće tražiti da skenirate QR kôd koji ne dolazi s domene account.proton.me.";
 
-"Camera Access Denied." = "Camera Access Denied.";
+"Camera Access Denied." = "Odbijen pristup kameri";
 
-"The permission to use the Camera is off. Please enable it from the Settings." = "The permission to use the Camera is off. Please enable it from the Settings.";
+"The permission to use the Camera is off. Please enable it from the Settings." = "Isključeno je dopuštenje za korištenje kamere. Uključite u Postavkama.";
 
-"Go to Settings" = "Go to Settings";
+"Go to Settings" = "Idi u Postavke";
 
-"to Proton %@" = "to Proton %@";
+"to Proton %@" = "za Proton %@";
 
-"Something went wrong" = "Something went wrong";
+"Something went wrong" = "Nešto je pošlo po zlu";
 
-"We couldn't sign you in. Please scan a new QR code to try again." = "We couldn't sign you in. Please scan a new QR code to try again.";
+"We couldn't sign you in. Please scan a new QR code to try again." = "Nismo Vas mogli prijaviti. Za ponovni pokušaj, skenirajte novi QR kôd.";
 
-"We couldn't sign you in. Please sign in with your password." = "We couldn't sign you in. Please sign in with your password.";
+"We couldn't sign you in. Please sign in with your password." = "Nismo Vas mogli prijaviti. Prijavite se lozinkom.";
 
-"New QR code" = "New QR code";
+"New QR code" = "Novi QR kôd";
 
-"Allow access to camera" = "Allow access to camera";
+"Allow access to camera" = "Dopusti pristup kameri";
 
-"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "Za skeniranje QR koda i prijavu na drugi uređaj, dopustite aplikaciji Proton %@ pristup kameri.";
 
-"You're always in control: You can change this anytime in your device settings." = "Uvijek imate kontrolu: ovo možete promijeniti bilo kada u postavkama uređaja.";
+"You're always in control: You can change this anytime in your device settings." = "Uvijek imate kontrolu: ovo možete promijeniti bilo kada u postavkama Vašeg uređaja.";
 
 "Settings" = "Postavke";
 
-"We couldn't load the QR code" = "Nismo mogli učitati QR kod";
+"We couldn't load the QR code" = "Nismo mogli učitati QR kôd";
 
 "Retry" = "Pokušaj ponovno";
 
-"Welcome to Proton VPN" = "Welcome to Proton VPN";
+"Welcome to Proton VPN" = "Dobrodošli u Proton VPN";
 
-"Browse privately, access blocked content, and enjoy digital freedom." = "Browse privately, access blocked content, and enjoy digital freedom.";
+"Browse privately, access blocked content, and enjoy digital freedom." = "Privatno pregledavajte, pristupite blokiranom sadržaju i uživajte u digitalnoj slobodi.";
 
-"Certified no-logs VPN" = "Certified no-logs VPN";
+"Certified no-logs VPN" = "VPN, potvrđeno bez zapisa";
 
-"Continue as guest" = "Continue as guest";
+"Continue as guest" = "Nastavite kao gost";
 
-"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@).";
+"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "Korištenjem ove aplikacije slažete se s [Uvjetima i odredbama](%1$@) i prihvaćate naša [Pravila o privatnosti](%2$@).";
 
-"Tap **Scan QR code**" = "Tap **Scan QR code**";
+"Tap **Scan QR code**" = "Dodirnite **Skeniraj QR kôd**";
 
-"Tap into **Settings**, then tap **Sign in to another device**" = "Tap into **Settings**, then tap **Sign in to another device**";
+"Tap into **Settings**, then tap **Sign in to another device**" = "Dodirnite **Postavke**, zatim dodirnite **Prijava na drugi uređaj**";
 
-"Password must contain:" = "Password must contain:";
+"Password must contain:" = "Lozinka mora sadržavati:";
 
-"Access shared" = "Pristup podijeljen";
+"Access shared" = "Pristup je podijeljen";
 
 "Back to settings" = "Natrag na postavke";
 
 "How to sign in using another device" = "Kako se prijaviti pomoću drugog uređaja";
 
-"Get another device that’s signed in to your Proton Account" = "Uzmite drugi uređaj na kojem ste prijavljeni u svoj Proton račun";
+"Get another device that’s signed in to your Proton Account" = "Uzmite drugi uređaj na kojem ste već prijavljeni u svoj Proton račun";
 
 "Using that device, open any Proton app and select **Settings**" = "Koristeći taj uređaj, otvorite bilo koju Proton aplikaciju i odaberite **Postavke**";
 
 "Select **Sign in on another device → Scan QR code**" = "Odaberite **Prijava na drugi uređaj → Skeniraj QR kod**";
 
-"Scan the code to sign in" = "Skenirajte kod za prijavu";
+"Scan the code to sign in" = "Skenirajte kôd za prijavu";
 
 "We couldn't sign you in" = "Nismo Vas uspjeli prijaviti";
 
-"Try generating a new QR code." = "Pokušajte generirati novi QR kod.";
+"Try generating a new QR code." = "Pokušajte generirati novi QR kôd.";
 
-"Generate QR code" = "Generiraj QR kod";
+"Generate QR code" = "Generiraj QR kôd";
 
 "Please try another sign in method." = "Pokušajte s drugim načinom prijave.";
 
 "Sign in on another device" = "Prijava na drugi uređaj";
 
-"How to sign in with QR code" = "Kako se prijaviti pomoću QR koda";
+"How to sign in with QR code" = "Kako se prijaviti s QR kodom";
 
 "Allow camera access" = "Dopusti pristup kameri";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "Za prijavu s QR kodom, aplikaciji %@ trebate dati pristup kameri. Ovo možete učiniti u postavkama uređaja.";
 
-"Position QR code inside the square" = "Postavite QR kod unutar kvadrata";
+"Position QR code inside the square" = "Postavite QR kôd unutar okvira";
 
-"Sign in with QR code" = "Prijavi se pomoću QR koda";
+"Sign in with QR code" = "Prijava s QR kodom";
 
 "Open any Proton app on the device you want to sign in to" = "Otvorite bilo koju Proton aplikaciju na uređaju na kojem se želite prijaviti";
 
 "On the sign-in screen, select **Forgot password** or **Trouble signing in?** (on mobile apps, select **Help**)" = "Na zaslonu za prijavu, odaberite **Zaboravljena lozinka** ili **Problemi s prijavom?** (u mobilnim aplikacijama odaberite **Pomoć**)";
 
-"Select **Sign in with QR code**. A QR code will appear." = "Odaberite **Prijavi se pomoću QR koda**. Pojavit će se QR kod.";
+"Select **Sign in with QR code**. A QR code will appear." = "Odaberite **Prijava s QR kodom**. Pojavit će se QR kôd.";
 
-"On this device, press **Scan QR code** and scan the code." = "Na ovom uređaju pritisnite **Skeniraj QR kod** i skenirajte kod.";
+"On this device, press **Scan QR code** and scan the code." = "Na ovom uređaju dodirnite **Skeniraj QR kôd** i skenirajte ga.";
 
 "Security tips" = "Sigurnosni savjeti";
 
@@ -488,6 +488,6 @@
 
 "**Security tips**" = "**Sigurnosni savjeti**";
 
-"SSO configuration error" = "SSO configuration error";
+"SSO configuration error" = "Greška u konfiguraciji SSO-a";
 
-"Failed to obtain SSO response token" = "Failed to obtain SSO response token";
+"Failed to obtain SSO response token" = "Nije uspjelo dobivanje tokena SSO odgovora";

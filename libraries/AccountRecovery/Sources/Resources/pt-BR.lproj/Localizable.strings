@@ -6,9 +6,9 @@
 
 "Grace_View_Title" = "Redefinição de senha";
 
-"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
+"We received a password reset request for **%@**." = "Recebemos uma solicitação de redefinição de senha para **%@**";
 
-"We received a password reset request for %@." = "We received a password reset request for %@";
+"We received a password reset request for %@." = "Recebemos uma solicitação de redefinição de senha para %@";
 
 "If you didn't ask to reset your password, **cancel this request now**." = "Se você não solicitou a redefinição da sua senha, **cancele este pedido agora**.";
 
@@ -18,7 +18,7 @@
 
 "Insecure_View_line1" = "Agora você pode alterar a senha da sua conta ";
 
-"You can change your password in %@." = "You can change your password in %@.";
+"You can change your password in %@." = "Você pode alterar sua senha em %@.";
 
 "To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "Para confirmar que é realmente você tentando redefinir sua senha, aguardamos 72 horas antes de aprovar as solicitações.";
 
@@ -44,9 +44,9 @@
 
 "If you didn't ask to reset your password, cancel this request now." = "Se você não solicitou a redefinição da sua senha, cancele este pedido agora.";
 
-"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
+"We received a password reset request for **%@**." = "Recebemos uma solicitação de redefinição de senha para **%@**.";
 
-"We received a password reset request for %@." = "We received a password reset request for %@.";
+"We received a password reset request for %@." = "Recebemos uma solicitação de redefinição de senha para %@.";
 
 "Password reset cancelled" = "A redefinição de senha foi cancelada";
 
@@ -70,7 +70,7 @@
 
 "You can now reset your password" = "Você pode redefinir sua senha agora";
 
-"Reset available until %@." = "Reset available until %@.";
+"Reset available until %@." = "Redefinição disponível até %@.";
 
 "Change device to continue" = "Altere o dispositivo para continuar";
 
@@ -78,4 +78,4 @@
 
 "To reset your password, go back to your active session on the originating device." = "Para redefinir sua senha, volte para sua sessão ativa no dispositivo original.";
 
-"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "Você tem %@ para redefinir sua senha.\nVocê precisará fazer isso no dispositivo e no navegador de onde fez o pedido de redefinição de senha.\nSe você não solicitou a redefinição da sua senha, cancele o pedido agora.";

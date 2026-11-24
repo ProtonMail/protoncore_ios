@@ -22,7 +22,7 @@
 
 "Wrong payment token status. Please relaunch the app. If error persists, contact support." = "Feil status på betalingstoken. Start appen på nytt. Hvis problemet vedvarer, kontakt kundestøtte.";
 
-"Do you want to activate the purchase for %@ address?" = "Do you want to activate the purchase for %@ address?";
+"Do you want to activate the purchase for %@ address?" = "Ønsker du å aktivere kjøpet for %@-adresse?";
 
 "Yes, activate it for " = "Ja, aktiver det for ";
 

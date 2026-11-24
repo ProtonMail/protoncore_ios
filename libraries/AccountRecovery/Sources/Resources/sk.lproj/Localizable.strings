@@ -6,7 +6,7 @@
 
 "Grace_View_Title" = "Obnovenie hesla";
 
-"We received a password reset request for **%@**." = "Prijali sme žiadosť o resetovanie hesla pre **%@**";
+"We received a password reset request for **%@**." = "Prijali sme žiadosť o obnovenie hesla pre **%@**";
 
 "We received a password reset request for %@." = "Prijali sme žiadosť o resetovanie hesla pre %@";
 

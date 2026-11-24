@@ -16,9 +16,9 @@
 
 "You cannot manage subscriptions inside the mobile application." = "Abonnements können nicht innerhalb der mobilen App verwaltet werden.";
 
-"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
+"Your plan will automatically renew on %@" = "Dein Abonnement verlängert sich automatisch am %@";
 
-"Current plan will expire on %@" = "Current plan will expire on %@";
+"Current plan will expire on %@" = "Das aktuelle Abonnement ist noch bis zum %@ gültig.";
 
 "Contact an administrator to make changes to your Proton subscription." = "Wende dich an einen Administrator, um Änderungen an deinem Proton-Abonnement vorzunehmen.";
 
@@ -96,7 +96,7 @@
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "Get %@";
+"Get %@" = "%@ kaufen";
 
 "Get Proton for free" = "Proton kostenlos erhalten";
 

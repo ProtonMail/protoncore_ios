@@ -6,9 +6,9 @@
 
 "pmsettings-settings-system-settings-language-title" = "Jezik";
 
-"pmsettings-settings-system-settings-language-description" = "U postavkama sustava možete odabrati željeni jezik.";
+"pmsettings-settings-system-settings-language-description" = "Željeni jezik možete odabrati u postavkama sustava.";
 
-"pmsettings-settings-system-settings-language-button" = "Postavite jezik u postavkama sustava.";
+"pmsettings-settings-system-settings-language-button" = "Jezik postavite u postavkama sustava.";
 
 "pmsettings-settings-system-settings-notifications-title" = "Obavijesti";
 
@@ -24,7 +24,7 @@
 
 "pmsettings-settings-about-terms" = "Uvjeti korištenja";
 
-"pmsettings-settings-footer" = "App Version: %@";
+"pmsettings-settings-footer" = "Verzija aplikacije: %@";
 
 "Bug report" = "Izvješće o grešci";
 
@@ -32,8 +32,8 @@
 
 "Title" = "Naslov";
 
-"What went wrong" = "Što je bilo pogrešno";
+"What went wrong" = "Što se dogodilo";
 
-"Please describe the problem in as much detail as you can. If there was an error message, let us know what it said. Minimum 10 characters." = "Čim detaljnije opišite problem. Ako se pojavila poruka o grešci, napišite nam što je pisalo u njoj. Najmanje 10 znakova.";
+"Please describe the problem in as much detail as you can. If there was an error message, let us know what it said. Minimum 10 characters." = "Čim detaljnije opišite problem. Ako se pojavila poruka o grešci, napišite što je u njoj pisalo. Najmanje 10 znakova.";
 
-"Your report was sent successfully" = "Vaše izvješće je uspješno poslano";
+"Your report was sent successfully" = "Vaše je izvješće uspješno poslano";

@@ -18,13 +18,13 @@
 
 "Search country" = "Søk etter land";
 
-"Code sent to %@" = "Code sent to %@";
+"Code sent to %@" = "Kode sendt til %@";
 
 "Request new code?" = "Be om en ny kode?";
 
 "Resend" = "Send på nytt";
 
-"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
+"Get a replacement code sent to %@." = "Få en erstatningskode sendt til %@.";
 
 "Request new code" = "Be om en ny kode";
 
@@ -70,7 +70,7 @@
 
 "Proton address required" = "Proton-adresse kreves";
 
-"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "Du behøver en Proton-e-postadresse for å bruke Proton Mail og Proton Calendar.\nDu vil fremdeles være i stand til å bruke %@ for å logge på, og for å gjenopprette kontoen din.";
 
 "Username" = "Brukernavn";
 
@@ -174,7 +174,7 @@
 
 "Account verification" = "Kontoverifisering";
 
-"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:";
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For å ivareta din sikkerhet, må vi verifisere at den adressen du oppga tilhører deg. Vi sendte en verifiseringskode til %@. Skriv inn koden nedenfor:";
 
 "Verification code" = "Verifiseringskode";
 
@@ -212,7 +212,7 @@
 
 "Proton Free" = "Proton Free";
 
-"Your payment was confirmed and your %@ account successfully created." = "Your payment was confirmed and your %@ account successfully created.";
+"Your payment was confirmed and your %@ account successfully created." = "Betalingen ble bekreftet og din %@-konto ble opprettet.";
 
 "Your Proton account was successfully created." = "Proton-kontoen din ble opprettet.";
 
@@ -246,23 +246,23 @@
 
 "You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "Du har ennå ingen sikkerhetsnøkler registrert på kontoen din. Gå til innstillingsdelen på nettstedet vårt for å legge til sikkerhetsnøkler.";
 
-"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "Det oppstod en feil under henting av sikkerhetsnøklene dine. Du kan også sjekke dem på Proton %@-nettstedet.";
 
 "These are the security keys registered to your account" = "Dette er sikkerhetsnøklene som er registrert på kontoen din";
 
-"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "Du har ennå ingen sikkerhetsnøkler registrert på kontoen din. Bruk nettapplikasjonen Proton %@ for å legge til sikkerhetsnøkler.";
 
 "Security Keys" = "Sikkerhetsnøkler";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "For å administrere, legge til eller fjerne sikkerhetsnøkler, bruk nettapplikasjonen Proton %@.";
 
 "Unexpected FIDO2 signature." = "Uventet FIDO2-signatur.";
 
 "We could not initiate the Secure Password update connection. Please try again." = "Vi kan ikke starte oppdateringstilkoblingen for sikkert passord. Prøv på nytt.";
 
-"Join %@" = "Join %@";
+"Join %@" = "Bli med i %@";
 
-"%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
+"%@ added you to their Proton organization." = "%@ la deg til i deres Proton-organisasjon.";
 
 "Continue" = "Fortsett";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "Pålogging forespurt på en annen enhet. Var det deg?";
 
-"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
+"Enter the confirmation code we sent on your other device for %@." = "Skriv inn bekreftelseskoden vi sendte på den andre enheten din for %@.";
 
 "Confirmation code" = "Bekreftelseskode";
 
@@ -380,7 +380,7 @@
 
 "Verifying..." = "Verifiserer...";
 
-"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
+"You’re signed in to %@ on the other device." = "Du er logget på %@ på den andre enheten.";
 
 "You're signed in" = "Du er logget på";
 
@@ -396,7 +396,7 @@
 
 "Go to Settings" = "Gå til innstillinger";
 
-"to Proton %@" = "to Proton %@";
+"to Proton %@" = "til Proton %@";
 
 "Something went wrong" = "Noe gikk galt";
 
@@ -408,7 +408,7 @@
 
 "Allow access to camera" = "Tillat tilgang til kamera";
 
-"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "For å skanne en QR-kode og logge på en annen enhet, må du gi Proton %@ tilgang til kameraet ditt.";
 
 "You're always in control: You can change this anytime in your device settings." = "Du har alltid kontrollen: du kan endre dette når som helst i enhetsinnstillingene.";
 
@@ -426,7 +426,7 @@
 
 "Continue as guest" = "Fortsett som gjest";
 
-"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@).";
+"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "Ved å bruke denne appen godtar du våre [vilkår og betingelser](%1$@) og bekrefter vår [personvernerklæring](%2$@).";
 
 "Tap **Scan QR code**" = "Trykk på **Skann QR-kode**";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "Tillat kameratilgang";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "For å logge på med QR-kode må du gi Proton %@ tilgang til kameraet ditt. Du kan gjøre dette i enhetsinnstillingene.";
 
 "Position QR code inside the square" = "Plasser QR-koden innenfor firkanten";
 

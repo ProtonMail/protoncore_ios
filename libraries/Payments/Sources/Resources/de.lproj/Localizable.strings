@@ -22,7 +22,7 @@
 
 "Wrong payment token status. Please relaunch the app. If error persists, contact support." = "Ungültiger Status des Zahlungs-Token. Bitte starte die App neu. Sollte der Fehler weiterhin bestehen, kontaktiere bitte den Support.";
 
-"Do you want to activate the purchase for %@ address?" = "Do you want to activate the purchase for %@ address?";
+"Do you want to activate the purchase for %@ address?" = "Möchtest du den Kauf für die E-Mail-Adresse %@ bestätigen?";
 
 "Yes, activate it for " = "Ja, aktivieren für ";
 

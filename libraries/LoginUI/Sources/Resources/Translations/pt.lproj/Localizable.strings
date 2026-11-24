@@ -18,13 +18,13 @@
 
 "Search country" = "Pesquisar país";
 
-"Code sent to %@" = "Code sent to %@";
+"Code sent to %@" = "Código enviado para %@";
 
 "Request new code?" = "Pedir novo código?";
 
 "Resend" = "Reenviar";
 
-"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
+"Get a replacement code sent to %@." = "Enviar um novo código para %@.";
 
 "Request new code" = "Pedir novo código";
 
@@ -70,7 +70,7 @@
 
 "Proton address required" = "Endereço Proton obrigatório";
 
-"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "Precisa de um endereço de e-mail Proton para utilizar o Proton Mail e o Proton Calendar.\nAinda poderá utilizar %@ para iniciar sessão e recuperar a sua conta.";
 
 "Username" = "Utilizador";
 
@@ -174,7 +174,7 @@
 
 "Account verification" = "Verificação da conta";
 
-"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:";
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "Por motivos de segurança, é necessário confirmar que o endereço introduzido lhe pertence. Enviámos um código de verificação para %@. Introduza o código abaixo:";
 
 "Verification code" = "Código de verificação";
 
@@ -212,7 +212,7 @@
 
 "Proton Free" = "Proton Free";
 
-"Your payment was confirmed and your %@ account successfully created." = "Your payment was confirmed and your %@ account successfully created.";
+"Your payment was confirmed and your %@ account successfully created." = "O pagamento foi confirmado e a sua conta %@ foi criada.";
 
 "Your Proton account was successfully created." = "A sua conta Proton foi criada.";
 
@@ -246,23 +246,23 @@
 
 "You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "Ainda não tem nenhuma chave de segurança inscrita na sua conta. Consulte a secção de definições no nosso sítio web para adicionar chaves de segurança.";
 
-"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "Ocorreu um erro ao obter as suas chaves de segurança. Também as pode verificar no sítio web da Proton %@.";
 
 "These are the security keys registered to your account" = "Estas são as chaves de segurança registadas na sua conta.";
 
-"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "Ainda não tem nenhuma chave de segurança cadastrada na sua conta. Use a aplicação web do Proton %@ para adicionar chaves de segurança.";
 
 "Security Keys" = "Chaves de segurança";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "Para gerir, adicionar ou remover as chaves de segurança, use a aplicação web do Proton %@.";
 
 "Unexpected FIDO2 signature." = "Assinatura FIDO2 inesperada.";
 
 "We could not initiate the Secure Password update connection. Please try again." = "Não foi possível iniciar a conexão de atualização de palavra-passe segura. Tente novamente.";
 
-"Join %@" = "Join %@";
+"Join %@" = "Aderir a %@";
 
-"%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
+"%@ added you to their Proton organization." = "%@ adicionou-o à respetiva organização Proton.";
 
 "Continue" = "Continuar";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "Solicitação de início de sessão noutro dispositivo. Foi você?";
 
-"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
+"Enter the confirmation code we sent on your other device for %@." = "Introduza o código de confirmação que enviámos para %@ noutro dispositivo.";
 
 "Confirmation code" = "Código de confirmação";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "Aprove o inicio de sessão a partir de outro dispositivo";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Para confirmar que é realmente quem está a tentar iniciar sessão, partilhe o código de confirmação com o administrador %@ para este poder aprovar o pedido de %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "Para garantir que realmente é você a tentar entrar na sua conta, verifique o código de confirmação e aprove a solicitação em outro dispositivo.";
 
@@ -326,7 +326,7 @@
 
 "Grant access to user?" = "Conceder o acesso ao utilizador?";
 
-"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ está a pedir-lhe ajuda para iniciar sessão na respetiva conta Proton através do início de sessão único (SSO).\n\nIntroduza o código de confirmação que enviámos a este utilizador.";
 
 "Grant access" = "Conceder acesso";
 
@@ -380,7 +380,7 @@
 
 "Verifying..." = "Verificação...";
 
-"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
+"You’re signed in to %@ on the other device." = "Iniciou sessão em %@ no outro dispositivo.";
 
 "You're signed in" = "Iniciou sessão";
 
@@ -396,7 +396,7 @@
 
 "Go to Settings" = "Ir para as Definições";
 
-"to Proton %@" = "to Proton %@";
+"to Proton %@" = "para Proton %@";
 
 "Something went wrong" = "Ocorreu um erro.";
 
@@ -408,7 +408,7 @@
 
 "Allow access to camera" = "Permitir o acesso à câmara";
 
-"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "Para ler um código QR e iniciar sessão noutro dispositivo, conceda à Proton %@ acesso à sua câmara.";
 
 "You're always in control: You can change this anytime in your device settings." = "Está sempre no controlo: pode alterar isto a qualquer altura nas definições do seu dispositivo.";
 
@@ -426,7 +426,7 @@
 
 "Continue as guest" = "Continuar como convidado";
 
-"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@).";
+"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "Ao utilizar esta aplicação, aceita os nossos [Termos e Condições](%1$@) e a nossa [Política de Privacidade](%2$@).";
 
 "Tap **Scan QR code**" = "Toque em **Ler o código QR**.";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "Permitir o acesso à câmara";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "Para iniciar sessão com o código QR, terá de permitir que o Proton %@ aceda à sua câmara. Pode fazê-lo nas definições do seu dispositivo.";
 
 "Position QR code inside the square" = "Coloque o código QR no quadrado.";
 
