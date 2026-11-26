@@ -77,13 +77,27 @@ github:mirror:
   allow_failure: false
   interruptible: false
   needs: []
+  image: ubuntu:26.04
+  tags:
+    - shared-small
+  variables:
+    LC_ALL: "C.UTF-8"
+    LANG: "C.UTF-8"
   before_script:
+    - apt update && apt install -y git zsh openssh-client connect-proxy
     - eval "$(ssh-agent -s)"
     - mkdir -p ~/.ssh
-    - ssh-keyscan github.com >> ~/.ssh/known_hosts
+    - cat ci/github_known_hosts >> ~/.ssh/known_hosts
+    - |
+      cat >> ~/.ssh/config <<EOF
+      Host github.com
+        HostName ssh.github.com
+        User git
+        Port 443
+        ProxyCommand connect-proxy -H $http_proxy %h %p
+      EOF
   script:
     - zsh scripts/mirror_to_github.sh develop
-  extends: .tart_runner
 
 #
 # --- Linting ---
