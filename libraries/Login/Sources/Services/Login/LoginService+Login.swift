@@ -36,23 +36,27 @@ extension LoginService: Login {
 
     @available(*, deprecated, renamed: "validateAndAuthenticateSSO", message: "Remove as part of GSSO")
     public func processResponseToken(idpEmail: String, responseToken: SSOResponseToken, completion: @escaping (Result<LoginStatus, LoginError>) -> Void) {
-        if responseToken.uid != apiService.sessionUID,
+        if responseToken.uid != ssoSessionUID,
            responseToken.uid.caseInsensitiveCompare("notimplementedyet") != .orderedSame {
-            assertionFailure("response token UID is not equal to apiService UID and it should.")
+            assertionFailure("response token UID is not equal to the SSO session UID and it should.")
         }
         authenticateWithSSO(idpEmail: idpEmail, responseToken: responseToken, completion: completion)
     }
 
     public func validateAndAuthenticateSSO(idpEmail: String, responseToken: SSOResponseToken) async throws -> LoginStatus {
-        if responseToken.uid != apiService.sessionUID,
+        if responseToken.uid != ssoSessionUID,
            responseToken.uid.caseInsensitiveCompare("notimplementedyet") != .orderedSame {
-            assertionFailure("response token UID is not equal to apiService UID and it should.")
+            assertionFailure("response token UID is not equal to the SSO session UID and it should.")
         }
         return try await authenticateWithSSO(idpEmail: idpEmail, responseToken: responseToken)
     }
 
-    public func getSSORequest(challenge ssoChallengeResponse: SSOChallengeResponse) async -> (request: URLRequest?, error: String?) {
-        let accessToken: (token: String?, error: String?) = await withCheckedContinuation { continuation in
+    private var ssoSessionUID: String {
+        authManager.loginSessionCredential?.sessionID ?? apiService.sessionUID
+    }
+
+    private func storedAccessToken() async -> (token: String?, error: String?) {
+        await withCheckedContinuation { continuation in
             apiService.fetchAuthCredentials { result in
                 switch result {
                 case .found(let credentials):
@@ -64,6 +68,16 @@ extension LoginService: Login {
                 }
             }
         }
+    }
+
+    public func getSSORequest(challenge ssoChallengeResponse: SSOChallengeResponse) async -> (request: URLRequest?, error: String?) {
+        let loginSessionCredential = authManager.loginSessionCredential
+        let accessToken: (token: String?, error: String?)
+        if let loginSessionCredential {
+            accessToken = (loginSessionCredential.accessToken, nil)
+        } else {
+            accessToken = await storedAccessToken()
+        }
 
         if let error = accessToken.error, accessToken.token == nil {
             return (nil, error)
@@ -71,7 +85,7 @@ extension LoginService: Login {
 
         let host = apiService.dohInterface.getCurrentlyUsedHostUrl()
         let accountHost = apiService.dohInterface.getAccountHost()
-        let sessionUID = apiService.sessionUID
+        let sessionUID = loginSessionCredential?.sessionID ?? apiService.sessionUID
 
         guard var urlComponents = URLComponents(string: "\(host)/auth/sso/\(ssoChallengeResponse.ssoChallengeToken)") else {
             return (nil, "Failed to construct SSO URL")

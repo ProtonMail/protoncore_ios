@@ -28,6 +28,8 @@ import ProtonCoreServices
 
 /// Handles interactions with the Authentication routes.
 public protocol AuthenticatorInterface {
+    var loginSessionCredential: AuthCredential? { get }
+
     func authenticateWithCredentialLessSession() async -> Result<Authenticator.Status, ResponseError>
 
     func authenticate(idpEmail: String, responseToken: SSOResponseToken) async throws -> Authenticator.Status
@@ -128,6 +130,8 @@ public protocol AuthenticatorInterface {
 // Workaround for the lack of default parameters in protocols
 
 public extension AuthenticatorInterface {
+
+    var loginSessionCredential: AuthCredential? { nil }
 
     @available(*, deprecated, message: "Please use the function with challenge")
     func authenticate(username: String, password: String, srpAuth: SrpAuth?, completion: @escaping Authenticator.Completion) {

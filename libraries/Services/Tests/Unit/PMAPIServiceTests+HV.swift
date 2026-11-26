@@ -215,6 +215,44 @@ final class PMAPIServiceHVTests: XCTestCase {
         XCTAssertEqual(error.localizedDescription, "some other error in tests")
     }
 
+    func testRequestWaitingForOngoingHumanVerificationIsRetriedWithoutAuthRetry() async throws {
+        let service = PMAPIService.createAPIService(doh: dohMock,
+                                                    sessionUID: "test sessionUID",
+                                                    sessionFactory: sessionFactoryMock,
+                                                    cacheToClear: cacheToClearMock,
+                                                    trustKitProvider: trustKitProviderMock,
+                                                    challengeParametersProvider: .forAPIService(clientApp: .other(named: "core"), challenge: .init()))
+        service.authDelegate = authDelegateMock
+        service.humanDelegate = humanDelegateMock
+        service.isHumanVerifyUIPresented.mutate { $0 = true }
+
+        sessionMock.generateStub.bodyIs { _, method, url, params, time, retryPolicy in
+            try SessionRequest(parameters: params, urlString: url, method: method, timeout: time ?? 30.0, retryPolicy: retryPolicy)
+        }
+        sessionMock.requestJSONStub.bodyIs { counter, _, _, completion in
+            switch counter {
+            case 1: completion(URLSessionDataTaskMock(response: self.humanVerificationResponse), .success(self.humanVerificationResponseJSON))
+            case 2: completion(URLSessionDataTaskMock(response: HTTPURLResponse(statusCode: 401)), .success(["Code": 401, "Error": "unauthorized"]))
+            default: XCTFail("Stub shouldn't be called more than twice")
+            }
+        }
+
+        let authCredential = AuthCredential.dummy.updated(sessionID: "test sessionID", accessToken: "test accessToken", refreshToken: "test refreshToken", userName: "test userName", userID: "test userID")
+
+        // WHEN
+        let result = await withCheckedContinuation { continuation in
+            service.request(method: .get, path: "unit/tests", parameters: nil, headers: nil,
+                            authenticated: false, authRetry: false, customAuthCredential: authCredential,
+                            nonDefaultTimeout: nil, retryPolicy: .userInitiated,
+                            jsonCompletion: { task, result in continuation.resume(returning: (task, result)) })
+        }
+
+        // THEN
+        XCTAssertEqual(result.1.error?.code, 401)
+        XCTAssertEqual(sessionMock.requestJSONStub.callCounter, 2)
+        XCTAssertTrue(authDelegateMock.getTokenAuthCredentialStub.wasNotCalled)
+    }
+
     func testHumanVerificationIsLaunchedForJSONResponse_HVSuccess() async throws {
         let service = PMAPIService.createAPIService(doh: dohMock,
                                                     sessionUID: "test sessionUID",

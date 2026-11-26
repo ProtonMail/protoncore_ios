@@ -58,7 +58,7 @@ final class GlobalSSOMainViewController: UIHostingController<GlobalSSOMainView> 
         view.backgroundColor = ColorProvider.BackgroundNorm
         navigationController?.navigationBar.tintColor = ColorProvider.TextNorm
         navigationController?.interactivePopGestureRecognizer?.isEnabled = false
-        navigationItem.leftBarButtonItem = .button(on: self, action: #selector(dismissViewController), image: IconProvider.crossBig)
+        setUpCloseButton(showCloseButton: true, action: #selector(dismissViewController))
     }
 
     @objc

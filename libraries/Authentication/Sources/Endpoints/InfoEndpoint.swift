@@ -58,6 +58,10 @@ extension AuthService {
             return parameters
         }
 
+        var authCredential: AuthCredential?
+
+        var authRetry = true
+
         var isAuth: Bool {
             return false
         }

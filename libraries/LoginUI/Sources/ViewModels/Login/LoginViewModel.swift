@@ -270,7 +270,7 @@ final class LoginViewModel {
 
     private func resolveProxyDomainAndSynchronizeCookies(for request: URLRequest, response: URLResponse?, error: Error?) async -> Bool {
         let dohInterface = api.dohInterface
-        let sessionID = api.sessionUID
+        let sessionID = request.value(forHTTPHeaderField: "x-pm-uid") ?? api.sessionUID
         return await withCheckedContinuation { continuation in
             dohInterface.handleErrorResolvingProxyDomainAndSynchronizingCookiesIfNeeded(
                 host: request.url?.absoluteString ?? "",

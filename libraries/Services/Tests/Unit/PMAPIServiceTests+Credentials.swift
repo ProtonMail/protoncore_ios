@@ -392,6 +392,46 @@ final class PMAPIServiceCredentialsTests: XCTestCase {
         XCTAssertEqual(service.sessionUID, "new test session uid")
     }
 
+    func testAcquiringNewUnauthSessionWithoutStoringSendsNoCredentialsAndDoesNotStoreTheSession() async {
+        // GIVEN
+        let service = testService(challenge: PMChallenge())
+        authDelegateMock.getTokenAuthCredentialStub.bodyIs { _, _ in
+            AuthCredential(Credential(UID: "credentialLessUID", accessToken: "credentialLessAccessToken", refreshToken: "", userName: "", userID: "credentialLessUserID", scopes: .empty, mailboxPassword: "", isCredentialLess: true))
+        }
+        service.authDelegate = authDelegateMock
+
+        sessionMock.generateStub.bodyIs { _, method, path, parameters, timeout, retryPolicy in
+            try SessionFactory.instance.createSessionRequest(parameters: parameters, urlString: path, method: method, timeout: timeout!, retryPolicy: retryPolicy)
+        }
+        sessionMock.requestDecodableStub.bodyIs { _, _, decoder, _, completion in
+            let data = """
+            {
+                "AccessToken": "new test access token",
+                "RefreshToken": "new test refresh token",
+                "TokenType": "new test token type",
+                "Scopes": [],
+                "UID": "new test session uid"
+            }
+            """.utf8!
+            let response = try! decoder!.decode(SessionsRequestResponse.self, from: data)
+            completion(nil, .success(response))
+        }
+
+        // WHEN
+        let result = await service.acquireNewUnauthSessionWithoutStoring()
+
+        // THEN
+        XCTAssertEqual(result.value?.sessionID, "new test session uid")
+        XCTAssertEqual(result.value?.accessToken, "new test access token")
+        let request = sessionMock.requestDecodableStub.lastArguments?.a1
+        XCTAssertTrue(request?.request?.url?.absoluteString.hasSuffix("/auth/v4/sessions") ?? false)
+        XCTAssertNotNil(request?.headers["x-pm-appversion"])
+        XCTAssertNil(request?.headers["Authorization"])
+        XCTAssertNil(request?.headers["x-pm-uid"])
+        XCTAssertTrue(authDelegateMock.onSessionObtainingStub.wasNotCalled)
+        XCTAssertEqual(service.sessionUID, "test_session_uid")
+    }
+
     private func ensureSessionAcquiringErrorsOut(for code: Int) async {
         // GIVEN
         let challenge = PMChallenge()
@@ -612,6 +652,49 @@ final class PMAPIServiceCredentialsTests: XCTestCase {
         // scope is dropped when transforming from Credential to AuthCredentials
         XCTAssertEqual(Credential(returnedCredentials), freshCredential.updated(scopes: []))
         XCTAssertTrue(observabilityServiceMock.reportStub.wasNotCalled)
+    }
+
+    func testTokenRefreshKeepsCredentialLessFlag() async {
+        // GIVEN
+        let challenge = PMChallenge()
+        let service = testService(challenge: challenge)
+        service.authDelegate = authDelegateMock
+
+        var credentialLessCredential = Credential.dummy
+            .updated(UID: "test_session_uid", accessToken: "test access token old", refreshToken: "test refresh token old",
+                     userID: "test credential-less user ID", scopes: ["full"])
+        credentialLessCredential.isCredentialLess = true
+        let rottenCredentials = AuthCredential(credentialLessCredential)
+        authDelegateMock.getTokenAuthCredentialStub.bodyIs { _, _ in rottenCredentials }
+
+        sessionMock.generateStub.bodyIs { _, method, path, parameters, timeout, retryPolicy in
+            try SessionFactory.instance.createSessionRequest(parameters: parameters, urlString: path, method: method, timeout: timeout!, retryPolicy: retryPolicy)
+        }
+        sessionMock.requestDecodableStub.bodyIs { _, request, decoder, _, completion in
+            guard let url = request.request?.url, url.absoluteString.hasSuffix("/auth/v4/refresh") else { XCTFail(); return }
+            let data =
+            """
+            {
+                "AccessToken": "test access token new",
+                "RefreshToken": "test refresh token new",
+                "TokenType": "test refresh token new",
+                "Scopes": ["full"],
+            }
+            """.utf8!
+            let response = try! decoder!.decode(RefreshResponse.self, from: data)
+            let task = URLSessionDataTaskMock(response: HTTPURLResponse(statusCode: 200))
+            completion(task, .success(response))
+        }
+
+        // WHEN
+        let result = await withCheckedContinuation { continuation in
+            service.refreshAuthCredential(credentialsCausing401: rottenCredentials, withoutSupportForUnauthenticatedSessions: false, deviceFingerprints: challengeProperties(service), completion: continuation.resume(returning:))
+        }
+
+        // THEN
+        XCTAssertEqual(authDelegateMock.onUpdateStub.lastArguments?.first.isCredentialLess, true)
+        guard case .refreshed(let returnedCredentials) = result else { XCTFail(); return }
+        XCTAssertTrue(returnedCredentials.isCredentialLess)
     }
 
     private func ensureLogoutHappensForAuthenticatedSession(for code: Int) async {

@@ -92,6 +92,8 @@ extension AuthService {
 
         var authCredential: AuthCredential?
 
+        var authRetry = true
+
         var isAuth: Bool {
             false
         }

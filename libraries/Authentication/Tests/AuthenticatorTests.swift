@@ -160,7 +160,84 @@ class AuthenticatorTests: XCTestCase {
         }
     }
 
+    func testAuthenticateWithSSODuringCredentialLessSessionSendsChallengeAndTokenWithNewUnauthSession() async throws {
+        let credentialLess = AuthCredential(Credential(UID: "credentialLessUID", accessToken: "credentialLessAccessToken", refreshToken: "", userName: "", userID: "credentialLessUserID", scopes: .empty, mailboxPassword: "", isCredentialLess: true))
+        let newUnauthSession = AuthCredential(Credential(UID: "newUnauthUID", accessToken: "newUnauthAccessToken", refreshToken: "", userName: "", userID: "", scopes: .empty))
+        apiService.fetchAuthCredentialsStub.bodyIs { _, completion in completion(.found(credentials: credentialLess)) }
+        apiService.acquireNewUnauthSessionWithoutStoringStub.bodyIs { _ in .success(newUnauthSession) }
+        apiService.requestDecodableStub.bodyIs { _, _, path, _, _, _, _, _, _, _, _, completion in
+            if path.contains("/auth/info") {
+                completion(nil, .success(SSOChallengeResponse(ssoChallengeToken: "ssoChallengeToken")))
+            } else {
+                completion(nil, .success(AuthService.AuthRouteResponse(accessToken: "", tokenType: "", refreshToken: "", scopes: .empty, UID: "newUnauthUID", userID: "", eventID: "", serverProof: "", passwordMode: .one, _2FA: .init(enabled: .off))))
+            }
+        }
+        let manager = Authenticator(api: apiService)
+        let expect = expectation(description: "SSO challenge")
+
+        manager.authenticate(username: "user@sso.example", password: "", challenge: nil, intent: .sso) { result in
+            guard case .success(.ssoChallenge) = result else { return XCTFail("Wrong result") }
+            expect.fulfill()
+        }
+        await fulfillment(of: [expect], timeout: timeout)
+        _ = try await manager.authenticate(idpEmail: "user@sso.example", responseToken: .init(token: "token", uid: "newUnauthUID"))
+
+        let sentSessionIDs = apiService.requestDecodableStub.capturedArguments.map { $0.a7?.sessionID }
+        XCTAssertEqual(sentSessionIDs, ["newUnauthUID", "newUnauthUID"])
+        XCTAssertEqual(apiService.requestDecodableStub.capturedArguments.map(\.a6), [false, false])
+        XCTAssertNil(manager.loginSessionCredential)
+    }
+
     // MARK: Authenticate
+
+    func testAuthenticateDuringCredentialLessSessionSendsInfoAndAuthWithNewUnauthSession() {
+        let credentialLess = AuthCredential(Credential(UID: "credentialLessUID", accessToken: "credentialLessAccessToken", refreshToken: "", userName: "", userID: "credentialLessUserID", scopes: .empty, mailboxPassword: "", isCredentialLess: true))
+        let newUnauthSession = AuthCredential(Credential(UID: "newUnauthUID", accessToken: "newUnauthAccessToken", refreshToken: "", userName: "", userID: "", scopes: .empty))
+        apiService.fetchAuthCredentialsStub.bodyIs { _, completion in completion(.found(credentials: credentialLess)) }
+        apiService.acquireNewUnauthSessionWithoutStoringStub.bodyIs { _ in .success(newUnauthSession) }
+        apiService.requestDecodableStub.bodyIs { _, _, path, _, _, _, _, _, _, _, _, completion in
+            if path.contains("/auth/info") {
+                completion(nil, .success(self.authInfoResponse))
+            } else {
+                completion(nil, .success(self.authRouteResponse(twoFA: AuthInfoResponse.TwoFA(enabled: .off))))
+            }
+        }
+        srpAuthMock.generateProofsStub.bodyIs { _, _ in self.srpProofs }
+        let manager = Authenticator(api: apiService)
+        let expect = expectation(description: "AuthInfo + Auth")
+
+        manager.authenticate(username: "username", password: "password", challenge: nil, srpAuth: srpAuthMock) { result in
+            guard case .success(.newCredential) = result else { return XCTFail("Wrong result") }
+            expect.fulfill()
+        }
+        waitForExpectations(timeout: timeout)
+
+        let sentSessionIDs = apiService.requestDecodableStub.capturedArguments.map { $0.a7?.sessionID }
+        XCTAssertEqual(sentSessionIDs, ["newUnauthUID", "newUnauthUID"])
+        XCTAssertEqual(apiService.requestDecodableStub.capturedArguments.map(\.a6), [false, false])
+        XCTAssertTrue(apiService.setSessionUIDStub.wasNotCalled)
+        XCTAssertNil(manager.loginSessionCredential)
+    }
+
+    func testAuthenticateDuringCredentialLessSessionFailsWithoutRequestsWhenNewUnauthSessionCannotBeAcquired() {
+        let credentialLess = AuthCredential(Credential(UID: "credentialLessUID", accessToken: "credentialLessAccessToken", refreshToken: "", userName: "", userID: "credentialLessUserID", scopes: .empty, mailboxPassword: "", isCredentialLess: true))
+        apiService.fetchAuthCredentialsStub.bodyIs { _, completion in completion(.found(credentials: credentialLess)) }
+        apiService.acquireNewUnauthSessionWithoutStoringStub.bodyIs { _ in
+            .failure(ResponseError(httpCode: 500, responseCode: nil, userFacingMessage: nil, underlyingError: nil))
+        }
+        let manager = Authenticator(api: apiService)
+        let expect = expectation(description: "Failure")
+
+        manager.authenticate(username: "username", password: "password", challenge: nil, srpAuth: srpAuthMock) { result in
+            guard case .failure(.networkingError(let error)) = result else { return XCTFail("Wrong result") }
+            XCTAssertEqual(error.httpCode, 500)
+            XCTAssertTrue(Thread.isMainThread)
+            expect.fulfill()
+        }
+        waitForExpectations(timeout: timeout)
+
+        XCTAssertTrue(apiService.requestDecodableStub.wasNotCalled)
+    }
 
     func testAuthenticateSuccessNewCredential() {
         let manager = Authenticator(api: apiService)
@@ -339,6 +416,8 @@ class AuthenticatorTests: XCTestCase {
         waitForExpectations(timeout: timeout) { (error) in
             XCTAssertNil(error, String(describing: error))
         }
+        XCTAssertEqual(apiService.requestDecodableStub.capturedArguments.map(\.a6), [true, true])
+        XCTAssertEqual(apiService.setSessionUIDStub.lastArguments?.value, "UID")
     }
 
     func testAuthenticateSuccessTryingToReauthenticateInContextOfAuthenticatedUser() {

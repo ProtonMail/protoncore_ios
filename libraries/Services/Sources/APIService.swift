@@ -433,6 +433,7 @@ public protocol APIService: API, RequestPerforming {
     func fetchAuthCredentials(completion: @escaping (AuthCredentialFetchingResult) -> Void)
     func fetchAuthCredentials() async -> AuthCredentialFetchingResult
     func fetchCredentialForCredentialLessSession() async -> Result<Credential, ResponseError>
+    func acquireNewUnauthSessionWithoutStoring() async -> Result<AuthCredential, ResponseError>
     // delegates
     var authDelegate: AuthDelegate? { get set }
     var serviceDelegate: APIServiceDelegate? { get set }

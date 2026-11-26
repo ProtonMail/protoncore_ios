@@ -108,6 +108,7 @@ class AuthServiceTests: XCTestCase {
         }
 
         wait(for: [expectation], timeout: 0.1)
+        XCTAssertEqual(api.requestDecodableStub.lastArguments?.a6, true)
     }
 
     func test_ssoAuthentication_fails() {
