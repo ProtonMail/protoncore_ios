@@ -49,7 +49,8 @@ end
 # --- Test lanes ---
 
 lane :run_unit_tests do |arguments|
-  execute_tests("UnitTests-iOS", "UnitTests", test_device, nil, arguments)
+  xcargs = ["-collect-test-diagnostics never", arguments[:xcargs]].compact.join(" ")
+  execute_tests("UnitTests-iOS", "UnitTests", test_device, nil, arguments.merge(xcargs: xcargs))
 end
 
 lane :run_unit_tests_macos do |arguments|

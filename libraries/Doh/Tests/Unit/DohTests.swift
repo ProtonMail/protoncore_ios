@@ -222,41 +222,32 @@ class DohTests: XCTestCase {
     func testDohGetCurrentlyUsedUrl_AfterFirstProxyDomainFails_Concurrent() async {
         stubDoHProvidersSuccess()
         let doh = DohMock.mockWithUrlSession()
-        let results: [(Bool, String, Bool?, String?)] = await performConcurrentlySettingExpectations { _, continuation in
-            doh.handleErrorResolvingProxyDomainIfNeeded(host: doh.getCurrentlyUsedHostUrl(),
-                                                        requestHeaders: doh.getCurrentlyUsedUrlHeaders(),
+
+        let primaryHostRetries = await reportFailureConcurrently(
+            to: doh, host: doh.getCurrentlyUsedHostUrl(), requestHeaders: doh.getCurrentlyUsedUrlHeaders()
+        )
+        let firstProxyDomain = doh.getCurrentlyUsedHostUrl()
+        let firstProxyDomainRetries = await reportFailureConcurrently(
+            to: doh, host: firstProxyDomain, requestHeaders: doh.getCurrentlyUsedUrlHeaders()
+        )
+        let secondProxyDomain = doh.getCurrentlyUsedHostUrl()
+
+        XCTAssertTrue(primaryHostRetries.allSatisfy { $0 })
+        XCTAssertTrue(firstProxyDomainRetries.allSatisfy { $0 })
+        XCTAssertTrue(testProxyDomains.contains(firstProxyDomain))
+        XCTAssertTrue(testProxyDomains.contains(secondProxyDomain))
+        XCTAssertNotEqual(firstProxyDomain, secondProxyDomain)
+    }
+
+    private func reportFailureConcurrently(
+        to doh: DohMock, host: String, requestHeaders: [String: String]
+    ) async -> [Bool] {
+        await performConcurrentlySettingExpectations { _, continuation in
+            doh.handleErrorResolvingProxyDomainIfNeeded(host: host,
+                                                        requestHeaders: requestHeaders,
                                                         sessionId: nil,
                                                         error: timeoutError) { shouldRetry in
-                let firstCallShouldRetry = shouldRetry
-                let firstCallHostUrl = doh.getCurrentlyUsedHostUrl()
-                guard shouldRetry else {
-                    continuation.resume(returning: (firstCallShouldRetry, firstCallHostUrl, nil, nil))
-                    return
-                }
-                doh.handleErrorResolvingProxyDomainIfNeeded(host: doh.getCurrentlyUsedHostUrl(),
-                                                            requestHeaders: doh.getCurrentlyUsedUrlHeaders(),
-                                                            sessionId: nil,
-                                                            error: timeoutError) { shouldRetry in
-                    let secondCallShouldRetry = shouldRetry
-                    let secondCallHostUrl = doh.getCurrentlyUsedHostUrl()
-                    continuation.resume(returning: (firstCallShouldRetry, firstCallHostUrl,
-                                                    secondCallShouldRetry, secondCallHostUrl))
-                }
-            }
-        }
-        for result in results {
-            if result.0 {
-                XCTAssertTrue(testProxyDomains.contains(result.1))
-            } else {
-                XCTAssertEqual(result.1, MockData.defaultHost.urlString)
-            }
-            guard let secondCallShouldRetry = result.2, let secondCallHostUrl = result.3 else {
-                continue
-            }
-            if secondCallShouldRetry {
-                XCTAssertTrue(testProxyDomains.contains(secondCallHostUrl))
-            } else {
-                XCTAssertEqual(secondCallHostUrl, MockData.defaultHost.urlString)
+                continuation.resume(returning: shouldRetry)
             }
         }
     }
@@ -640,29 +631,19 @@ class DohTests: XCTestCase {
     func testDohShouldNotRetry_IfSuccessfullyFetchedButAllRetriesToProxyDomainFailed_Concurrent() async {
         stubDoHProvidersSuccess()
         let doh = DohMock.mockWithUrlSession()
-        let results: [Bool?] = await performConcurrentlySettingExpectations { index, continuation in
-            doh.handleErrorResolvingProxyDomainIfNeeded(host: doh.getCurrentlyUsedHostUrl(),
-                                                        requestHeaders: doh.getCurrentlyUsedUrlHeaders(),
-                                                        sessionId: nil,
-                                                        error: timeoutError) { shouldRetry in
-                guard shouldRetry else { continuation.resume(returning: nil); return }
-                doh.handleErrorResolvingProxyDomainIfNeeded(host: doh.getCurrentlyUsedHostUrl(),
-                                                            requestHeaders: doh.getCurrentlyUsedUrlHeaders(),
-                                                            sessionId: nil,
-                                                            error: timeoutError) { shouldRetry in
-                    guard shouldRetry else { continuation.resume(returning: nil); return }
-                    doh.handleErrorResolvingProxyDomainIfNeeded(host: doh.getCurrentlyUsedHostUrl(),
-                                                                requestHeaders: doh.getCurrentlyUsedUrlHeaders(),
-                                                                sessionId: nil,
-                                                                error: timeoutError) { shouldRetry in
-                        continuation.resume(returning: shouldRetry)
-                    }
-                }
-            }
-        }
-        for result in results.compactMap({ $0 }) {
-            XCTAssertFalse(result)
-        }
+
+        _ = await reportFailureConcurrently(
+            to: doh, host: doh.getCurrentlyUsedHostUrl(), requestHeaders: doh.getCurrentlyUsedUrlHeaders()
+        )
+        _ = await reportFailureConcurrently(
+            to: doh, host: doh.getCurrentlyUsedHostUrl(), requestHeaders: doh.getCurrentlyUsedUrlHeaders()
+        )
+        let lastProxyDomainRetries = await reportFailureConcurrently(
+            to: doh, host: doh.getCurrentlyUsedHostUrl(), requestHeaders: doh.getCurrentlyUsedUrlHeaders()
+        )
+
+        XCTAssertTrue(lastProxyDomainRetries.allSatisfy { !$0 })
+        XCTAssertEqual(doh.getCurrentlyUsedHostUrl(), MockData.defaultHost.urlString)
     }
 
     // MARK: - deprecated API works

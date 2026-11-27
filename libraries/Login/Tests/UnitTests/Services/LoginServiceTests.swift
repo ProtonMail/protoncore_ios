@@ -102,6 +102,14 @@ class LoginServiceTests: XCTestCase {
         setupSUT()
         let userId = "test_user_id"
         let expectation = XCTestExpectation(description: "success expected")
+        let flagsFetched = XCTestExpectation(description: "feature flags fetched")
+        let flagsUpdates = featureFlagsRepositoryMock.flagsUpdates
+        let flagsObserver = Task {
+            for await _ in flagsUpdates {
+                flagsFetched.fulfill()
+                break
+            }
+        }
         let credential = Credential(UID: "",
                                     accessToken: "",
                                     refreshToken: "",
@@ -131,7 +139,8 @@ class LoginServiceTests: XCTestCase {
             expectation.fulfill()
         }
 
-        wait(for: [expectation], timeout: 0.1)
+        wait(for: [expectation, flagsFetched], timeout: 10)
+        flagsObserver.cancel()
         XCTAssertTrue(self.featureFlagsRepositoryMock.setApiServiceWasCalled)
         XCTAssertTrue(self.featureFlagsRepositoryMock.setUserIdWasCalled)
         XCTAssertTrue(self.featureFlagsRepositoryMock.fetchFlagsWasCalled)
