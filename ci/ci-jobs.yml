@@ -85,6 +85,8 @@ github:mirror:
     LANG: "C.UTF-8"
   before_script:
     - apt update && apt install -y git zsh openssh-client connect-proxy
+    - git config pack.threads 1
+    - git config core.deltaBaseCacheSize 16m
     - eval "$(ssh-agent -s)"
     - mkdir -p ~/.ssh
     - cat ci/github_known_hosts >> ~/.ssh/known_hosts
