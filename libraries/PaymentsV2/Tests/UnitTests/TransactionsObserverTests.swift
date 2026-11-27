@@ -95,23 +95,24 @@ final class TransactionsObserverTests: XCTestCase, @unchecked Sendable {
 
         let counter = Counter()
         let transactionId: UInt64 = 123
+        let (firstStarted, firstStartedContinuation) = AsyncStream<Void>.makeStream()
+        let (firstRelease, firstReleaseContinuation) = AsyncStream<Void>.makeStream()
 
         async let firstResult: Bool = processImmediately(id: transactionId) {
             await counter.increment()
+            firstStartedContinuation.yield()
+            for await _ in firstRelease { break }
         }
+        for await _ in firstStarted { break }
 
-        async let secondResult: Bool = processImmediately(id: transactionId) {
+        let second = await processImmediately(id: transactionId) {
             await counter.increment()
         }
+        firstReleaseContinuation.yield()
+        let first = await firstResult
 
-        let (first, second) = await (firstResult, secondResult)
-
-        // At this point we don't know which request initiated first.
-        // if only one request was executed, first and second cannot be both true or false
-        XCTAssertNotEqual(first, second)
-        // the logic OR must be true
-        XCTAssertTrue(first || second)
-
+        XCTAssertTrue(first)
+        XCTAssertFalse(second)
         let count = await counter.value
         XCTAssertEqual(count, 1)
     }
