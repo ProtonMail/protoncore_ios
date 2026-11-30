@@ -22,15 +22,15 @@
 
 "Still can't find a solution" = "გადაწყვეტა ჯერ კიდევ ვერ ვიპოვე";
 
-"In case Proton sites are blocked, this setting allows the app to try alternative network routing to reach Proton, which can be useful for bypassing firewalls or network issues. We recommend keeping this setting on for greater reliability. %1$@" = "In case Proton sites are blocked, this setting allows the app to try alternative network routing to reach Proton, which can be useful for bypassing firewalls or network issues. We recommend keeping this setting on for greater reliability. %1$@";
+"In case Proton sites are blocked, this setting allows the app to try alternative network routing to reach Proton, which can be useful for bypassing firewalls or network issues. We recommend keeping this setting on for greater reliability. %1$@" = "იმ შემთხვევაში, თუ Proton-ის საიტები დაბლოკილია, ეს პარამეტრი აპს საშუალებას აძლევს, Proton-მდე მისასვლელად ქსელის ალტერნატიული რაუტინგი სცადოს, რაც შეიძლება, სასარგებლო იყოს ბრანდმაუერის ან ქსელის პრობლემების გვერდის ავლით. მეტი საიმედოობისთვის გირჩევთ, ჩართოთ ეს პარამეტრი. %1$@";
 
 "Learn more" = "მეტის ნახვა";
 
 "Please make sure that your internet connection is working." = "დარწმუნდით, რომ ინტერნეტი გაქვთ.";
 
-"Try connecting to Proton from a different network (or use %1$@ or %2$@)." = "Try connecting to Proton from a different network (or use %1$@ or %2$@).";
+"Try connecting to Proton from a different network (or use %1$@ or %2$@)." = "სცადეთ, მიუერთდეთ Proton-ს სხვა ქსელიდან (ან სცადეთ %1$@ ან %2$@).";
 
-"Your country may be blocking access to Proton. Try using %1$@ (or any other VPN) or %2$@ to access Proton." = "Your country may be blocking access to Proton. Try using %1$@ (or any other VPN) or %2$@ to access Proton.";
+"Your country may be blocking access to Proton. Try using %1$@ (or any other VPN) or %2$@ to access Proton." = "შესაძლოა, თქვენს ქვეყანაში Proton-ზე წვდომა დაბლოკილია. Proton-ზე წვდომისთვის, სცადეთ, გამოიყენოთ %1$@ (ან ნებისმიერი სხვა VPN) ან %2$@.";
 
 "Temporarily disable or remove your antivirus software." = "დროებით გამორთეთ ან წაშალეთ ანტივირუსი.";
 

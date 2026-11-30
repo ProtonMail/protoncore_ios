@@ -18,7 +18,7 @@
 
 "Insecure_View_line1" = "Voit nyt vaihtaa salasanasi tilille ";
 
-"You can change your password in %@." = "Voit vaihtaa salasanasi kohdassa %@.";
+"You can change your password in %@." = "Aikaa jäljellä salasanan vaihtamiseen: %@.";
 
 "To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "Odotamme 72 tuntia ennen pyyntöjen hyväksyntää varmistaaksemme juuri sinun pyytäneen salasanasi nollausta.";
 

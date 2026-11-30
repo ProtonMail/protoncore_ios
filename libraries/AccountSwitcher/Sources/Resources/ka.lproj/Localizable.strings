@@ -16,7 +16,7 @@
 
 "Remove" = "წაშლა";
 
-"Are you sure you want to sign out %@?" = "Are you sure you want to sign out %@?";
+"Are you sure you want to sign out %@?" = "დარწმუნებული ბრძანდებით, რომ გნებავთ, გახვიდეთ %@-დან?";
 
 "Dismiss account switcher" = "ანგარიშის გადამრთველის მოცილება";
 

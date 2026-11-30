@@ -18,13 +18,13 @@
 
 "Search country" = "ქვეყნის ძებნა";
 
-"Code sent to %@" = "Code sent to %@";
+"Code sent to %@" = "კოდი გაგზავნილია: %@";
 
 "Request new code?" = "გამოვითხოვო ახალი კოდი?";
 
 "Resend" = "თავიდან გაგზავნა";
 
-"Get a replacement code sent to %@." = "Get a replacement code sent to %@.";
+"Get a replacement code sent to %@." = "მიიღეთ %@-ზე გაგზავნილი შეცვლის კოდი.";
 
 "Request new code" = "ახალი კოდის გამოთხოვა";
 
@@ -38,7 +38,7 @@
 
 "Sign in with SSO" = "SSO-ით შესვლა";
 
-"Sign in with a QR code" = "Sign in with a QR code";
+"Sign in with a QR code" = "QR კოდით შესვლა";
 
 "Sign in to your organization" = "შედით თქვენს ორგანიზაციაში";
 
@@ -70,7 +70,7 @@
 
 "Proton address required" = "Proton-ის მისამართი აუცილებელია";
 
-"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "Proton Mail-ის და Proton Calendar-ის გამოსაყენებლად Proton-ის ელფოსტის მისამართი გჭირდებათ.\n%@-ის გამოყენება შესასვლელად და პაროლის აღსადგენად მაინც შეგიძლიათ.";
 
 "Username" = "მომხმარებლის სახელი";
 
@@ -174,7 +174,7 @@
 
 "Account verification" = "ანგარიშის შემოწმება";
 
-"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:";
+"For your security, we must verify that the address you entered belongs to you. We sent a verification code to %@. Please enter the code below:" = "თქვენი უსაფრხოებისთვის უნდა გადავამოწმოთ, რომ მისამართი, რომელიც შეიყვანეთ, თქვენ გეკუთვნით. გადამოწმების კოდი გაგზავნილია %@-ზე. მიღებული კოდი შეიყვანეთ ქვემოთ:";
 
 "Verification code" = "შემოწმების კოდი";
 
@@ -212,7 +212,7 @@
 
 "Proton Free" = "Proton Free";
 
-"Your payment was confirmed and your %@ account successfully created." = "Your payment was confirmed and your %@ account successfully created.";
+"Your payment was confirmed and your %@ account successfully created." = "გადახდა დადასტურდა და თქვენი %@ ანგარიში წარმატებით შეიქმნა.";
 
 "Your Proton account was successfully created." = "Proton-ის თქვენი ანგარიში წარმატებით შეიქმნა.";
 
@@ -246,23 +246,23 @@
 
 "You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "თქვენ არ გაქვთ უსაფრთხოების გასაღებები მიმაგრებული თქვენს ანგარიშზე. გასაღებების დასამატებლად ეწვიეთ ჩვენი ვებგვერდის მორგების სექციას.";
 
-"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "შეცდომა თქვენი უსაფრთხოების გასაღებების გამოთხოვისას. მათი შემოწმება Proton %@-ის ვებგვერდზეც შეგიძლიათ.";
 
 "These are the security keys registered to your account" = "თქვენს ანგარიშზე რეგისტრირებულია უსაფრთხოების გასაღებები";
 
-"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "თქვენ არ გაქვთ უსაფრთხოების გასაღებები მიმაგრებული თქვენს ანგარიშზე. გამოიყენეთ Proton %@-ის ვებაპი უსაფრთხოების გასაღებების დასამატებლად.";
 
 "Security Keys" = "უსაფრთხოების გასაღებები";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "უსაფრთხოების გასაღებების სამართავად, დასამატებლად ან წასაშლელად Proton %@ ვებ-აპლიკაცია გამოიყენეთ.";
 
 "Unexpected FIDO2 signature." = "მოულოდნელი FIDO2 ხელმოწერა";
 
 "We could not initiate the Secure Password update connection. Please try again." = "Secure Password-ის განახლებისთვის მიერთების აწევა შეუძლებელია. მოგვიანებით სცადეთ.";
 
-"Join %@" = "Join %@";
+"Join %@" = "შესვლა %@-ში";
 
-"%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
+"%@ added you to their Proton organization." = "%@-მა დაგამატათ თავის Proton-ის ორგანიზაციაში.";
 
 "Continue" = "გაგრძელება";
 
@@ -280,7 +280,7 @@
 
 "Sign-in requested on another device. Was it you?" = "მოთხოვნილია შესვლა სხვა მოწყობილობიდან. შენ იყავი ცელქო?";
 
-"Enter the confirmation code we sent on your other device for %@." = "Enter the confirmation code we sent on your other device for %@.";
+"Enter the confirmation code we sent on your other device for %@." = "შეიყვანეთ დადასტურების კოდი, რომელიც თქვენს სხვა მოწყობილობაზე გავაგზავნეთ %@-ისთვის.";
 
 "Confirmation code" = "დადასტურების კოდი";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "სხვა მოწყობილობიდან შესვლის დაშვება";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "იმისათვის, რომ დავრწმუნდეთ, რომ ის, ვინც შესვლას ცდილობს, ნამდვილად თქვენ ბრძანდებით, გაუზიარეთ დადასტურების კოდი თქვენს ადმინისტრატორს %@, რომ მათ შეეძლოთ, %@-ისთვის მოთხოვნა დაადასტურონ.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "იმისათვის, რომ დავრწმუნდეთ, რომ ის, ვინც თქვენს ანგარიშში შედის, თქვენ ბრძანდებით, იხილეთ კოდი და დაადასტურეთ მოთხოვნა სხვა მოწყობილობიდან.";
 
@@ -326,7 +326,7 @@
 
 "Grant access to user?" = "მივანიჭო წვდომა მომხმარებელს?";
 
-"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ ითხოვს დახმარებას, რომ თავიანთ Proton-ის ანგარიშშ SSO-ით შევიდნენ.\n\nშეიყვანეთ დადასტურების კოდი, რომელიც ამ მომხმარებელს გავუგზავნეთ.";
 
 "Grant access" = "წვდომის უფლების მიცემა";
 
@@ -352,63 +352,63 @@
 
 "Passphrase not found" = "საკვანძო ფრაზა აღმოჩენილი არაა";
 
-"Open the Proton app on your phone" = "Open the Proton app on your phone";
+"Open the Proton app on your phone" = "გახსენით Proton-ის აპი თქვენს ტელეფონზე";
 
-"Tap into Settings, then tap Sign in to another device" = "Tap into Settings, then tap Sign in to another device";
+"Tap into Settings, then tap Sign in to another device" = "დაატყაპუნეთ მორგებაზე, შემდეგ დაატყაპუნეთ ღილაკზე 'შესვლა სხვა მოწყობილობაზე'";
 
-"Tap Scan QR code" = "Tap Scan QR code";
+"Tap Scan QR code" = "დაატყაპუნეთ 'QR კოდის სკანირებაზე'";
 
-"Scan this code with your phone camera to sign in instantly." = "Scan this code with your phone camera to sign in instantly.";
+"Scan this code with your phone camera to sign in instantly." = "მყისიერად შესვლისთვის დაასკანერეთ ეს კოდი თქვენი ტელეფონის კამერით.";
 
-"Sign in to another device" = "Sign in to another device";
+"Sign in to another device" = "შესვლა სხვა მოწყობილობით";
 
-"Sign in with your QR code" = "Sign in with your QR code";
+"Sign in with your QR code" = "შედით თქვენი QR კოდით";
 
-"Use this device to scan the QR code displayed on the device you want to sign in to. Both devices will stay active." = "Use this device to scan the QR code displayed on the device you want to sign in to. Both devices will stay active.";
+"Use this device to scan the QR code displayed on the device you want to sign in to. Both devices will stay active." = "გამოიყენეთ ეს მოწყობილობა, რომ დაასკანეროთ QR კოდი, რომელიც ნაჩვენებია მოწყობილობაზე, რომელზეც შესვლა გნებავთ. ორივე მოწყობილობა აქტიური დარჩება.";
 
-"To access the QR code, tap the **Sign in with QR code** button on the sign-in screen." = "To access the QR code, tap the **Sign in with QR code** button on the sign-in screen.";
+"To access the QR code, tap the **Sign in with QR code** button on the sign-in screen." = "QR კოდთნ წვდომისთვის შესვლის ეკრანზე დაატყაპუნეთ ღილაკზე **QRკოდით შესვლა**.";
 
-"Watch out for messages that contain a QR code. Never scan a QR code from a website or a person you don't trust." = "Watch out for messages that contain a QR code. Never scan a QR code from a website or a person you don't trust.";
+"Watch out for messages that contain a QR code. Never scan a QR code from a website or a person you don't trust." = "ფრთხილად იყავით შეტყობინებებთან, რომლებიც QR კოდს შეიცავენ. არასდროს დაასკანეროთ QR კოდის, რომელიც არ მოდის დომენიდან, რომელსაც არ ენდობით.";
 
-"Proton will never ask you to scan a QR code that does not come from the domain **proton.me**." = "Proton will never ask you to scan a QR code that does not come from the domain **proton.me**.";
+"Proton will never ask you to scan a QR code that does not come from the domain **proton.me**." = "Proton არასდროს გთხოვთ, დაასკანეროთ QR კოდი, რომელიც არ მოდის დომენიდან **proton.me**.";
 
 "Scan QR code" = "QR კოდის სკანირება";
 
 "Authenticate to access the QR code scanner" = "გაიარეთ ავთენტიკაცია QR კოდის სკანერთან წვდომისთვის";
 
-"Place QR code within the square" = "Place QR code within the square";
+"Place QR code within the square" = "მოათავსეთ QR კოდი კვადრატში";
 
 "Verifying..." = "გადამოწმება...";
 
-"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
+"You’re signed in to %@ on the other device." = "თქვენი შესული ბრძანდებით %@-ში სხვა მოწყობილობაზე.";
 
-"You're signed in" = "You're signed in";
+"You're signed in" = "შესული ბრძანდებით";
 
-"Got it" = "Got it";
+"Got it" = "გავიგე";
 
 "Code not recognized. Try again." = "კოდი ამოცნობილი არაა. კიდევ სცადეთ.";
 
 "Tip: Never scan a QR code from a website or a person you don’t trust. Proton will never ask you to scan a QR code that doesn’t come from the domain account.proton.me." = "რჩევა: არასდროს დაასკანიროთ QR კოდი საიტიდან, ან პიროვნებისგან, რომელსაც არ ენდობით. Proton არასდროს გთხოვთ, დაასკანიროთ QR კოდი, რომელიც არ მოდის დომენიდან account.proton.me.";
 
-"Camera Access Denied." = "Camera Access Denied.";
+"Camera Access Denied." = "კამერასთან წვდომა აკრძალულია.";
 
-"The permission to use the Camera is off. Please enable it from the Settings." = "The permission to use the Camera is off. Please enable it from the Settings.";
+"The permission to use the Camera is off. Please enable it from the Settings." = "კამერის გამოყენების უფლება გამორთულია. ჩართეთ ის მორგების ფანჯრიდან.";
 
-"Go to Settings" = "Go to Settings";
+"Go to Settings" = "მორგებაზე გადასვლა";
 
-"to Proton %@" = "to Proton %@";
+"to Proton %@" = "Proton %@--ზე";
 
-"Something went wrong" = "Something went wrong";
+"Something went wrong" = "რაღაც არასწორად წავიდა";
 
-"We couldn't sign you in. Please scan a new QR code to try again." = "We couldn't sign you in. Please scan a new QR code to try again.";
+"We couldn't sign you in. Please scan a new QR code to try again." = "ვერ შეგიყვანეთ. თავიდან საცდელად დაასკანერეთ ახალი QR კოდი.";
 
-"We couldn't sign you in. Please sign in with your password." = "We couldn't sign you in. Please sign in with your password.";
+"We couldn't sign you in. Please sign in with your password." = "სისტემაში ვერ შეგიყვნაეთ. შედით თქვენი პაროლით.";
 
-"New QR code" = "New QR code";
+"New QR code" = "ახალი QR კოდი";
 
-"Allow access to camera" = "Allow access to camera";
+"Allow access to camera" = "კამერასთან წვდომის დაშვება";
 
-"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "QR კოდის სკანირებისთვის და სხვა მოწყობილობაზე შესასვლელად მიანიჭეთ Proton %@-ს წვდომა თქვენს კამერაზე.";
 
 "You're always in control: You can change this anytime in your device settings." = "ყოველთვის თქვენ აკონტროლებთ: ამის შეცვლა შეგიძლიათ ნებისმიერ დროს თქვენი მოწყობილობის მორგების დიალოგში.";
 
@@ -418,21 +418,21 @@
 
 "Retry" = "თავიდან";
 
-"Welcome to Proton VPN" = "Welcome to Proton VPN";
+"Welcome to Proton VPN" = "მოგესალმებით Proton VPN-ში";
 
-"Browse privately, access blocked content, and enjoy digital freedom." = "Browse privately, access blocked content, and enjoy digital freedom.";
+"Browse privately, access blocked content, and enjoy digital freedom." = "იმუშავეთ ინტერნეტში ინკოგნიტოდ, იქონიეთ წვდომა დაბლოკილ შემცველობასთან და ისიამოვნეთ ციფრული თავისუფლებით.";
 
-"Certified no-logs VPN" = "Certified no-logs VPN";
+"Certified no-logs VPN" = "სერტიფიცირებული VPN ჟურნალის გარეშე";
 
-"Continue as guest" = "Continue as guest";
+"Continue as guest" = "გაგრძელება სტუმრის სახელით";
 
-"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@).";
+"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "ამ აპლიკაციის გამოყენებით თქვენ ეთანხმებით ჩვენს [წესებსა და პირობებს](%1$@) და ადასტურებთ ჩვენს [კონფიდენციალობის პოლიტიკას](%2$@).";
 
-"Tap **Scan QR code**" = "Tap **Scan QR code**";
+"Tap **Scan QR code**" = "დაატყაპუნეთ **QR კოდის სკანირებაზე**";
 
-"Tap into **Settings**, then tap **Sign in to another device**" = "Tap into **Settings**, then tap **Sign in to another device**";
+"Tap into **Settings**, then tap **Sign in to another device**" = "დაატყაპუნეთ **მორგებაზე**, შემდეგ დაატყაპუნეთ ღილაკზე **შესვლა სხვა მოწყობილობაზე**";
 
-"Password must contain:" = "Password must contain:";
+"Password must contain:" = "პაროლი უნდა შეიცავდეს:";
 
 "Access shared" = "წვდომა გაზიარებულია";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "კამერაზე წვდომის დაშვება";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings.";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "QR კოდით შესასვლელად, საჭიროა Proton %@-ს კამერაზე წვდომა მისცეთ. ამის გაკეთება თქვენი მოწყობილობის მორგების დიალოგში შეგიძლიათ.";
 
 "Position QR code inside the square" = "მოათავსეთ QR კოდი კვადრატში";
 

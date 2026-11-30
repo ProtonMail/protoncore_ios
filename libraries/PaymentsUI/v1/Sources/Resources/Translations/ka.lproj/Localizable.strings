@@ -16,19 +16,19 @@
 
 "You cannot manage subscriptions inside the mobile application." = "მობილური აპლიკაციიდან გამოწერებს ვერ მართავთ.";
 
-"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
+"Your plan will automatically renew on %@" = "თქვენი ტარიფის ავტომატური განახლების თარიღია %@";
 
-"Current plan will expire on %@" = "Current plan will expire on %@";
+"Current plan will expire on %@" = "მიმდინარე ტარიფის ამოწურვის ვადაა %@";
 
 "Contact an administrator to make changes to your Proton subscription." = "Proton-ის გამოწერის შესაცვლელად დაუკავშირდით ადმინისტრატორს.";
 
-"%1$@ of %2$@" = "%1$@ of %2$@";
+"%1$@ of %2$@" = "%1$@ %2$@-დან";
 
-"%@ storage" = "%@ storage";
+"%@ storage" = "%@ საცავი";
 
-"%@ storage / user" = "%@ storage / user";
+"%@ storage / user" = "%@ საცავი / მომხმარებელზე";
 
-"for %@" = "for %@";
+"for %@" = "%@-ისთვის";
 
 "Custom email addresses" = "მორგებული ელ-ფოსტის მისამართები";
 
@@ -80,7 +80,7 @@
 
 "Unlimited folders, labels, and filters" = "ულიმიტო საქაღალდეები, ჭდეები და ფილტრები";
 
-"Up to %@ storage" = "Up to %@ storage";
+"Up to %@ storage" = "%@-მდე საცავი";
 
 "Free VPN on a single device" = "უფასო VPN-ი ერთ მოწყობილობაზე";
 
@@ -96,13 +96,13 @@
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "Get %@";
+"Get %@" = "%@-ის მიღება";
 
 "Get Proton for free" = "მიიღეთ Proton უფასოდ";
 
 "Extend subscription" = "გამოწერის გაგრძელება";
 
-"%@ of %@" = "%@ of %@";
+"%@ of %@" = "%@ %@-დან";
 
 "Connection issues" = "დაკავშირების პრობლემა";
 
