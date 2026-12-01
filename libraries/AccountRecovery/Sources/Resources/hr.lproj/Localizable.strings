@@ -44,9 +44,9 @@
 
 "If you didn't ask to reset your password, cancel this request now." = "Ako niste zatražili ponovno postavljanje lozinke, odmah otkažite ovaj zahtjev.";
 
-"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
+"We received a password reset request for **%@**." = "Zaprimili smo zahtjev za ponovno postavljanje lozinke za **%@**.";
 
-"We received a password reset request for %@." = "We received a password reset request for %@.";
+"We received a password reset request for %@." = "Zaprimili smo zahtjev za ponovno postavljanje lozinke za %@.";
 
 "Password reset cancelled" = "Ponovno postavljanje lozinke je otkazano";
 
@@ -70,7 +70,7 @@
 
 "You can now reset your password" = "Sada možete ponovno postaviti svoju lozinku";
 
-"Reset available until %@." = "Reset available until %@.";
+"Reset available until %@." = "Ponovno postavljanje je dostupno do %@.";
 
 "Change device to continue" = "Promijenite uređaj za nastavak";
 
@@ -78,4 +78,4 @@
 
 "To reset your password, go back to your active session on the originating device." = "Idite na aktivnu sesiju na uređaju s kojeg potječe zahtjev da biste ponovno postavili lozinku.";
 
-"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "Imate %@ za ponovno postavljanje lozinke.\nTo morate učiniti na uređaju i u pregledniku putem kojih ste zatražili ponovno postavljanje.\nAko niste zatražili ponovno postavljanje lozinke, otkažite zahtjev.";

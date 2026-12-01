@@ -24,7 +24,7 @@
 
 "Resend" = "Wyślij ponownie";
 
-"Get a replacement code sent to %@." = "Kod zastępczy został wysłany do %@.";
+"Get a replacement code sent to %@." = "Kod zastępczy zostanie wysłany do %@.";
 
 "Request new code" = "Poproś o nowy kod";
 

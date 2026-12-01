@@ -24,7 +24,7 @@
 
 "Resend" = "再送信";
 
-"Get a replacement code sent to %@." = "代わりのコードを %@ に送信しました。";
+"Get a replacement code sent to %@." = "代わりのコードを %@ に送信します。";
 
 "Request new code" = "新しいコードをリクエスト";
 
