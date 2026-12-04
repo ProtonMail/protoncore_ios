@@ -55,13 +55,18 @@ public struct DefaultRemoteFeatureFlagsDataSource: RemoteFeatureFlagsDataSourceP
     }
 
     public func getFlags() async throws -> (featureFlags: [FeatureFlag], userID: String) {
+        let flags = try await fetchFlags()
+        let userID = apiService.authDelegate?.credential(sessionUID: apiService.sessionUID)?.userID
+        return (flags, userID ?? "")
+    }
+
+    func fetchFlags() async throws -> [FeatureFlag] {
         let endpoint = FeatureFlagRequest()
         let response: FeatureFlagResponse = try await apiService.exec(
             endpoint: endpoint,
             networkCompletionExecutor: completionExecutor
         )
-        let userID = apiService.authDelegate?.credential(sessionUID: apiService.sessionUID)?.userID
-        return (response.toggles, userID ?? "")
+        return response.toggles
     }
 }
 

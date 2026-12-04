@@ -30,6 +30,7 @@ public enum CoreFeatureFlagType: String, CaseIterable, FeatureFlagTypeProtocol {
     case pushNotifications = "PushNotifications"
     case reportInvalidUnauthRequests = "ReportInvalidUnauthRequests"
     case splitStorage = "SplitStorage"
+    case ssoConfirmationCodeV2 = "SsoConfirmationCodeV2"
     case telemetrySignUpMetrics = "IOSTelemetrySignUpMetrics"
     case passwordPolicyDisabled = "PasswordPolicyDisabled"
     case paymentsV6Status = "PaymentsV6StatusRequest"

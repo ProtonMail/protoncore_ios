@@ -83,6 +83,16 @@ final class AuthDeviceRequestTests: XCTestCase, JSONMockLoader {
         }
     }
 
+    func testCreateAuthDeviceRequestSendsTheConfirmationCodeVersion() {
+        let defaultVersion = CreateAuthDeviceRequest(name: "MyPhone 5").parameters
+        let v2 = CreateAuthDeviceRequest(name: "MyPhone 5", activationToken: "token", confirmationCodeVersion: .v2).parameters
+
+        XCTAssertEqual(defaultVersion?["ConfirmationCodeVersion"] as? Int, 1)
+        XCTAssertNil(defaultVersion?["ActivationToken"])
+        XCTAssertEqual(v2?["ConfirmationCodeVersion"] as? Int, 2)
+        XCTAssertEqual(v2?["ActivationToken"] as? String, "token")
+    }
+
     func testGetAuthDevicesResponse() async throws {
         let clientName = "Proton Account for Web"
 

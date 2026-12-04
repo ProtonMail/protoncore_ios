@@ -32,7 +32,10 @@ public struct GenerateConfirmationCode {
 
     public func invoke(userId: String) throws -> String {
         let deviceSecret = try deviceSecretRepository.getByUserId(userId: userId)
-        guard let secret = deviceSecret?.secret else { throw SSOLoginError.deviceSecretNotFound }
-        return ConfirmationCode.derive(deviceSecret: secret, version: .v1)
+        guard let deviceSecret else { throw SSOLoginError.deviceSecretNotFound }
+        return ConfirmationCode.derive(
+            deviceSecret: deviceSecret.secret,
+            version: deviceSecret.confirmationCodeVersion ?? .v1
+        )
     }
 }

@@ -37,16 +37,24 @@ public final class CreateAuthDeviceRequest: Request {
 
     public let name: String
     public let activationToken: String?
+    public let confirmationCodeVersion: ConfirmationCodeVersion
 
-    public init(name: String, activationToken: String? = nil) {
+    public init(
+        name: String,
+        activationToken: String? = nil,
+        confirmationCodeVersion: ConfirmationCodeVersion = .v1
+    ) {
         self.name = name
         self.activationToken = activationToken
+        self.confirmationCodeVersion = confirmationCodeVersion
     }
 
     public var parameters: [String: Any]? {
-        [
-            "Name": self.name,
-            "ActivationToken": self.activationToken
-        ].compactMapValues { $0 }
+        var parameters: [String: Any] = [
+            "Name": name,
+            "ConfirmationCodeVersion": confirmationCodeVersion.rawValue
+        ]
+        parameters["ActivationToken"] = activationToken
+        return parameters
     }
 }
