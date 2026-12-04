@@ -33,7 +33,6 @@ public struct GenerateConfirmationCode {
     public func invoke(userId: String) throws -> String {
         let deviceSecret = try deviceSecretRepository.getByUserId(userId: userId)
         guard let secret = deviceSecret?.secret else { throw SSOLoginError.deviceSecretNotFound }
-        let sha256EncodedSecret = Crockford32.encode(secret.sha256.data(using: .utf8)!)
-        return String(sha256EncodedSecret.prefix(4))
+        return ConfirmationCode.derive(deviceSecret: secret, version: .v1)
     }
 }

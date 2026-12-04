@@ -35,6 +35,9 @@ public struct AuthDevice: Codable, Equatable {
     public var lastActivityTime: String
     public var activationToken: String?
     public var activationAddressID: String?
+    /// The confirmation code derivation the device reported when it enrolled. Devices that
+    /// predate the field omit it, which means V1.
+    public var confirmationCodeVersion: ReportedConfirmationCodeVersion?
 
     public enum State: Int, Codable, Equatable {
         case inactive = 0
@@ -70,7 +73,8 @@ public struct AuthDevice: Codable, Equatable {
         platform: Platform?,
         lastActivityTime: String,
         activationToken: String?,
-        activationAddressID: String?
+        activationAddressID: String?,
+        confirmationCodeVersion: ReportedConfirmationCodeVersion? = nil
     ) {
         self.ID = ID
         self.deviceToken = deviceToken
@@ -81,6 +85,40 @@ public struct AuthDevice: Codable, Equatable {
         self.lastActivityTime = lastActivityTime
         self.activationToken = activationToken
         self.activationAddressID = activationAddressID
+        self.confirmationCodeVersion = confirmationCodeVersion
+    }
+}
+
+/// `ConfirmationCodeVersion` as the API sends it. `unknown` holds a value this client does not
+/// know, so one such device does not stop the whole device list it arrives in from decoding.
+public enum ReportedConfirmationCodeVersion: Codable, Equatable {
+    case v1
+    case v2
+    case unknown(Int)
+
+    public init(rawValue: Int) {
+        self = switch rawValue {
+        case ConfirmationCodeVersion.v1.rawValue: .v1
+        case ConfirmationCodeVersion.v2.rawValue: .v2
+        default: .unknown(rawValue)
+        }
+    }
+
+    public var rawValue: Int {
+        switch self {
+        case .v1: ConfirmationCodeVersion.v1.rawValue
+        case .v2: ConfirmationCodeVersion.v2.rawValue
+        case .unknown(let rawValue): rawValue
+        }
+    }
+
+    public init(from decoder: Decoder) throws {
+        self.init(rawValue: try decoder.singleValueContainer().decode(Int.self))
+    }
+
+    public func encode(to encoder: Encoder) throws {
+        var container = encoder.singleValueContainer()
+        try container.encode(rawValue)
     }
 }
 

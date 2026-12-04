@@ -35,7 +35,8 @@ public struct ValidateConfirmationCode {
         authDevice: AuthDevice,
         code: String
     ) throws -> String {
-        guard code.count == 4 else { throw ValidationError.invalidCode }
+        guard code.count == ConfirmationCode.length else { throw ValidationError.invalidCode }
+        let version = try ConfirmationCodeVersion(reported: authDevice.confirmationCodeVersion)
         guard let activationToken = authDevice.activationToken,
               let activationAddressId = authDevice.activationAddressID else {
             PMLog.error("ActivationToken or ActivationAddressId not found")
@@ -52,13 +53,17 @@ public struct ValidateConfirmationCode {
             activationToken: activationToken
         )
 
-        let decryptedCode = String(Crockford32.encode(decryptedDeviceSecret.sha256.data(using: .utf8)!)).prefix(4)
-
-        guard decryptedCode == code else {
+        guard matches(code: code, deviceSecret: decryptedDeviceSecret, version: version) else {
             throw ValidationError.doesNotMatch
         }
 
         return decryptedDeviceSecret
+    }
+
+    /// Only the code of `version` is accepted: the code of another version comes from the same
+    /// secret, but it is not what the device showed.
+    func matches(code: String, deviceSecret: String, version: ConfirmationCodeVersion) -> Bool {
+        ConfirmationCode.derive(deviceSecret: deviceSecret, version: version) == code
     }
 
     private func decryptDeviceSecret(
