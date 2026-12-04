@@ -45,7 +45,7 @@ final class DeviceSecretRepositoryTests: XCTestCase {
 
     func testStoreDataSuccess() throws {
         let userId = "user12345"
-        let secret = DeviceSecret(userId: userId, deviceId: "deviceId", secret: "secret", token: "token")
+        let secret = DeviceSecret(userId: userId, deviceId: "deviceId", secret: "secret", token: "token", confirmationCodeVersion: .v2)
 
         provider.dataToReturn = NSData(data: try! JSONEncoder().encode(secret))
 
@@ -56,9 +56,20 @@ final class DeviceSecretRepositoryTests: XCTestCase {
         XCTAssertEqual(secret, result)
     }
 
+    func testASecretStoredByAnEarlierBuildHasNoConfirmationCodeVersion() throws {
+        let userId = "user12345"
+        let earlierBuildJSON = #"{"userId": "\#(userId)", "deviceId": "deviceId", "secret": "secret", "token": "token"}"#
+        provider.dataToReturn = NSData(data: try XCTUnwrap(earlierBuildJSON.data(using: .utf8)))
+
+        let result = try sut.getByUserId(userId: userId)
+
+        XCTAssertEqual(result?.secret, "secret")
+        XCTAssertNil(result?.confirmationCodeVersion)
+    }
+
     func testDeleteSuccess() throws {
         let userId = "user12345"
-        let secret = DeviceSecret(userId: userId, deviceId: "deviceId", secret: "secret", token: "token")
+        let secret = DeviceSecret(userId: userId, deviceId: "deviceId", secret: "secret", token: "token", confirmationCodeVersion: .v1)
 
         provider.dataToReturn = NSData(data: try! JSONEncoder().encode(secret))
 

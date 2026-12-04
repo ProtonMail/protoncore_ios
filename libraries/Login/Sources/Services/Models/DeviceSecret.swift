@@ -24,4 +24,7 @@ public struct DeviceSecret: Codable, Equatable {
     public let deviceId: String
     public let secret: String
     public let token: String
+    /// The version the backend recorded for the device, which its approvers check. Secrets stored
+    /// by earlier builds have none, which means V1: those builds never asked for another version.
+    public let confirmationCodeVersion: ConfirmationCodeVersion?
 }

@@ -216,6 +216,16 @@ public extension FeatureFlagsRepository {
         getFlag(flag, for: userId, reloadValue: reloadValue)?.enabled ?? false
     }
 
+    /// Checks the override or fetches the flag using the supplied session without changing the repository's active session or cache.
+    func isEnabled(_ flag: any FeatureFlagTypeProtocol, fetchingWith apiService: any APIService) async throws -> Bool {
+        if let overriddenFlag = overrideLocalDataSource.value.getFeatureFlags()?.getFlag(for: flag) {
+            return overriddenFlag.enabled
+        }
+        let dataSource = DefaultRemoteFeatureFlagsDataSource(apiService: apiService, completionExecutor: .immediateExecutor)
+        let flags = try await dataSource.fetchFlags()
+        return FeatureFlags(flags: flags).isEnabled(for: flag)
+    }
+
     /**
      The flag is fetched from the local data source and is intended for use in multi-user contexts.
      If an overridden flag is found, it gets returned instead of the local value.

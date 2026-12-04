@@ -98,6 +98,10 @@ public extension ProtonCoreFeatureFlags.FeatureFlag {
         .init(name: "SplitStorage", enabled: true, variant: nil)
     }
 
+    static var ssoConfirmationCodeV2: Self {
+        .init(name: "SsoConfirmationCodeV2", enabled: true, variant: nil)
+    }
+
     static var telemetrySignUpMetrics: Self {
         .init(name: "IOSTelemetrySignUpMetrics", enabled: true, variant: nil)
     }

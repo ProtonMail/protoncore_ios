@@ -23,6 +23,8 @@
 import UIKit
 import ProtonCoreDataModel
 import ProtonCoreCrypto
+import ProtonCoreFeatureFlags
+import ProtonCoreLog
 import ProtonCoreObservability
 import ProtonCoreServices
 
@@ -62,18 +64,34 @@ struct CreateAuthDevice {
 
             // Call POST /auth/v4/devices with ActivationToken and obtain a DeviceToken
             let deviceName = await UIDevice.current.name
-            let createAuthDeviceRequest = CreateAuthDeviceRequest(name: deviceName, activationToken: activationToken)
+            let createAuthDeviceRequest = CreateAuthDeviceRequest(
+                name: deviceName,
+                activationToken: activationToken,
+                confirmationCodeVersion: try await requestedConfirmationCodeVersion()
+            )
             let (_, result): (_, CreateAuthDeviceResponse) = try await apiService.perform(request: createAuthDeviceRequest)
 
             guard let authDevice = result.authDevice else { throw SSOLoginError.authDeviceNotFound }
+            let confirmationCodeVersion: ConfirmationCodeVersion
+            do {
+                confirmationCodeVersion = try ConfirmationCodeVersion(reported: authDevice.confirmationCodeVersion)
+            } catch let versionError as UnsupportedConfirmationCodeVersionError {
+                do {
+                    try await DeleteAuthDevice(apiService: apiService).invoke(deviceId: authDevice.ID)
+                } catch {
+                    PMLog.error("Failed to delete an auth device with an unsupported confirmation code version: \(error)")
+                }
+                throw versionError
+            }
             guard let deviceToken = authDevice.deviceToken else { throw SSOLoginError.deviceTokenNotFound }
 
-            // Persist DeviceSecret (secret, deviceId, token)
+            // Persist DeviceSecret (secret, deviceId, token, confirmation code version)
             try deviceSecretRepository.upsert(deviceSecret: .init(
                 userId: userId,
                 deviceId: authDevice.ID,
                 secret: deviceSecret,
-                token: deviceToken
+                token: deviceToken,
+                confirmationCodeVersion: confirmationCodeVersion
             ))
         } catch let error as SSOLoginError {
             let status: SSOAuthCreateDeviceHTTPResponseCodeStatus =
@@ -84,6 +102,17 @@ struct CreateAuthDevice {
             ObservabilityEnv.report(.ssoAuthCreateDevice(status: .fromResponseError(error)))
             throw error
         }
+    }
+
+    /// V2 only once every supported approver checks the version a device reports; until then the
+    /// flag is off and approvers that predate the field derive V1.
+    private func requestedConfirmationCodeVersion() async throws -> ConfirmationCodeVersion {
+        let isV2Enabled = try? await FeatureFlagsRepository.shared.isEnabled(
+            CoreFeatureFlagType.ssoConfirmationCodeV2,
+            fetchingWith: apiService
+        )
+        try Task.checkCancellation()
+        return isV2Enabled == true ? .v2 : .v1
     }
 }
 
