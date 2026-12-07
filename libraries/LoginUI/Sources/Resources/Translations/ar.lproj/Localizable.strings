@@ -326,7 +326,7 @@
 
 "Grant access to user?" = "هل تمنح الوصول للمستخدم؟";
 
-"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ يطلب مساعدتك لتسجيل الدخول إلي حساب Proton الخاص به باستخدام تسجيل الدخول الموحد.\n\nأدخل رمز التأكيد الذي أرسلناه إلى هذا المستخدم.";
 
 "Grant access" = "منح الوصول";
 
@@ -380,7 +380,7 @@
 
 "Verifying..." = "جارٍ التحقق...";
 
-"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
+"You’re signed in to %@ on the other device." = "أنت مسجّل الدخول إلى %@ على الجهاز الآخر.";
 
 "You're signed in" = "تم تسجيل دخولك";
 
@@ -396,7 +396,7 @@
 
 "Go to Settings" = "اذهب إلى الإعدادات";
 
-"to Proton %@" = "to Proton %@";
+"to Proton %@" = "إلي Proton %@";
 
 "Something went wrong" = "حدث خطأ ما";
 
@@ -408,7 +408,7 @@
 
 "Allow access to camera" = "السماح بالوصول إلى الكاميرا";
 
-"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "To scan a QR code and sign in to another device, grant Proton %@ access to your camera.";
+"To scan a QR code and sign in to another device, grant Proton %@ access to your camera." = "لمسح رمز QR وتسجيل الدخول إلى جهاز آخر، امنح Proton %@ إذن الوصول إلى الكاميرا.";
 
 "You're always in control: You can change this anytime in your device settings." = "القرار قرارك دوما: يمكنك تغيير هذا في أي وقت من إعدادات جهازك.";
 
@@ -426,7 +426,7 @@
 
 "Continue as guest" = "المتابعة كزائر";
 
-"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@).";
+"By using this app you accept our [Terms and Conditions](%1$@) and acknowledge our [Privacy Policy](%2$@)." = "باستخدامك هذا التطبيق، فإنك توافق على [الشروط والأحكام](%1$@) وتُقرّ بـ [سياسة الخصوصية](%2$@) الخاصة بنا.";
 
 "Tap **Scan QR code**" = "انقر على **مسح رمز QR**";
 
@@ -488,6 +488,6 @@
 
 "**Security tips**" = "**نصائح الحماية والأمان**";
 
-"SSO configuration error" = "SSO configuration error";
+"SSO configuration error" = "خطأ في إعداد تسجيل الدخول الموحد";
 
-"Failed to obtain SSO response token" = "Failed to obtain SSO response token";
+"Failed to obtain SSO response token" = "فشل الحصول على رمز استجابة تسجيل الدخول الموحد";

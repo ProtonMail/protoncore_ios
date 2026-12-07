@@ -18,17 +18,17 @@
 
 "Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
 
-"Current plan will expire on %@" = "Current plan will expire on %@";
+"Current plan will expire on %@" = "Jelenlegi csomagja lejár: %@";
 
 "Contact an administrator to make changes to your Proton subscription." = "Lépjen kapcsolatba egy rendszergazdával a Proton előfizetésén végzendő módosításokhoz.";
 
 "%1$@ of %2$@" = "%1$@ of %2$@";
 
-"%@ storage" = "%@ storage";
+"%@ storage" = "%@ tárhely";
 
-"%@ storage / user" = "%@ storage / user";
+"%@ storage / user" = "%@ tárhely / felhasználó";
 
-"for %@" = "for %@";
+"for %@" = "%@ számára";
 
 "Custom email addresses" = "Egyéni e-mail címek";
 
@@ -80,7 +80,7 @@
 
 "Unlimited folders, labels, and filters" = "Korlátlan számú mappa, címke és szűrő";
 
-"Up to %@ storage" = "Up to %@ storage";
+"Up to %@ storage" = "Legfeljebb %@ tárhely";
 
 "Free VPN on a single device" = "Ingyenes VPN egyetlen eszközön";
 
@@ -96,7 +96,7 @@
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "Get %@";
+"Get %@" = "%@ beszerzése";
 
 "Get Proton for free" = "Szerezze meg a Protont ingyen";
 

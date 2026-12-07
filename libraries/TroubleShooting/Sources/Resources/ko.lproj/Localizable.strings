@@ -22,15 +22,15 @@
 
 "Still can't find a solution" = "아직 해결책을 찾지 못했습니다.";
 
-"In case Proton sites are blocked, this setting allows the app to try alternative network routing to reach Proton, which can be useful for bypassing firewalls or network issues. We recommend keeping this setting on for greater reliability. %1$@" = "In case Proton sites are blocked, this setting allows the app to try alternative network routing to reach Proton, which can be useful for bypassing firewalls or network issues. We recommend keeping this setting on for greater reliability. %1$@";
+"In case Proton sites are blocked, this setting allows the app to try alternative network routing to reach Proton, which can be useful for bypassing firewalls or network issues. We recommend keeping this setting on for greater reliability. %1$@" = "이 설정을 켜면 Proton 사이트가 차단됐을 때 앱이 다른 네트워크 경로로 연결을 시도합니다. 방화벽이나 네트워크 문제로 접속이 어려울 때 도움이 됩니다. 안정적인 연결을 위해 이 설정을 켜 두는 것을 권장합니다. %1$@";
 
 "Learn more" = "더 알아보기";
 
 "Please make sure that your internet connection is working." = "인터넷 연결이 잘 작동하는지 확인하세요.";
 
-"Try connecting to Proton from a different network (or use %1$@ or %2$@)." = "Try connecting to Proton from a different network (or use %1$@ or %2$@).";
+"Try connecting to Proton from a different network (or use %1$@ or %2$@)." = "다른 네트워크에서 Proton에 연결해 보세요. %1$@ 또는 %2$@도 이용할 수 있습니다.";
 
-"Your country may be blocking access to Proton. Try using %1$@ (or any other VPN) or %2$@ to access Proton." = "Your country may be blocking access to Proton. Try using %1$@ (or any other VPN) or %2$@ to access Proton.";
+"Your country may be blocking access to Proton. Try using %1$@ (or any other VPN) or %2$@ to access Proton." = "현재 계신 국가에서 Proton 접속을 차단하고 있을 수 있습니다. %1$@(또는 다른 VPN)이나 %2$@를 사용해 Proton에 접속해 보세요.";
 
 "Temporarily disable or remove your antivirus software." = "일시적으로 안티바이러스 소프트웨어를 비활성화하거나 제거하세요.";
 
