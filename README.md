@@ -337,6 +337,10 @@ Uses and deliveres framework: [VCard.xcframework](vendor/VCard/VCard.xcframework
 
 Platforms supported: iOS, macOS
 
+## Examples
+
+[ProtonCore Demo](ProtonCoreDemo/README.md) is an iOS app that uses the local Swift package to demonstrate sign-in, account creation, and sign-out.
+
 ## License
 
 The code and data files in this distribution are licensed under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. See [GNU General Public License](https://www.gnu.org/licenses/gpl-3.0.html) for a copy of this license.
