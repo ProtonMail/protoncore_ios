@@ -1,0 +1,200 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+
+/* Begin PBXBuildFile section */
+        900000000000000000000014 = { isa = PBXBuildFile; fileRef = 90000000000000000000001E; };
+        900000000000000000000015 = { isa = PBXBuildFile; fileRef = 90000000000000000000001F; };
+        900000000000000000000016 = { isa = PBXBuildFile; fileRef = 900000000000000000000020; };
+        900000000000000000000028 = { isa = PBXBuildFile; productRef = 90000000000000000000003C; };
+        900000000000000000000029 = { isa = PBXBuildFile; productRef = 90000000000000000000003D; };
+        90000000000000000000002A = { isa = PBXBuildFile; productRef = 90000000000000000000003E; };
+        90000000000000000000002B = { isa = PBXBuildFile; productRef = 90000000000000000000003F; };
+        90000000000000000000002C = { isa = PBXBuildFile; productRef = 900000000000000000000040; };
+        90000000000000000000002D = { isa = PBXBuildFile; productRef = 900000000000000000000041; };
+        90000000000000000000002E = { isa = PBXBuildFile; productRef = 900000000000000000000042; };
+        90000000000000000000002F = { isa = PBXBuildFile; productRef = 900000000000000000000043; };
+        900000000000000000000030 = { isa = PBXBuildFile; productRef = 900000000000000000000044; };
+        900000000000000000000031 = { isa = PBXBuildFile; productRef = 900000000000000000000045; };
+        900000000000000000000032 = { isa = PBXBuildFile; productRef = 900000000000000000000046; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+        90000000000000000000001E = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProtonCoreDemoApp.swift; sourceTree = "<group>"; };
+        90000000000000000000001F = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+        900000000000000000000020 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoAccount.swift; sourceTree = "<group>"; };
+        900000000000000000000004 = { isa = PBXFileReference; explicitFileType = wrapper.application; path = ProtonCoreDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+        900000000000000000000006 = { isa = PBXFrameworksBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                900000000000000000000028,
+                900000000000000000000029,
+                90000000000000000000002A,
+                90000000000000000000002B,
+                90000000000000000000002C,
+                90000000000000000000002D,
+                90000000000000000000002E,
+                90000000000000000000002F,
+                900000000000000000000030,
+                900000000000000000000031,
+                900000000000000000000032,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+        900000000000000000000007 = { isa = PBXGroup;
+            children = (
+                90000000000000000000001E,
+                90000000000000000000001F,
+                900000000000000000000020,
+                900000000000000000000008,
+            );
+            sourceTree = "<group>";
+        };
+        900000000000000000000008 = { isa = PBXGroup; children = (900000000000000000000004,); name = Products; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+        900000000000000000000002 = { isa = PBXNativeTarget;
+            buildConfigurationList = 90000000000000000000000B;
+            buildPhases = (900000000000000000000005, 900000000000000000000006,);
+            buildRules = ();
+            dependencies = ();
+            name = ProtonCoreDemo;
+            packageProductDependencies = (
+                90000000000000000000003C,
+                90000000000000000000003D,
+                90000000000000000000003E,
+                90000000000000000000003F,
+                900000000000000000000040,
+                900000000000000000000041,
+                900000000000000000000042,
+                900000000000000000000043,
+                900000000000000000000044,
+                900000000000000000000045,
+                900000000000000000000046,
+            );
+            productName = ProtonCoreDemo;
+            productReference = 900000000000000000000004;
+            productType = "com.apple.product-type.application";
+        };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+        900000000000000000000001 = { isa = PBXProject;
+            buildConfigurationList = 90000000000000000000000A;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = en;
+            hasScannedForEncodings = 0;
+            knownRegions = (en, Base);
+            mainGroup = 900000000000000000000007;
+            packageReferences = (90000000000000000000000C,);
+            productRefGroup = 900000000000000000000008;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (900000000000000000000002,);
+        };
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+        900000000000000000000005 = { isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                900000000000000000000014,
+                900000000000000000000015,
+                900000000000000000000016,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+        900000000000000000000050 = { isa = XCBuildConfiguration;
+            buildSettings = {
+                CLANG_ENABLE_MODULES = YES;
+                IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+                ONLY_ACTIVE_ARCH = YES;
+                SDKROOT = iphoneos;
+                SWIFT_VERSION = 5.0;
+            };
+            name = Debug;
+        };
+        900000000000000000000052 = { isa = XCBuildConfiguration;
+            buildSettings = {
+                CODE_SIGN_ENTITLEMENTS = ProtonCoreDemo.entitlements;
+                CURRENT_PROJECT_VERSION = 1;
+                GENERATE_INFOPLIST_FILE = YES;
+                INFOPLIST_FILE = Info.plist;
+                INFOPLIST_KEY_CFBundleDisplayName = "ProtonCore Demo";
+                INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+                INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+                LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+                MARKETING_VERSION = 99.0.0;
+                PRODUCT_BUNDLE_IDENTIFIER = ch.protonpass.protoncore.demo;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Debug;
+        };
+        900000000000000000000051 = { isa = XCBuildConfiguration;
+            buildSettings = {
+                CLANG_ENABLE_MODULES = YES;
+                IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+                SDKROOT = iphoneos;
+                SWIFT_VERSION = 5.0;
+            };
+            name = Release;
+        };
+        900000000000000000000053 = { isa = XCBuildConfiguration;
+            buildSettings = {
+                CODE_SIGN_ENTITLEMENTS = ProtonCoreDemo.entitlements;
+                CURRENT_PROJECT_VERSION = 1;
+                GENERATE_INFOPLIST_FILE = YES;
+                INFOPLIST_FILE = Info.plist;
+                INFOPLIST_KEY_CFBundleDisplayName = "ProtonCore Demo";
+                INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+                INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+                LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+                MARKETING_VERSION = 99.0.0;
+                PRODUCT_BUNDLE_IDENTIFIER = ch.protonpass.protoncore.demo;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Release;
+        };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+        90000000000000000000000A = { isa = XCConfigurationList; buildConfigurations = (900000000000000000000050, 900000000000000000000051,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        90000000000000000000000B = { isa = XCConfigurationList; buildConfigurations = (900000000000000000000052, 900000000000000000000053,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+        90000000000000000000000C = { isa = XCLocalSwiftPackageReference; relativePath = ..; };
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+        90000000000000000000003C = { isa = XCSwiftPackageProductDependency; package = 90000000000000000000000C; productName = ProtonCoreAuthentication; };
+        90000000000000000000003D = { isa = XCSwiftPackageProductDependency; package = 90000000000000000000000C; productName = ProtonCoreChallenge; };
+        90000000000000000000003E = { isa = XCSwiftPackageProductDependency; package = 90000000000000000000000C; productName = ProtonCoreCryptoGoImplementation; };
+        90000000000000000000003F = { isa = XCSwiftPackageProductDependency; package = 90000000000000000000000C; productName = ProtonCoreCryptoGoInterface; };
+        900000000000000000000040 = { isa = XCSwiftPackageProductDependency; package = 90000000000000000000000C; productName = ProtonCoreDataModel; };
+        900000000000000000000041 = { isa = XCSwiftPackageProductDependency; package = 90000000000000000000000C; productName = ProtonCoreEnvironment; };
+        900000000000000000000042 = { isa = XCSwiftPackageProductDependency; package = 90000000000000000000000C; productName = ProtonCoreHumanVerification; };
+        900000000000000000000043 = { isa = XCSwiftPackageProductDependency; package = 90000000000000000000000C; productName = ProtonCoreLogin; };
+        900000000000000000000044 = { isa = XCSwiftPackageProductDependency; package = 90000000000000000000000C; productName = ProtonCoreLoginUI; };
+        900000000000000000000045 = { isa = XCSwiftPackageProductDependency; package = 90000000000000000000000C; productName = ProtonCoreServices; };
+        900000000000000000000046 = { isa = XCSwiftPackageProductDependency; package = 90000000000000000000000C; productName = ProtonCoreUIFoundations; };
+/* End XCSwiftPackageProductDependency section */
+    };
+    rootObject = 900000000000000000000001;
+}
