@@ -70,7 +70,7 @@
 
 "Proton address required" = "Proton-osoite vaaditaan";
 
-"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account.";
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "Tarvitset Proton Mailin ja Proton Calendarin käyttöön Proton-sähköpostiosoitteen.\nVoit edelleen kirjautua sisään ja palauttaa tilisi osoitteella %@.";
 
 "Username" = "Käyttäjätunnus";
 
@@ -246,15 +246,15 @@
 
 "You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "Tiliisi ei ole vielä liitetty suojausavaimia. Liitä suojausavaimia verkkosivustomme asetustusosiosta.";
 
-"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "Virhe noudettaessa suojausavaimiasi. Löydät ne myös Proton %@ -sivustolta.";
 
 "These are the security keys registered to your account" = "Tässä ovat tiliisi liitetyt suojausavaimet";
 
-"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "Tiliisi ei ole vielä liitetty suojausavaimia. Liitä suojausavaimia Proton %@ -verkkosovelluksessa.";
 
 "Security Keys" = "Suojausavaimet";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "Hallitse, liitä tai poista suojausavaimia Proton %@ -verkkosovelluksessa.";
 
 "Unexpected FIDO2 signature." = "Odottamaton FIDO2-allekirjoitus.";
 
@@ -380,7 +380,7 @@
 
 "Verifying..." = "Vahvistetaan...";
 
-"You’re signed in to %@ on the other device." = "You’re signed in to %@ on the other device.";
+"You’re signed in to %@ on the other device." = "Olet sisäänkirjattuna kohteeseen %@ toisella laitteella.";
 
 "You're signed in" = "Olet kirjautunut sisään";
 

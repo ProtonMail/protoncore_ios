@@ -16,7 +16,7 @@
 
 "Remove" = "삭제";
 
-"Are you sure you want to sign out %@?" = "Are you sure you want to sign out %@?";
+"Are you sure you want to sign out %@?" = "%@ 계정에서 로그아웃하시겠습니까?";
 
 "Dismiss account switcher" = "계정 전환 무시";
 

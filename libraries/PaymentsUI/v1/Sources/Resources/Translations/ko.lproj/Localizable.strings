@@ -16,17 +16,17 @@
 
 "You cannot manage subscriptions inside the mobile application." = "모바일앱에서 구독을 관리할 수 없습니다.";
 
-"Your plan will automatically renew on %@" = "Your plan will automatically renew on %@";
+"Your plan will automatically renew on %@" = "요금제가 %@에 자동으로 갱신됩니다.";
 
-"Current plan will expire on %@" = "Current plan will expire on %@";
+"Current plan will expire on %@" = "현재 요금제가 %@에 만료됩니다.";
 
 "Contact an administrator to make changes to your Proton subscription." = "Proton 구독을 변경하기 위해선 관리자에게 연락하십시오.";
 
 "%1$@ of %2$@" = "%1$@ of %2$@";
 
-"%@ storage" = "%@ storage";
+"%@ storage" = "저장 공간 %@";
 
-"%@ storage / user" = "%@ storage / user";
+"%@ storage / user" = "사용자당 저장 공간 %@";
 
 "for %@" = "for %@";
 
@@ -80,7 +80,7 @@
 
 "Unlimited folders, labels, and filters" = "무제한 폴더, 라벨, 필터";
 
-"Up to %@ storage" = "Up to %@ storage";
+"Up to %@ storage" = "저장 공간 최대 %@";
 
 "Free VPN on a single device" = "하나의 디바이스에서 무료 VPN";
 

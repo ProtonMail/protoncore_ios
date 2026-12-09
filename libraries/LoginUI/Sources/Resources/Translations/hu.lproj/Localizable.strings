@@ -212,7 +212,7 @@
 
 "Proton Free" = "Proton Free";
 
-"Your payment was confirmed and your %@ account successfully created." = "Your payment was confirmed and your %@ account successfully created.";
+"Your payment was confirmed and your %@ account successfully created." = "A befizetése megerősítésre került, %@ fiókja sikeresen létrejött.";
 
 "Your Proton account was successfully created." = "A Proton fiókja sikeresen elkészült.";
 
@@ -246,21 +246,21 @@
 
 "You don't yet have any security keys enrolled in your account. Please visit the settings section on our website to add security keys." = "Még nincsen a fiókjához kapcsolva egy hitelesítési kulcs. A weboldalunkon a fiók beállításoknál tudd hozzáadni új hitelesítési kulcsokat.";
 
-"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "An error occurred fetching your security keys. You can also check them on the Proton %@ website.";
+"An error occurred fetching your security keys. You can also check them on the Proton %@ website." = "Hiba történt a biztonsági kulcsok lekérésekor. A Proton %@ weboldalán is ellenőrizheti őket.";
 
 "These are the security keys registered to your account" = "Ezek a biztonsági kulcsok, amik a fiókjához vannak regisztrálva.";
 
-"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys.";
+"You don't yet have any security keys enrolled in your account. Please use the Proton %@ web application to add security keys." = "Még nincsenek biztonsági kulcsok hozzárendelve a fiókjához. Kérjük, használja a Proton %@ webes alkalmazást a biztonsági kulcsok hozzáadásához.";
 
 "Security Keys" = "Hitelesítési kulcsok";
 
-"To manage, add, or remove security keys, please use the Proton %@ web application." = "To manage, add, or remove security keys, please use the Proton %@ web application.";
+"To manage, add, or remove security keys, please use the Proton %@ web application." = "A biztonsági kulcsok kezeléséhez, hozzáadásához vagy eltávolításához kérjük, használja a Proton %@ webalkalmazást.";
 
 "Unexpected FIDO2 signature." = "Váratlan FIDO2 aláírás.";
 
 "We could not initiate the Secure Password update connection. Please try again." = "Nem tudtunk egy biztonságos kapcsolatot létrehozni a jelszó változtatáshoz. Próbálja újra később.";
 
-"Join %@" = "Join %@";
+"Join %@" = "Csatlakozás ide: %@";
 
 "%@ added you to their Proton organization." = "%@ added you to their Proton organization.";
 

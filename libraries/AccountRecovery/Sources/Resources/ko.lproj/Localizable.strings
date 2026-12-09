@@ -18,7 +18,7 @@
 
 "Insecure_View_line1" = "해당 계정의 비밀번호를 이제 변경할 수 있습니다: ";
 
-"You can change your password in %@." = "You can change your password in %@.";
+"You can change your password in %@." = "비밀번호를 변경할 수 있을 때까지 남은 시간: %@";
 
 "To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "비밀번호를 재설정이 본인 요청인지 여부를 확인하기 위해 승인까지 72시간을 대기해야 합니다.";
 
@@ -44,9 +44,9 @@
 
 "If you didn't ask to reset your password, cancel this request now." = "비밀번호 재설정을 요청하지 않으셨다면, 이 요청을 지금 취소하십시오.";
 
-"We received a password reset request for **%@**." = "We received a password reset request for **%@**.";
+"We received a password reset request for **%@**." = "**%@** 계정의 비밀번호 재설정 요청을 받았습니다.";
 
-"We received a password reset request for %@." = "We received a password reset request for %@.";
+"We received a password reset request for %@." = "%@ 계정의 비밀번호 재설정 요청을 받았습니다.";
 
 "Password reset cancelled" = "비밀번호 재설정이 취소되었습니다";
 
@@ -70,7 +70,7 @@
 
 "You can now reset your password" = "이제 비밀번호 재설정이 가능합니다";
 
-"Reset available until %@." = "Reset available until %@.";
+"Reset available until %@." = "%@까지 비밀번호를 재설정할 수 있습니다.";
 
 "Change device to continue" = "계속하려면 기기 변경하기";
 
@@ -78,4 +78,4 @@
 
 "To reset your password, go back to your active session on the originating device." = "비밀번호를 재설정하려면, 원래 장치의 활성 세션으로 돌아가세요.";
 
-"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "비밀번호를 재설정할 수 있는 남은 시간: %@\n재설정을 요청할 때 사용한 기기와 브라우저에서 비밀번호를 재설정해 주세요.\n직접 요청하지 않았다면 지금 요청을 취소해 주세요.";
