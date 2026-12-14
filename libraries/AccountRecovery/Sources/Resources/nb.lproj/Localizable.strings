@@ -6,9 +6,9 @@
 
 "Grace_View_Title" = "Tilbakestilling av passord";
 
-"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
+"We received a password reset request for **%@**." = "Vi mottok en forespørsel om å tilbakestille passordet for **%@**";
 
-"We received a password reset request for %@." = "We received a password reset request for %@";
+"We received a password reset request for %@." = "Vi mottok en forespørsel om å tilbakestille passordet for %@";
 
 "If you didn't ask to reset your password, **cancel this request now**." = "Hvis du ikke ba om å tilbakestille passordet, kan du **avbryte denne forespørselen nå**.";
 
@@ -78,4 +78,4 @@
 
 "To reset your password, go back to your active session on the originating device." = "For å tilbakestille passordet ditt, gå tilbake til den aktive økten din på den opprinnelige enheten.";
 
-"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now.";
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "Du har %@ for å tilbakestille passordet ditt.\nDu må gjøre dette på enheten og i nettleseren som du sendte forespørselen om tilbakestilling av passord fra.\nHvis du ikke ba om å tilbakestille passordet, kan du avbryte forespørselen nå.";

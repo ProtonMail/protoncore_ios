@@ -16,9 +16,9 @@
 
 "You cannot manage subscriptions inside the mobile application." = "모바일앱에서 구독을 관리할 수 없습니다.";
 
-"Your plan will automatically renew on %@" = "요금제가 %@에 자동으로 갱신됩니다.";
+"Your plan will automatically renew on %@" = "요금제가 %@에 자동으로 갱신됩니다";
 
-"Current plan will expire on %@" = "현재 요금제가 %@에 만료됩니다.";
+"Current plan will expire on %@" = "현재 요금제가 %@에 만료됩니다";
 
 "Contact an administrator to make changes to your Proton subscription." = "Proton 구독을 변경하기 위해선 관리자에게 연락하십시오.";
 
