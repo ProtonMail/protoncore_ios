@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "Approuver la connexion depuis un autre appareil";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Pour nous assurer que c’est bien vous qui essayez de vous connecter, partagez le code de confirmation avec votre administrateur %@ afin qu'il puisse approuver la demande pour %@.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "Pour nous assurer que c'est bien vous qui essayez de vous connecter, partagez le code de confirmation avec votre administrateur %@ afin qu'il puisse approuver la demande pour %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "Pour vous assurer que c’est bien vous qui essayez de vous connecter à votre compte, vérifiez le code de confirmation et approuvez la demande depuis un autre appareil.";
 
@@ -462,7 +462,7 @@
 
 "Allow camera access" = "Autoriser l'accès à la caméra";
 
-"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "Pour vous connecter avec un QR code, vous devez autoriser Proton %@ accéder à votre caméra. Vous pouvez faire ceci dans les paramètres de votre appareil.";
+"To sign in with QR code, you'll need to let Proton %@ access your camera. You can do this in your device settings." = "Pour vous connecter avec un QR code, vous devez autoriser Proton %@ accéder à votre caméra. Vous pouvez le faire dans les paramètres de votre appareil.";
 
 "Position QR code inside the square" = "Placez le QR code à l'intérieur du carré.";
 

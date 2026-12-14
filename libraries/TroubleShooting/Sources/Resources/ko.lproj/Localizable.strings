@@ -28,9 +28,9 @@
 
 "Please make sure that your internet connection is working." = "인터넷 연결이 잘 작동하는지 확인하세요.";
 
-"Try connecting to Proton from a different network (or use %1$@ or %2$@)." = "다른 네트워크에서 Proton에 연결해 보세요. %1$@ 또는 %2$@도 이용할 수 있습니다.";
+"Try connecting to Proton from a different network (or use %1$@ or %2$@)." = "다른 네트워크에서 Proton에 연결해 보세요. %1$@ 또는 %2$@도 이용할 수 있습니다";
 
-"Your country may be blocking access to Proton. Try using %1$@ (or any other VPN) or %2$@ to access Proton." = "현재 계신 국가에서 Proton 접속을 차단하고 있을 수 있습니다. %1$@(또는 다른 VPN)이나 %2$@를 사용해 Proton에 접속해 보세요.";
+"Your country may be blocking access to Proton. Try using %1$@ (or any other VPN) or %2$@ to access Proton." = "현재 계신 국가에서 Proton 접속을 차단하고 있을 수 있습니다. %1$@(또는 다른 VPN)이나 %2$@를 사용해 Proton에 접속해 보세요";
 
 "Temporarily disable or remove your antivirus software." = "일시적으로 안티바이러스 소프트웨어를 비활성화하거나 제거하세요.";
 

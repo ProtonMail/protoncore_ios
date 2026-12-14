@@ -4,7 +4,7 @@
 
 "Update required" = "Actualização obrigatória";
 
-"Please enter your Proton Account password." = "Introduza a palavra-passe da sua conta Proton.";
+"Please enter your Proton Account password." = "Por favor, insira a sua palavra-passe da 'Conta Proton'.";
 
 "OK" = "Aceitar";
 
@@ -56,25 +56,25 @@
 
 "Still need help? Contact us directly." = "Ainda precisa de ajuda? Contacte-nos diretamente.";
 
-"Please enter your Proton Account email or username." = "Introduza o seu e-mail ou nome de utilizador da conta Proton.";
+"Please enter your Proton Account email or username." = "Por favor, insira o seu ''e-mail'' ou o nome de utilizador da 'Conta Proton'.";
 
-"Complete Setup" = "Configuração concluída";
+"Complete Setup" = "Configuração Concluída";
 
-"Your account is missing keys, please sign in on web to automatically generate required keys. Once you have signed in on web, please return to the app and sign in." = "A sua conta não tem chaves. Inicie sessão na web para gerar automaticamente as chaves necessárias. Depois de iniciar sessão na web, volte à aplicação e inicie sessão.";
+"Your account is missing keys, please sign in on web to automatically generate required keys. Once you have signed in on web, please return to the app and sign in." = "Faltam chaves na sua conta. Por favor, inicie a sessão na Web para gerar automaticamente as chaves necessárias. Depois de se autenticar na Web, por favor, volte à aplicação e inicie a sessão.";
 
-"Account setup required" = "Configuração de conta necessária";
+"Account setup required" = "Configuração de conta obrigatória";
 
-"Incorrect mailbox password" = "A palavra-passe da caixa de correio está incorreta.";
+"Incorrect mailbox password" = "Palavra-passe da caixa de correio incorreta";
 
-"Your session has expired. Please log in again." = "A sua sessão expirou. Inicie sessão novamente.";
+"Your session has expired. Please log in again." = "A sua sessão expirou. Por favor, inicie a sessão novamente.";
 
 "Proton address required" = "Endereço Proton obrigatório";
 
-"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "Precisa de um endereço de e-mail Proton para utilizar o Proton Mail e o Proton Calendar.\nAinda poderá utilizar %@ para iniciar sessão e recuperar a sua conta.";
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "Precisa de um endereço de correio eletrónico da Proton para utilizar o Proton Mail e o Proton Calendar.\nAinda poderá utilizar %@ para iniciar a sessão e recuperar a sua conta.";
 
 "Username" = "Utilizador";
 
-"Please enter a username." = "Introduza um Nome de utilizador.";
+"Please enter a username." = "Por favor, insira um nome de utilizador.";
 
 "Unlock your mailbox" = "Desbloqueie a sua caixa de correio";
 

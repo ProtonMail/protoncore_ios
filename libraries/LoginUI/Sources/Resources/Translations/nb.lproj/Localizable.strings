@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "Godkjenn påloggingen fra en annen enhet";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "For å være sikker på at det virkelig er du som prøver å logge på, del bekreftelseskoden med administratoren din %@ slik at de kan godkjenne forespørselen for %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "For å være sikker på at det virkelig er du som prøver å logge på kontoen din, kan du se gjennom bekreftelseskoden og godkjenne forespørselen fra en annen enhet.";
 
@@ -326,7 +326,7 @@
 
 "Grant access to user?" = "Gi tilgang til brukeren?";
 
-"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user.";
+"%@ is requesting your help to sign in to their Proton Account with single sign-on.\n\nEnter the confirmation code we sent to this user." = "%@ ber om din hjelp til å logge på Proton-kontoen sin med enkel pålogging.\n\nSkriv inn bekreftelseskoden vi sendte til denne brukeren.";
 
 "Grant access" = "Gi tilgang";
 
