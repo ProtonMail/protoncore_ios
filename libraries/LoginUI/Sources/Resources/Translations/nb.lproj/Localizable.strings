@@ -100,7 +100,7 @@
 
 "Enter an 8-character recovery code." = "Skriv inn en gjenopprettingskode på 8 tegn.";
 
-"Learn more" = "Lær mer";
+"Learn more" = "Les mer";
 
 "Change your password" = "Endre passordet ditt";
 
@@ -234,7 +234,7 @@
 
 "Present a security key linked to your Proton Account." = "Presenter en sikkerhetsnøkkel knyttet til Proton-kontoen din.";
 
-"Learn more" = "Lær mer";
+"Learn more" = "Les mer";
 
 "Invalid state. Please quit the app and try again in a few minutes." = "Ugyldig tilstand. Avslutt appen og prøv igjen om noen få minutter.";
 
@@ -294,7 +294,7 @@
 
 "Approve the sign-in from another device" = "Godkjenn påloggingen fra en annen enhet";
 
-"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "For å være sikker på at det virkelig er du som prøver å logge på, del bekreftelseskoden med administratoren din %@ slik at de kan godkjenne forespørselen for %@.";
+"To make sure it’s really you trying to sign-in, share the confirmation code with your administrator %@ so that they can approve the request for %@." = "For å bekrefte at det virkelig er du som prøver å logge inn, del bekreftelseskoden med administratoren din %@, slik at vedkommende kan godkjenne forespørselen for %@.";
 
 "To make sure it’s really you trying to sign in to your account, review the confirmation code and approve the request from another device." = "For å være sikker på at det virkelig er du som prøver å logge på kontoen din, kan du se gjennom bekreftelseskoden og godkjenne forespørselen fra en annen enhet.";
 
@@ -484,7 +484,7 @@
 
 "Proton will never ask you to scan a QR code that’s not from **https://proton.me** or an official Proton app." = "Proton vil aldri be deg om å skanne en QR-kode som ikke er fra **https://proton.me** eller en offisiell Proton-app.";
 
-"Learn more" = "Lær mer";
+"Learn more" = "Les mer";
 
 "**Security tips**" = "**Sikkerhetstips**";
 

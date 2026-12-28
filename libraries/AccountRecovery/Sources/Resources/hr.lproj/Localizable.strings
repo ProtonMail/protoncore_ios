@@ -6,9 +6,9 @@
 
 "Grace_View_Title" = "Ponovno postavljanje lozinke";
 
-"We received a password reset request for **%@**." = "Primili smo zahtjev za ponovnim postavljanjem lozinke za **%@**";
+"We received a password reset request for **%@**." = "Primili smo zahtjev za ponovno postavljanje lozinke za **%@**";
 
-"We received a password reset request for %@." = "Primili smo zahtjev za ponovnim postavljanjem lozinke za %@";
+"We received a password reset request for %@." = "Primili smo zahtjev za ponovno postavljanje lozinke za %@";
 
 "If you didn't ask to reset your password, **cancel this request now**." = "Ako niste zatražili ponovno postavljanje lozinke, **odmah otkažite ovaj zahtjev**.";
 
@@ -18,15 +18,15 @@
 
 "Insecure_View_line1" = "Sada možete promijeniti svoju lozinku za račun ";
 
-"You can change your password in %@." = "Svoju lozinku možete promijeniti u %@.";
+"You can change your password in %@." = "Lozinku možete promijeniti za %@.";
 
 "To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "Da bismo bili sigurni da zaista Vi želite ponovno postaviti svoju lozinku, čekamo 72 sata prije odobravanja zahtjeva.";
 
 "Insecure_View_line2" = " slobodno tijekom ";
 
-"Insecure_View_line3" = "Idite na prijavljeni uređaj (u sesiji u kojoj je zahtjev pokrenut) da biste promijenili svoju lozinku.";
+"Insecure_View_line3" = "Da biste promijenili lozinku, na uređaju na kojem ste prijavljeni vratite se u sesiju u kojoj ste poslali zahtjev.";
 
-"Grace_View_Cancel_Button_CTA" = "Poništi zahtjev";
+"Grace_View_Cancel_Button_CTA" = "Otkaži zahtjev";
 
 "Grace_View_Undefined_Time_Left" = "nekoliko sati";
 
@@ -52,30 +52,30 @@
 
 "Cancelled by the user" = "Otkazao je korisnik";
 
-"Authenticated in another session" = "Autentificirano u drugoj sesiji";
+"Authenticated in another session" = "Autentifikacija je provedena u drugoj sesiji";
 
 "none" = "ništa";
 
-"The account recovery process expired due to inaction" = "Proces oporavka računa je istekao zbog neaktivnosti";
+"The account recovery process expired due to inaction" = "Zbog neaktivnosti istekao je rok za oporavak računa";
 
 "If you never made a password reset request, someone else could have access to your account. **Change your password now**" = "Ako nikada niste zatražili ponovno postavljanje lozinke, netko drugi možda ima pristup Vašem računu. **Odmah promijenite svoju lozinku**";
 
 "If you never made a password reset request, someone else could have access to your account. Change your password now" = "Ako nikada niste zatražili ponovno postavljanje lozinke, netko drugi možda ima pristup Vašem računu. Odmah promijenite svoju lozinku";
 
-"The account recovery process expired due to inaction" = "Proces oporavka računa je istekao zbog neaktivnosti";
+"The account recovery process expired due to inaction" = "Zbog neaktivnosti istekao je rok za oporavak računa";
 
-"Recovery process not started" = "Proces oporavka nije započeo";
+"Recovery process not started" = "Postupak oporavka nije pokrenut";
 
-"Currently there is no account recovery in process. Please go to a session on the web application to recover your password." = "Trenutno nema postupaka za oporavak računa koji su u tijeku. Idite u sesiju u web aplikaciji za oporavak Vaše lozinke.";
+"Currently there is no account recovery in process. Please go to a session on the web application to recover your password." = "Oporavak računa trenutačno nije u tijeku. Da biste oporavili lozinku, otvorite sesiju u web-aplikaciji.";
 
-"You can now reset your password" = "Sada možete ponovno postaviti svoju lozinku";
+"You can now reset your password" = "Sada možete ponovno postaviti lozinku";
 
-"Reset available until %@." = "Ponovno postavljanje je dostupno do %@.";
+"Reset available until %@." = "Lozinku možete ponovno postaviti do %@.";
 
-"Change device to continue" = "Promijenite uređaj za nastavak";
+"Change device to continue" = "Da biste nastavili, promijenite uređaj";
 
-"To reset your password, go back to your active session on **the originating device**." = "Idite na aktivnu sesiju na **uređaju s kojeg potječe zahtjev** da biste ponovno postavili lozinku.";
+"To reset your password, go back to your active session on **the originating device**." = "Da biste ponovno postavili lozinku, vratite se u aktivnu sesiju na **uređaju s kojeg ste poslali zahtjev**.";
 
-"To reset your password, go back to your active session on the originating device." = "Idite na aktivnu sesiju na uređaju s kojeg potječe zahtjev da biste ponovno postavili lozinku.";
+"To reset your password, go back to your active session on the originating device." = "Da biste ponovno postavili lozinku, vratite se u aktivnu sesiju na uređaju s kojeg ste poslali zahtjev.";
 
-"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "Imate %@ za ponovno postavljanje lozinke.\nTo morate učiniti na uređaju i u pregledniku putem kojih ste zatražili ponovno postavljanje.\nAko niste zatražili ponovno postavljanje lozinke, otkažite zahtjev.";
+"You have %@ to reset your password.\nYou'll need to do this on the device and browser that you made your password reset request from.\nIf you didn't ask to reset your password, cancel the request now." = "Imate %@ za ponovno postavljanje lozinke.\nTo morate učiniti na uređaju i u pregledniku putem kojih ste zatražili ponovno postavljanje.\nAko niste zatražili ponovno postavljanje lozinke, odmah otkažite zahtjev.";

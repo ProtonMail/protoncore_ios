@@ -4,7 +4,7 @@
 
 "Twitter" = "Twitter";
 
-"Troubleshooting" = "Otklanjanje pogreške";
+"Troubleshooting" = "Rješavanje problema";
 
 "Allow alternative routing" = "Omogući alternativno usmjeravanje";
 
@@ -12,31 +12,31 @@
 
 "Internet Service Provider (ISP) problem" = "Problem s pružateljem internetskih usluga (ISP)";
 
-"Government block" = "Državna cenzura";
+"Government block" = "Državna blokada";
 
-"Antivirus interference" = "Smetnje s antivirusom";
+"Antivirus interference" = "Smetnje zbog antivirusnog programa";
 
-"Proxy/Firewall interference" = "Smetnje s proxy-em/vatrozidom";
+"Proxy/Firewall interference" = "Smetnje zbog posredničkog poslužitelja ili vatrozida";
 
 "Proton is down" = "Proton ne radi";
 
 "Still can't find a solution" = "Još uvijek ne možete pronaći rješenje";
 
-"In case Proton sites are blocked, this setting allows the app to try alternative network routing to reach Proton, which can be useful for bypassing firewalls or network issues. We recommend keeping this setting on for greater reliability. %1$@" = "U slučaju da su Protonove stranice blokirane, ova postavka omogućuje aplikaciji pokušaj uspostavljanja veze putem alternativne mrežne putanje, što može biti korisno za zaobilaženje vatrozida ili rješavanje mrežnih poteškoća. Preporučujemo da ovu postavku ostavite uključenom radi veće pouzdanosti. %1$@";
+"In case Proton sites are blocked, this setting allows the app to try alternative network routing to reach Proton, which can be useful for bypassing firewalls or network issues. We recommend keeping this setting on for greater reliability. %1$@" = "Ako je pristup Protonovim stranicama blokiran, ova postavka omogućuje aplikaciji da se pokuša povezati s Protonom drugim mrežnim putem. To može pomoći pri zaobilaženju vatrozida ili rješavanju problema s mrežom. Radi pouzdanije veze preporučujemo da postavku ostavite uključenom. %1$@";
 
 "Learn more" = "Više informacija";
 
 "Please make sure that your internet connection is working." = "Provjerite radi li Vaša internetska veza.";
 
-"Try connecting to Proton from a different network (or use %1$@ or %2$@)." = "Pokušajte se spojiti na Proton pomoću druge mreže (ili koristite %1$@ ili %2$@).";
+"Try connecting to Proton from a different network (or use %1$@ or %2$@)." = "Pokušajte se povezati s Protonom putem druge mreže (ili upotrijebite %1$@ ili %2$@).";
 
 "Your country may be blocking access to Proton. Try using %1$@ (or any other VPN) or %2$@ to access Proton." = "Vaša država možda blokira pristup Protonu. Za pristup pokušajte koristiti %1$@ (ili neki drugi VPN) ili %2$@.";
 
-"Temporarily disable or remove your antivirus software." = "Privremeno onemogućite ili uklonite svoj protuvirusni softver.";
+"Temporarily disable or remove your antivirus software." = "Privremeno onemogućite ili uklonite antivirusni program.";
 
-"Disable any proxies or firewalls, or contact your network administrator." = "Onemogućite sve proxye ili vatrozide ili se obratite mrežnom administratoru.";
+"Disable any proxies or firewalls, or contact your network administrator." = "Onemogućite sve posredničke poslužitelje ili vatrozide ili se obratite mrežnom administratoru.";
 
-"Check Proton Status for our system status." = "Provjerite Proton Status za uvid u status našeg sustava.";
+"Check Proton Status for our system status." = "Stanje našeg sustava provjerite na stranici Proton Status.";
 
 "Proton Status" = "Proton Status";
 
@@ -44,6 +44,6 @@
 
 "Subject..." = "Predmet…";
 
-"Please share your problem." = "Podijelite svoj problem.";
+"Please share your problem." = "Opišite problem.";
 
 "Back" = "Natrag";

@@ -20,7 +20,7 @@
 
 "You can change your password in %@." = "Du kan ändra ditt lösenord om %@.";
 
-"To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "För att vara säker på att det verkligen är du som försöker återställa ditt lösenord väntar vi 72 timmar innan vi godkänner begäran.";
+"To make sure it's really you trying to reset your password, we wait 72 hours before approving requests." = "För att vara säker på att det verkligen är du som försöker återställa ditt lösenord väntar vi 72 timmar innan vi godkänner begäranden.";
 
 "Insecure_View_line2" = " fritt under ";
 
@@ -56,15 +56,15 @@
 
 "none" = "ingen";
 
-"The account recovery process expired due to inaction" = "Återställningsprocess för konto löpte ut på grund av inaktivitet";
+"The account recovery process expired due to inaction" = "Återställningsprocess för kontot löpte ut på grund av inaktivitet";
 
 "If you never made a password reset request, someone else could have access to your account. **Change your password now**" = "Om du aldrig gjort en begäran om lösenordsåterställning kan någon annan ha åtkomst till ditt konto. **Ändra ditt lösenord nu**";
 
 "If you never made a password reset request, someone else could have access to your account. Change your password now" = "Om du aldrig gjort en begäran om lösenordsåterställning kan någon annan ha åtkomst till ditt konto. Ändra ditt lösenord nu";
 
-"The account recovery process expired due to inaction" = "Återställningsprocess för konto löpte ut på grund av inaktivitet";
+"The account recovery process expired due to inaction" = "Återställningsprocess för kontot löpte ut på grund av inaktivitet";
 
-"Recovery process not started" = "Återställningsprocess inte startad";
+"Recovery process not started" = "Återställningsprocess ej påbörjad";
 
 "Currently there is no account recovery in process. Please go to a session on the web application to recover your password." = "För närvarande pågår ingen kontoåterställning. Gå till en session på webbapplikationen för att återställa ditt lösenord.";
 

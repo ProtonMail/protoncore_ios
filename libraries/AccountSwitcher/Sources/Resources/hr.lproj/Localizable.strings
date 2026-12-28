@@ -1,12 +1,12 @@
-"switch to" = "prebacite se na";
+"switch to" = "Promjena računa";
 
 "Manage accounts" = "Upravljanje računima";
 
-"Signed in to Proton Mail" = "Prijavljeni ste u Proton Mail";
+"Signed in to Proton Mail" = "Računi prijavljeni u Proton Mail";
 
-"Signed out of Proton Mail" = "Odjavljeni ste iz Proton Maila";
+"Signed out of Proton Mail" = "Računi odjavljeni iz Proton Maila";
 
-"Sign out" = "Odjava";
+"Sign out" = "Odjavi se";
 
 "Remove account from this device" = "Ukloni račun s ovog uređaja";
 
@@ -16,12 +16,12 @@
 
 "Remove" = "Ukloni";
 
-"Are you sure you want to sign out %@?" = "Sigurno se želite odjaviti iz %@?";
+"Are you sure you want to sign out %@?" = "Želite li se zaista odjaviti s računa %@?";
 
-"Dismiss account switcher" = "Odbaci izbornik za promjenu računa";
+"Dismiss account switcher" = "Zatvori izbornik za promjenu računa";
 
 "Sign in to another account" = "Prijavite se na drugi račun";
 
-"Cancel" = "Odustani";
+"Cancel" = "Poništi";
 
 "Sign in" = "Prijava";

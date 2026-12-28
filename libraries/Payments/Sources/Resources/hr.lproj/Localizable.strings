@@ -1,47 +1,47 @@
-"Contact customer support" = "Kontaktirajte službu za korisnike";
+"Contact customer support" = "Obrati se korisničkoj podršci";
 
 "Failed to get list of available products from App Store." = "Nije moguće dohvatiti popis dostupnih proizvoda iz App Storea.";
 
-"Purchase is not possible." = "Kupovina nije moguća.";
+"Purchase is not possible." = "Kupnja nije moguća.";
 
-"Apple informed us you've upgraded the service plan, but some technical data was missing. Please fill in the bug report and our customer support team will contact you." = "Apple nas je obavijestio da ste nadogradili paket usluga, ali nedostajali su neki tehnički podaci. Ispunite izvještaj o pogrešci i naš će Vas tim za korisničku podršku kontaktirati.";
+"Apple informed us you've upgraded the service plan, but some technical data was missing. Please fill in the bug report and our customer support team will contact you." = "Apple nas je obavijestio da ste nadogradili plan, ali nedostaju neki tehnički podaci. Ispunite izvješće o pogrešci pa će Vam se javiti naš tim za korisničku podršku.";
 
-"Apple informed us you've upgraded the service plan, but we detected you have logged out of the account since then." = "Apple nas je obavijestio da ste nadogradili paket usluga, ali smo otkrili da ste se u međuvremenu odjavili sa svog računa.";
+"Apple informed us you've upgraded the service plan, but we detected you have logged out of the account since then." = "Apple nas je obavijestio da ste nadogradili plan, no utvrdili smo da ste se u međuvremenu odjavili s korisničkog računa.";
 
-"It wasn't possible to match your purchased App Store product to any products on our server. Please fill in the bug report and our customer support team will contact you." = "Nije bilo moguće povezati proizvod koji ste kupili na App Storeu ni sa jednim proizvodom na našem poslužitelju. Molimo vas da ispunite obrazac za prijavu pogreške, a naš će Vas tim za korisničku podršku kontaktirati.";
+"It wasn't possible to match your purchased App Store product to any products on our server. Please fill in the bug report and our customer support team will contact you." = "Proizvod koji ste kupili u App Storeu nije bilo moguće povezati ni s jednim proizvodom na našem poslužitelju. Ispunite izvješće o pogrešci pa će Vam se javiti naš tim za korisničku podršku.";
 
-"Please log in to the Proton Mail account you're upgrading the service plan for so we can complete the purchase." = "Prijavite se u račun za Proton Mail za koji želite nadograditi paket da možemo dovršiti kupnju.";
+"Please log in to the Proton Mail account you're upgrading the service plan for so we can complete the purchase." = "Da bismo mogli dovršiti kupnju, prijavite se na račun Proton Maila za koji nadograđujete plan.";
 
 "Apple informed us they could not process the purchase." = "Apple nas je obavijestio da ne može obraditi kupnju.";
 
-"We have successfully activated your subscription. Please relaunch the app to start using your new service plan." = "Uspješno smo aktivirali vašu pretplatu. Za početak korištenja novog paketa usluga, ponovno pokrenite aplikaciju.";
+"We have successfully activated your subscription. Please relaunch the app to start using your new service plan." = "Aktivirali smo Vašu pretplatu. Ponovno pokrenite aplikaciju da biste počeli upotrebljavati novi plan.";
 
-"Please unlock the app to proceed with your service plan activation" = "Za nastavak aktivacije paketa usluga, otključajte aplikaciju";
+"Please unlock the app to proceed with your service plan activation" = "Otključajte aplikaciju da biste nastavili s aktivacijom plana";
 
-"Please log in to the Proton Mail account you're upgrading the service plan for so we can complete the service plan activation." = "Za dovršetak aktivacije paketa usluga, prijavite se u Proton Mail račun koji nadograđujete.";
+"Please log in to the Proton Mail account you're upgrading the service plan for so we can complete the service plan activation." = "Da bismo mogli dovršiti aktivaciju plana, prijavite se na račun Proton Maila za koji nadograđujete plan.";
 
-"Wrong payment token status. Please relaunch the app. If error persists, contact support." = "Pogrešan status tokena plaćanja. Ponovo pokrenite aplikaciju. Ako se greška i dalje pojavljuje, obratite se službi za podršku.";
+"Wrong payment token status. Please relaunch the app. If error persists, contact support." = "Status tokena za plaćanje nije valjan. Ponovno pokrenite aplikaciju. Ako se pogreška i dalje pojavljuje, obratite se korisničkoj podršci.";
 
 "Do you want to activate the purchase for %@ address?" = "Želite li aktivirati kupnju za adresu %@?";
 
 "Yes, activate it for " = "Da, aktiviraj za ";
 
-"No, for another Proton Mail account" = "Ne, za drugi Proton Mail račun";
+"No, for another Proton Mail account" = "Ne, za drugi korisnički račun Proton Maila";
 
-"We were unable to upgrade your account to the plan you selected, so we added your payment as credits to your account. For more information and to complete your upgrade, please contact Support." = "Nismo uspjeli nadograditi Vaš račun na odabrani paket pa smo Vašu uplatu dodali na Vaš račun kao kredit. Za više informacija i dovršavanje nadogradnje, obratite se korisničkoj podršci.";
+"We were unable to upgrade your account to the plan you selected, so we added your payment as credits to your account. For more information and to complete your upgrade, please contact Support." = "Nismo uspjeli nadograditi Vaš račun na odabrani plan pa smo iznos uplate dodali na račun kao kredit. Za više informacija i dovršetak nadogradnje obratite se korisničkoj podršci.";
 
 "Contact Support" = "Kontaktiraj podršku";
 
-"Dismiss" = "Odbaci";
+"Dismiss" = "Zatvori";
 
 "Payment failed" = "Plaćanje nije uspjelo";
 
-"You have successfully registered but your payment was not processed. To resend your payment information, click Retry. You will only be charged once. If the problem persists, please contact customer support." = "Uspješno ste se registrirali, no plaćanje nije obrađeno. Za ponovno slanje Vaših podataka o plaćanju, pritisnite Pokušaj ponovno. Biti će Vam naplaćeno samo jednom. Ako se problem nastavi, obratite se korisničkoj podršci.";
+"You have successfully registered but your payment was not processed. To resend your payment information, click Retry. You will only be charged once. If the problem persists, please contact customer support." = "Registrirali ste se, ali plaćanje nije obrađeno. Da biste ponovno poslali podatke o plaćanju, odaberite „Pokušaj ponovno”. Iznos će Vam se naplatiti samo jednom. Ako se problem nastavi, obratite se korisničkoj podršci.";
 
 "Retry" = "Pokušaj ponovno";
 
 "OK" = "U redu";
 
-"The Proton servers are unreachable. It might be caused by wrong network configuration, Proton servers not working or Proton servers being blocked" = "Protonovi poslužitelji nisu dostupni. Uzrok tome je možda pogrešna konfiguracija mreže, neispravni ili blokirani Protonovi poslužitelji.";
+"The Proton servers are unreachable. It might be caused by wrong network configuration, Proton servers not working or Proton servers being blocked" = "Protonovi poslužitelji nisu dostupni. Moguće je da mreža nije ispravno konfigurirana ili da Protonovi poslužitelji ne rade ili su blokirani.";
 
-"The signed-in Apple account already purchased this item." = "Prijavljeni Apple račun već je kupio ovu stavku.";
+"The signed-in Apple account already purchased this item." = "Stavka je već kupljena putem Appleova računa na koji ste prijavljeni.";

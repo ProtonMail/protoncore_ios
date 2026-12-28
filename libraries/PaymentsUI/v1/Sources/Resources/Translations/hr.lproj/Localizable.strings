@@ -1,32 +1,32 @@
 "OK" = "U redu";
 
-"Cancel" = "Odustani";
+"Cancel" = "Poništi";
 
 "Warning" = "Upozorenje";
 
-"Select a plan" = "Odaberite pretplatu";
+"Select a plan" = "Odaberite plan";
 
-"Current plan" = "Trenutna pretplata";
+"Current plan" = "Trenutačni plan";
 
 "Subscription" = "Pretplata";
 
-"Upgrade your plan" = "Nadogradite svoju pretplatu";
+"Upgrade your plan" = "Nadogradite svoj plan";
 
 "Only annual subscriptions without auto-renewal are available inside the mobile app." = "U mobilnoj aplikaciji dostupne su samo godišnje pretplate bez automatske obnove.";
 
 "You cannot manage subscriptions inside the mobile application." = "Ne možete upravljati pretplatama unutar mobilne aplikacije.";
 
-"Your plan will automatically renew on %@" = "Vaš će se paket automatski obnoviti %@";
+"Your plan will automatically renew on %@" = "Vaš će se plan automatski obnoviti %@";
 
-"Current plan will expire on %@" = "Trenutni paket će isteći %@";
+"Current plan will expire on %@" = "Trenutačni plan istječe %@";
 
-"Contact an administrator to make changes to your Proton subscription." = "Obratite se administratoru za izmjenu Vaše pretplate za Proton.";
+"Contact an administrator to make changes to your Proton subscription." = "Za promjenu pretplate na Proton obratite se administratoru.";
 
-"%1$@ of %2$@" = "%1$@ of %2$@";
+"%1$@ of %2$@" = "%1$@ od %2$@";
 
-"%@ storage" = "%@ pohrane";
+"%@ storage" = "%@ prostora za pohranu";
 
-"%@ storage / user" = "%@ pohrane / korisniku";
+"%@ storage / user" = "%@ prostora za pohranu po korisniku";
 
 "for %@" = "za %@";
 
@@ -36,7 +36,7 @@
 
 "Adblocker (NetShield)" = "Blokator oglasa (NetShield)";
 
-"Streaming service support" = "Podrška za streaming usluge";
+"Streaming service support" = "Podrška za usluge streaminga";
 
 "High speed" = "Visoka brzina";
 
@@ -50,37 +50,37 @@
 
 "Limited time offer" = "Vremenski ograničena ponuda";
 
-"Complete payment?" = "Dovršiti plaćanje?";
+"Complete payment?" = "Želite li dovršiti plaćanje?";
 
-"A purchase for a Proton Bundle plan has already been initiated. Press continue to complete the payment processing and create your account" = "Već je pokrenuta kupnja pretplate Proton Bundle. Pritisnite „Nastavi” za dovršavanje obrade plaćanja i stvaranje Vašeg računa";
+"A purchase for a Proton Bundle plan has already been initiated. Press continue to complete the payment processing and create your account" = "Kupnja plana Proton Bundle već je pokrenuta. Odaberite „Nastavi” da biste dovršili obradu plaćanja i stvorili račun";
 
 "Complete payment" = "Dovrši plaćanje";
 
-"The account setup process could not be finalized due to an unexpected error.\nPlease try again." = "Proces postavljanja računa nije moguće dovršiti zbog neočekivane greške.\nPokušajte ponovno.";
+"The account setup process could not be finalized due to an unexpected error.\nPlease try again." = "Zbog neočekivane pogreške nije bilo moguće dovršiti postavljanje računa.\nPokušajte ponovno.";
 
-"The IAP purchase process has started. Please follow Apple's instructions to either complete or cancel the purchase." = "Proces kupovine unutar aplikacije već je započeo. Slijedite Appleove upute za dovršetak ili otkazivanje kupovine.";
+"The IAP purchase process has started. Please follow Apple's instructions to either complete or cancel the purchase." = "Kupnja u aplikaciji je započela. Slijedite Appleove upute da biste dovršili ili otkazali kupnju.";
 
-"In app payments are temporarily unavailable." = "Kupovine unutar aplikacije trenutno nisu dostupne.";
+"In app payments are temporarily unavailable." = "Plaćanja u aplikaciji privremeno nisu dostupna.";
 
-"One plan for all Proton services" = "Jedna pretplata za sve Proton usluge";
+"One plan for all Proton services" = "Jedan plan za sve Protonove usluge";
 
 "The no-cost starter account designed to empower everyone with privacy by default." = "Besplatni početni račun osmišljen kako bi svima omogućio privatnost po zadanim postavkama.";
 
-"The privacy-first email and calendar solution for your everyday communication needs." = "E-pošta i kalendar koji stavljaju privatnost na prvo mjesto za Vaše svakodnevne komunikacijske potrebe.";
+"The privacy-first email and calendar solution for your everyday communication needs." = "E-pošta i kalendar za svakodnevnu komunikaciju kojima je privatnost na prvom mjestu.";
 
-"Your privacy and security are our priority." = "Vaša privatnost i sigurnost su naš prioritet.";
+"Your privacy and security are our priority." = "Vaša privatnost i sigurnost naš su prioritet.";
 
-"The storage-focused plan with 200 GB of cloud storage to keep your files private." = "Pretplata fokusirana na pohranu s 200 GB pohrane u oblaku za privatno spremanje datoteka.";
+"The storage-focused plan with 200 GB of cloud storage to keep your files private." = "Plan namijenjen pohrani s 200 GB prostora u oblaku za privatno čuvanje datoteka.";
 
-"The ultimate privacy pack with access to all premium Proton services." = "Ultimativni privatni paket s pristupom svim Protonovim premium uslugama.";
+"The ultimate privacy pack with access to all premium Proton services." = "Sveobuhvatan paket za zaštitu privatnosti s pristupom svim Protonovim premium uslugama.";
 
-"Only non-renewing annual subscriptions are available via this app" = "Kroz ovu aplikaciju dostupne su samo godišnje pretplate bez automatske obnove";
+"Only non-renewing annual subscriptions are available via this app" = "U ovoj su aplikaciji dostupne samo godišnje pretplate koje se ne obnavljaju";
 
 "Your subscription cannot be managed inside the mobile app." = "Vašom pretplatom nije moguće upravljati unutar mobilne aplikacije.";
 
-"Unlimited folders, labels, and filters" = "Neograničene mape, oznake i filteri";
+"Unlimited folders, labels, and filters" = "Neograničen broj mapa, oznaka i filtara";
 
-"Up to %@ storage" = "Do %@ pohrane";
+"Up to %@ storage" = "Do %@ prostora za pohranu";
 
 "Free VPN on a single device" = "Besplatni VPN na jednom uređaju";
 
@@ -88,39 +88,39 @@
 
 "Built-in ad-blocker (NetShield)" = "Ugrađeni blokator oglasa (NetShield)";
 
-"Access to streaming services globally" = "Globalni pristup streaming uslugama";
+"Access to streaming services globally" = "Pristup uslugama streaminga diljem svijeta";
 
-"Secure Core servers" = "Secure Core poslužitelji";
+"Secure Core servers" = "Poslužitelji Secure Core";
 
 "TOR over VPN" = "Tor preko VPN-a";
 
 "P2P/BitTorrent" = "P2P/BitTorrent";
 
-"Get %@" = "Get %@";
+"Get %@" = "Nabavite %@";
 
-"Get Proton for free" = "Ugrabi besplatni Proton";
+"Get Proton for free" = "Nabavite Proton besplatno";
 
 "Extend subscription" = "Produži pretplatu";
 
-"%@ of %@" = "%@ of %@";
+"%@ of %@" = "%@ od %@";
 
 "Connection issues" = "Problemi s vezom";
 
-"Check your internet connection" = "Provjerite svoju mrežnu vezu";
+"Check your internet connection" = "Provjerite internetsku vezu";
 
-"Strict no-logs policy" = "Stroga politika „bez zapisnika”";
+"Strict no-logs policy" = "Stroga politika nebilježenja aktivnosti";
 
-"Plan successfully upgraded" = "Pretplata je uspješno nadograđena";
+"Plan successfully upgraded" = "Plan je nadograđen";
 
-"Integrated 2FA authenticator" = "Ugrađeni 2FA autentifikator";
+"Integrated 2FA authenticator" = "Ugrađeni alat za dvofaktorsku autentikaciju";
 
 "Priority support" = "Prioritetna podrška";
 
-"Unlimited devices" = "Neograničeni uređaji";
+"Unlimited devices" = "Neograničen broj uređaja";
 
 "Unlimited email aliases" = "Neograničen broj pseudonima e-pošte";
 
-"Unlimited logins and notes" = "Neograničene prijave i bilješke";
+"Unlimited logins and notes" = "Neograničen broj prijava i bilježaka";
 
 "Custom fields" = "Prilagođena polja";
 

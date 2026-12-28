@@ -34,7 +34,7 @@
 
 "Sign in" = "Kirjaudu sisään";
 
-"Sign in with password" = "Salasana";
+"Sign in with password" = "Kirjaudu salasanalla";
 
 "Sign in with SSO" = "Kertakirjautuminen";
 
@@ -56,13 +56,13 @@
 
 "Still need help? Contact us directly." = "Tarvitsetko edelleen apua? Ota meihin yhteyttä.";
 
-"Please enter your Proton Account email or username." = "Syötä Proton-tilisi sähköposti tai käyttäjätunnus.";
+"Please enter your Proton Account email or username." = "Syötä Proton-tilisi sähköpostiosoite tai käyttäjätunnus.";
 
 "Complete Setup" = "Viimeistele määritys";
 
-"Your account is missing keys, please sign in on web to automatically generate required keys. Once you have signed in on web, please return to the app and sign in." = "Tililtäsi puuttuu avaimia. Kirjaudu sisään verkkoversioon luodaksesi tarvitttavat avaimet. Kirjauduttuasi verkkoversioon, palaa sovellukseen ja kirjaudu.";
+"Your account is missing keys, please sign in on web to automatically generate required keys. Once you have signed in on web, please return to the app and sign in." = "Tililtäsi puuttuu avaimia. Kirjaudu verkkoversioon luodaksesi tarvittavat avaimet automaattisesti. Kirjauduttuasi verkkoversioon, palaa sovellukseen ja kirjaudu.";
 
-"Account setup required" = "Tili on määritettävä";
+"Account setup required" = "Tili vaatii määritystä";
 
 "Incorrect mailbox password" = "Virheellinen postilaatikon salasana";
 
@@ -70,7 +70,7 @@
 
 "Proton address required" = "Proton-osoite vaaditaan";
 
-"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "Tarvitset Proton Mailin ja Proton Calendarin käyttöön Proton-sähköpostiosoitteen.\nVoit edelleen kirjautua sisään ja palauttaa tilisi osoitteella %@.";
+"You need a Proton email address to use Proton Mail and Proton Calendar.\nYou’ll still be able to use %@ to sign in, and to recover your account." = "Tarvitset Proton Mailin ja Proton Calendarin käyttöön Proton-sähköpostiosoitteen.\nVoit edelleen kirjautua ja palauttaa tilisi osoitteella %@.";
 
 "Username" = "Käyttäjätunnus";
 
@@ -96,9 +96,9 @@
 
 "Use two-factor code" = "Käytä toisen vaiheen koodia";
 
-"Enter the 6-digit code." = "Syötä 6-numeroinen koodi.";
+"Enter the 6-digit code." = "Syötä kuusinumeroinen koodi.";
 
-"Enter an 8-character recovery code." = "Syötä 8-merkkinen palautuskoodi.";
+"Enter an 8-character recovery code." = "Syötä kahdeksanmerkkinen palautuskoodi.";
 
 "Learn more" = "Lue lisää";
 
@@ -124,13 +124,13 @@
 
 "Create your password" = "Luo salasanasi";
 
-"Password must contain at least 8 characters" = "Salasanan täytyy sisältää vähintään 8 merkkiä";
+"Password must contain at least 8 characters" = "Salasanan täytyy sisältää vähintään kahdeksan merkkiä";
 
 "Repeat password" = "Toista salasana";
 
 "Domain" = "Verkkotunnus";
 
-"Set recovery method" = "Aseta palautustapa";
+"Set recovery method" = "Määritä palautustapa";
 
 "Set recovery method (optional)" = "Määritä palautustapa (valinnainen)";
 
@@ -144,7 +144,7 @@
 
 "Recovery phone number" = "Palautusnumero";
 
-"By clicking Next, you agree with Proton's Terms and Conditions" = "Painaessasi \"Seuraava\" hyväksyt Protonin käyttöehdot.";
+"By clicking Next, you agree with Proton's Terms and Conditions" = "Painamalla \"Seuraava\" hyväksyt Protonin käyttöehdot.";
 
 "By clicking Next, you agree with Proton's Terms and Conditions and Privacy Policy" = "Jatkamalla hyväksyt Protonin käyttöehdot ja tietosuojakäytännön";
 
@@ -158,7 +158,7 @@
 
 "A recovery method will help you access your account in case you forget your password or get locked out of your account." = "Palautustapa mahdollistaa pääsyn tilillesi mikäli kadotat salasanasi tai joudut lukituksi ulos tilitäsi.";
 
-"Set recovery method" = "Aseta palautustapa";
+"Set recovery method" = "Määritä palautustapa";
 
 "Your account is being created" = "Tiliäsi luodaan";
 
@@ -178,7 +178,7 @@
 
 "Verification code" = "Vahvistuskoodi";
 
-"Enter the 6-digit code." = "Syötä 6-numeroinen koodi.";
+"Enter the 6-digit code." = "Syötä kuusinumeroinen koodi.";
 
 "Did not receive a code?" = "Etkö saanut koodia?";
 
@@ -208,7 +208,7 @@
 
 "Congratulations" = "Onnittelut";
 
-"Your Proton Free account was successfully created." = "Ilmainen Proton-tilisi on luotu.";
+"Your Proton Free account was successfully created." = "Ilmainen Proton Free -tilisi on luotu.";
 
 "Proton Free" = "Proton Free";
 
@@ -238,7 +238,7 @@
 
 "Invalid state. Please quit the app and try again in a few minutes." = "Virheellinen tila. Sulje sovellus ja yritä uudelleen muutaman minuutin kuluttua.";
 
-"There was a problem reading your security key." = "Ongelma suojausavaintasi luettaessa.";
+"There was a problem reading your security key." = "Ongelma luettaessa suojausavaintasi.";
 
 "We received an authorization from a type we don't support yet." = "Saimme valtuutuksen tyypiltä, jota emme vielä tue.";
 
@@ -274,7 +274,7 @@
 
 "Password cannot be empty" = "Salasana ei voi olla tyhjä";
 
-"Password must contain at least 8 characters" = "Salasanan täytyy sisältää vähintään 8 merkkiä";
+"Password must contain at least 8 characters" = "Salasanan täytyy sisältää vähintään kahdeksan merkkiä";
 
 "Password doesn't match" = "Salasana ei täsmää";
 
@@ -284,7 +284,7 @@
 
 "Confirmation code" = "Vahvistuskoodi";
 
-"If you didn't make this request, cancel it now." = "Jos et tehnyt tätä pyyntöä, peruuta se nyt.";
+"If you didn't make this request, cancel it now." = "Jos et tehnyt tätä pyyntöä, peru se nyt.";
 
 "Yes, it was me" = "Kyllä, se olin minä";
 
@@ -350,7 +350,7 @@
 
 "Password not valid" = "Virheellinen salasana";
 
-"Passphrase not found" = "Salalausetta ei löydy";
+"Passphrase not found" = "Salalausetta ei löytynyt";
 
 "Open the Proton app on your phone" = "Avaa Proton-sovellus puhelimessasi";
 

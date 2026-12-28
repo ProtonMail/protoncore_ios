@@ -6,7 +6,7 @@
 
 "Grace_View_Title" = "إعادة تعيين كلمة المرور";
 
-"We received a password reset request for **%@**." = "We received a password reset request for **%@**";
+"We received a password reset request for **%@**." = "لقد تلقينا طلب إعادة تعيين كلمة مرور لـ **%@**";
 
 "We received a password reset request for %@." = "We received a password reset request for %@";
 
