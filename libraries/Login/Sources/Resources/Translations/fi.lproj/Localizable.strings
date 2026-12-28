@@ -8,10 +8,10 @@
 
 "Code doesn't match" = "Koodi ei täsmää";
 
-"Code isn't valid" = "Koodi ei ole kelvollinen";
+"Code isn't valid" = "Koodi ei kelpaa";
 
-"Device secret not found" = "Laitesalaisuutta ei löydy";
+"Device secret not found" = "Laitesalaisuutta ei löytynyt";
 
-"Passphrase not found" = "Salalausetta ei löydy";
+"Passphrase not found" = "Salalausetta ei löytynyt";
 
 "Password update failed" = "Salasanan vaihto epäonnistui";

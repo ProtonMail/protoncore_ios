@@ -212,7 +212,7 @@
 
 "Proton Free" = "Proton Free";
 
-"Your payment was confirmed and your %@ account successfully created." = "Din betalning bekräftades och ditt %@-konto skapades framgångsrikt.";
+"Your payment was confirmed and your %@ account successfully created." = "Din betalning bekräftades och ditt %@-konto skapades.";
 
 "Your Proton account was successfully created." = "Ditt Proton-konto skapades utan problem.";
 
@@ -472,7 +472,7 @@
 
 "On the sign-in screen, select **Forgot password** or **Trouble signing in?** (on mobile apps, select **Help**)" = "På inloggningsskärmen, välj **Glömt lösenord** eller **Problem att logga in?** (på mobilappar, välj **Hjälp**)";
 
-"Select **Sign in with QR code**. A QR code will appear." = "Välj **Logga in med QR-kod**. En QR-kod kommer visas.";
+"Select **Sign in with QR code**. A QR code will appear." = "Välj **Logga in med QR-kod**. En QR-kod kommer att visas.";
 
 "On this device, press **Scan QR code** and scan the code." = "På denna enhet, tryck **Skanna QR-kod** och skanna koden.";
 

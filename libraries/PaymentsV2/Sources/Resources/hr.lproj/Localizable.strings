@@ -1,33 +1,33 @@
-"APIs_malformed_url_request" = "Nešto je pošlo po zlu i nismo mogli ispuniti vaš zahtjev. Ako problem potraje, obratite se korisničkoj podršci.";
+"APIs_malformed_url_request" = "Nešto je pošlo po zlu i nismo mogli ispuniti Vaš zahtjev. Ako problem potraje, obratite se korisničkoj podršci.";
 
 "Plans_Manager_impossible_to_get_user_uuid" = "Nije bilo moguće dohvatiti korisnikov UUID za transakciju";
 
-"Plans_Manager_impossible_to_match_plan" = "Nije bilo moguće uskladiti Protonovu pretplatu s pretplatom na Apple Storeu";
+"Plans_Manager_impossible_to_match_plan" = "Nije bilo moguće povezati Protonov plan s planom u trgovini Apple Store";
 
-"Plans_Manager_impossible_to_restore_transactions" = "Nije bilo moguće vratiti transakcije, kontaktirajte korisničku podršku";
+"Plans_Manager_impossible_to_restore_transactions" = "Nije bilo moguće obnoviti transakcije. Obratite se korisničkoj podršci";
 
 "Plans_Manager_Transaction_cancelled_by_user" = "Korisnik je otkazao transakciju";
 
-"Plans_Manager_Transaction_unknown_error" = "Došlo je do neočekivane pogreške. Ako se to ponovi, kontaktirajte korisničku podršku";
+"Plans_Manager_Transaction_unknown_error" = "Došlo je do neočekivane pogreške. Ako se pogreška ponovi, obratite se korisničkoj podršci";
 
 "Plans_Manager_peding_transaction_received" = "Primljena je neočekivana transakcija na čekanju";
 
-"PlansComposer_unable_to_fetch_currentSub" = "Nije moguće dohvatiti trenutnu pretplatu";
+"PlansComposer_unable_to_fetch_currentSub" = "Nije moguće dohvatiti trenutačnu pretplatu";
 
-"Remote_manager_error" = "Nešto je pošlo po zlu i nismo mogli ispuniti vaš zahtjev. Ako problem potraje, obratite se korisničkoj podršci.";
+"Remote_manager_error" = "Nešto je pošlo po zlu i nismo mogli ispuniti Vaš zahtjev. Ako problem potraje, obratite se korisničkoj podršci.";
 
-"SK_Receipt_impossible_to_get_receipt" = "Nije moguće dohvatiti podatke računa za transakciju od Applea";
+"SK_Receipt_impossible_to_get_receipt" = "Od Applea nije moguće dohvatiti podatke s potvrde o transakciji";
 
-"SK_Receipt_task_not_found" = "Unable to process transaction due to an unexpected error, please try again.";
+"SK_Receipt_task_not_found" = "Zbog neočekivane pogreške transakcija se nije mogla obraditi. Pokušajte ponovno.";
 
-"Transaction_Handler_plan_not_found" = "Bilo je nemoguće pronaći naziv pretplate koju pokušavate kupiti. Ako problem potraje, kontaktirajte korisničku podršku";
+"Transaction_Handler_plan_not_found" = "Nije moguće pronaći naziv plana koji pokušavate kupiti. Ako problem potraje, obratite se korisničkoj podršci";
 
-"Transaction_Handler_repeated_purchase" = "Nije moguće višestruko obnoviti odabranu pretplatu. Ako mislite da je ovo greška ili ako se problem nastavi, obratite se našoj korisničkoj podršci";
+"Transaction_Handler_repeated_purchase" = "Odabrani plan nije moguće obnoviti više puta. Ako smatrate da je riječ o pogrešci ili problem potraje, obratite se našoj korisničkoj podršci";
 
-"Transaction_Handler_receipt_update_failed" = "Došlo je do pogreške prilikom zatraživanja potvrde o transakciji od tvrtke Apple. Ako problem potraje, kontaktirajte korisničku podršku";
+"Transaction_Handler_receipt_update_failed" = "Došlo je do pogreške pri slanju zahtjeva Appleu za potvrdu o transakciji. Ako problem potraje, obratite se korisničkoj podršci";
 
 "PayUpFront_offer_description" = "Omogućuje novim pretplatnicima da plate jednokratnu uvodnu cijenu za određeno razdoblje, nakon čega plaćaju redovnu cijenu pretplate.";
 
 "PayAsYouGo_offer_description" = "Omogućuje novim pretplatnicima da plate uvodnu cijenu za određeni broj obračunskih ciklusa prije prelaska na redovnu cijenu pretplate.";
 
-"FreeTrial_offer_description" = "Omogućuje novim pretplatnicima pristup pretplati tijekom određenog broja platnih ciklusa. Nakon što istekne, korisnik plaća punu cijenu.";
+"FreeTrial_offer_description" = "Novim pretplatnicima omogućuje pristup pretplati tijekom određenog broja obračunskih ciklusa. Nakon toga plaćaju punu cijenu.";

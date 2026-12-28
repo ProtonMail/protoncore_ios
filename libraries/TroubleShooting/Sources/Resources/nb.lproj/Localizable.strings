@@ -24,7 +24,7 @@
 
 "In case Proton sites are blocked, this setting allows the app to try alternative network routing to reach Proton, which can be useful for bypassing firewalls or network issues. We recommend keeping this setting on for greater reliability. %1$@" = "Denne innstillingen tillater appen å forsøke alternative nettverksruter for å nå Proton dersom Proton-nettsteder er blokkert. Det kan være nyttig for å komme rundt brannmurer og nettverksproblemer. Vi anbefaler å ha denne innstillingen på for mest pålitelighet. %1$@";
 
-"Learn more" = "Lær mer";
+"Learn more" = "Les mer";
 
 "Please make sure that your internet connection is working." = "Forsikre deg om at internett-forbindelsen din fungerer.";
 
